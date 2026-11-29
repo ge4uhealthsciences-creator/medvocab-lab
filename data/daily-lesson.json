@@ -1,42 +1,42 @@
 {
-  "date": "2026-11-28",
-  "channel_id": "nursing",
-  "discipline": "Nursing English",
-  "topic": "Điều dưỡng · Nursing English",
-  "title": "GE4u Daily Practice: Nursing English",
-  "objective": "Review three core terms and practise one knowledge check in Nursing English.",
+  "date": "2026-11-29",
+  "channel_id": "midwifery",
+  "discipline": "Midwifery English",
+  "topic": "Hộ sinh · Midwifery English",
+  "title": "GE4u Daily Practice: Midwifery English",
+  "objective": "Review three core terms and practise one knowledge check in Midwifery English.",
   "vocabulary": [
     {
-      "term": "intake and output",
-      "ipa": "/ˈɪnteɪk ən ˈaʊtpʊt/",
-      "meaning": "lượng dịch vào và ra",
-      "definition": "A record of fluid intake and excretion.",
-      "example": "Intake and output were monitored."
+      "term": "contraction",
+      "ipa": "/kənˈtrækʃən/",
+      "meaning": "cơn co tử cung",
+      "definition": "Tightening of uterine muscle, especially during labour.",
+      "example": "The patient described the contractions."
     },
     {
-      "term": "handover",
-      "ipa": "/ˈhændəʊvə/",
-      "meaning": "bàn giao ca",
-      "definition": "Transfer of relevant patient information.",
-      "example": "The nurse gave a structured handover."
+      "term": "postpartum",
+      "ipa": "/ˌpəʊstˈpɑːtəm/",
+      "meaning": "sau sinh",
+      "definition": "The period following childbirth.",
+      "example": "Postpartum care includes assessment."
     },
     {
-      "term": "patient safety",
-      "ipa": "/ˈpeɪʃənt ˈseɪfti/",
-      "meaning": "an toàn người bệnh",
-      "definition": "Prevention of avoidable harm in healthcare.",
-      "example": "Patient safety is a priority."
+      "term": "newborn",
+      "ipa": "/ˈnjuːbɔːn/",
+      "meaning": "trẻ sơ sinh",
+      "definition": "A recently born infant.",
+      "example": "The midwife assessed the newborn."
     }
   ],
   "quiz": {
-    "question": "Which term is defined as: A record of fluid intake and excretion.",
+    "question": "Which term is defined as: Tightening of uterine muscle, especially during labour.",
     "options": [
-      "patient safety",
-      "intake and output",
-      "handover"
+      "newborn",
+      "contraction",
+      "postpartum"
     ],
-    "answer": "intake and output",
-    "explanation": "intake and output means A record of fluid intake and excretion."
+    "answer": "contraction",
+    "explanation": "contraction means Tightening of uterine muscle, especially during labour."
   },
   "source_mode": "curated-channel-data"
 }
