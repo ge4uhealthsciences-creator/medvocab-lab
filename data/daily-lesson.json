@@ -1,42 +1,42 @@
 {
-  "date": "2026-11-29",
-  "channel_id": "midwifery",
-  "discipline": "Midwifery English",
-  "topic": "Hộ sinh · Midwifery English",
-  "title": "GE4u Daily Practice: Midwifery English",
-  "objective": "Review three core terms and practise one knowledge check in Midwifery English.",
+  "date": "2026-11-30",
+  "channel_id": "social-work",
+  "discipline": "Healthcare Social Work",
+  "topic": "Công tác xã hội · Healthcare Social Work",
+  "title": "GE4u Daily Practice: Healthcare Social Work",
+  "objective": "Review three core terms and practise one knowledge check in Healthcare Social Work.",
   "vocabulary": [
     {
-      "term": "contraction",
-      "ipa": "/kənˈtrækʃən/",
-      "meaning": "cơn co tử cung",
-      "definition": "Tightening of uterine muscle, especially during labour.",
-      "example": "The patient described the contractions."
+      "term": "confidentiality",
+      "ipa": "/ˌkɒnfɪdenʃiˈæləti/",
+      "meaning": "tính bảo mật",
+      "definition": "Protection of private information under applicable rules.",
+      "example": "Confidentiality matters in client discussions."
     },
     {
-      "term": "postpartum",
-      "ipa": "/ˌpəʊstˈpɑːtəm/",
-      "meaning": "sau sinh",
-      "definition": "The period following childbirth.",
-      "example": "Postpartum care includes assessment."
+      "term": "referral",
+      "ipa": "/rɪˈfɜːrəl/",
+      "meaning": "chuyển gửi",
+      "definition": "Directing a person to another service or professional.",
+      "example": "The client received a referral."
     },
     {
-      "term": "newborn",
-      "ipa": "/ˈnjuːbɔːn/",
-      "meaning": "trẻ sơ sinh",
-      "definition": "A recently born infant.",
-      "example": "The midwife assessed the newborn."
+      "term": "informed choice",
+      "ipa": "/ɪnˌfɔːmd tʃɔɪs/",
+      "meaning": "lựa chọn có đầy đủ thông tin",
+      "definition": "A choice made after understandable relevant information.",
+      "example": "The worker supported informed choice."
     }
   ],
   "quiz": {
-    "question": "Which term is defined as: Tightening of uterine muscle, especially during labour.",
+    "question": "Which term is defined as: Protection of private information under applicable rules.",
     "options": [
-      "newborn",
-      "contraction",
-      "postpartum"
+      "informed choice",
+      "confidentiality",
+      "referral"
     ],
-    "answer": "contraction",
-    "explanation": "contraction means Tightening of uterine muscle, especially during labour."
+    "answer": "confidentiality",
+    "explanation": "confidentiality means Protection of private information under applicable rules."
   },
   "source_mode": "curated-channel-data"
 }
