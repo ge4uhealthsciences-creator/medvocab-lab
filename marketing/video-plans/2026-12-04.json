@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "phase": "quality: 12 videos, half clinical cases",
+  "rotation_day": 31,
+  "items": [
+    {
+      "discipline": "nursing",
+      "discipline_vi": "Điều dưỡng",
+      "discipline_en": "Nursing English",
+      "platform": "youtube",
+      "format": "three_terms",
+      "hook_variant": "list",
+      "hook": "3 từ bạn sẽ gặp khi học Điều dưỡng",
+      "slot": 0,
+      "time": "16:00",
+      "voice": 6,
+      "terms": [
+        {
+          "term": "bedsore",
+          "ipa": "/ˈbedsɔː/",
+          "meaning": "loét do nằm lâu",
+          "definition": "An everyday term for a pressure ulcer.",
+          "example": "Bedsores can develop quickly in immobile patients."
+        },
+        {
+          "term": "dressing",
+          "ipa": "/ˈdresɪŋ/",
+          "meaning": "băng gạc",
+          "definition": "A covering applied to a wound.",
+          "example": "Change the dressing every two days."
+        },
+        {
+          "term": "fluid balance",
+          "ipa": "/ˈfluːɪd ˌbæləns/",
+          "meaning": "cân bằng dịch",
+          "definition": "The difference between fluid intake and output.",
+          "example": "Record fluid balance every shift."
+        }
+      ],
+      "title": "3 Nursing English words in 30 seconds: bedsore, dressing, fluid balance #Shorts",
+      "caption": "• bedsore /ˈbedsɔː/ = loét do nằm lâu\n• dressing /ˈdresɪŋ/ = băng gạc\n• fluid balance /ˈfluːɪd ˌbæləns/ = cân bằng dịch\n\nBạn đã biết mấy từ? Comment số 0–3 👇 Subscribe GE4u để học Nursing English miễn phí mỗi ngày.\n\n#NursingEnglish #hoctienganh #Shorts #GE4u",
+      "primary_metric": "views, average view duration",
+      "id": "2026-12-04-youtube-00-nursing",
+      "date": "2026-12-04",
+      "file": "2026-12-04-youtube-00-nursing.mp4",
+      "duration_s": 19.33
+    },
+    {
+      "discipline": "nutrition",
+      "discipline_vi": "Dinh dưỡng",
+      "discipline_en": "Nutrition English",
+      "platform": "instagram",
+      "format": "quiz",
+      "hook_variant": "timer",
+      "hook": "3 giây. Chọn nhanh!",
+      "slot": 0,
+      "time": "18:00",
+      "voice": 3,
+      "terms": [
+        {
+          "term": "whole grain",
+          "ipa": "/ˈhəʊl ɡreɪn/",
+          "meaning": "ngũ cốc nguyên hạt",
+          "definition": "Grain that keeps all parts of the seed.",
+          "example": "Choose whole grain bread."
+        }
+      ],
+      "quiz": {
+        "question": "Grain that keeps all parts of the seed.",
+        "options": [
+          "dietary intake",
+          "diet therapy",
+          "whole grain"
+        ],
+        "answer": "C"
+      },
+      "caption": "🥗 Nutrition English quiz: \"Grain that keeps all parts of the seed.\"\nA) dietary intake  B) diet therapy  C) whole grain\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#NutritionEnglish #hoctienganh #sinhvien #Reels #GE4u",
+      "title": "Nutrition English quiz: W…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-04-instagram-00-nutrition",
+      "date": "2026-12-04",
+      "file": "2026-12-04-instagram-00-nutrition.mp4",
+      "duration_s": 12.4
+    },
+    {
+      "discipline": "pharmaceutical-technology",
+      "discipline_vi": "Bào chế",
+      "discipline_en": "Pharma Technology English",
+      "platform": "tiktok",
+      "format": "quiz",
+      "hook_variant": "timer",
+      "hook": "3 giây. Chọn nhanh!",
+      "slot": 0,
+      "time": "20:10",
+      "voice": 1,
+      "terms": [
+        {
+          "term": "emulsion",
+          "ipa": "/ɪˈmʌlʃən/",
+          "meaning": "nhũ tương",
+          "definition": "A mixture of two liquids that do not normally mix.",
+          "example": "The cream is an oil-in-water emulsion."
+        }
+      ],
+      "quiz": {
+        "question": "A mixture of two liquids that do not normally mix.",
+        "options": [
+          "suspension",
+          "shelf life",
+          "emulsion"
+        ],
+        "answer": "C"
+      },
+      "caption": "🏭 Pharma Technology English quiz: \"A mixture of two liquids that do not normally mix.\"\nA) suspension  B) shelf life  C) emulsion\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#PharmaTech #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
+      "title": "Pharma Technology English quiz: E…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-04-tiktok-00-pharmaceutical-technology",
+      "date": "2026-12-04",
+      "file": "2026-12-04-tiktok-00-pharmaceutical-technology.mp4",
+      "duration_s": 13.4
+    }
+  ],
+  "threads": [
+    {
+      "id": "2026-12-04-threads-00-pharmaceutical-technology",
+      "time": "10:45",
+      "discipline": "pharmaceutical-technology",
+      "format": "quiz",
+      "topic": "tienganh",
+      "text": "🏭 Pharma Technology English quiz: \"A mixture of two liquids that do not normally mix.\"\nA) suspension  B) shelf life  C) emulsion\n\nComment A, B hoặc C trước khi xem đáp án 👇\n\n#tienganh"
+    }
+  ]
+}
