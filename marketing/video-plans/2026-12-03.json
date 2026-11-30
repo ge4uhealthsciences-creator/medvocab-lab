@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "phase": "quality: 12 videos, half clinical cases",
+  "rotation_day": 30,
+  "items": [
+    {
+      "discipline": "psychology",
+      "discipline_vi": "Tâm lý học",
+      "discipline_en": "Psychology English",
+      "platform": "instagram",
+      "format": "quiz",
+      "hook_variant": "question",
+      "hook": "Chỉ 1 đáp án đúng. Bạn chọn gì?",
+      "slot": 0,
+      "time": "09:30",
+      "voice": 3,
+      "terms": [
+        {
+          "term": "empathy",
+          "ipa": "/ˈempəθi/",
+          "meaning": "sự thấu cảm",
+          "definition": "Understanding and sharing another person's feelings.",
+          "example": "Empathy is key in counselling."
+        }
+      ],
+      "quiz": {
+        "question": "Understanding and sharing another person's feelings.",
+        "options": [
+          "empathy",
+          "coping strategy",
+          "assessment"
+        ],
+        "answer": "A"
+      },
+      "caption": "🧠 Psychology English quiz: \"Understanding and sharing another person's feelings.\"\nA) empathy  B) coping strategy  C) assessment\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#PsychologyEnglish #hoctienganh #sinhvien #Reels #GE4u",
+      "title": "Psychology English quiz: E…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-03-instagram-00-psychology",
+      "date": "2026-12-03",
+      "file": "2026-12-03-instagram-00-psychology.mp4",
+      "duration_s": 13.07
+    },
+    {
+      "discipline": "pharmacy",
+      "discipline_vi": "Dược học",
+      "discipline_en": "Pharmacy English",
+      "platform": "youtube",
+      "format": "three_terms",
+      "hook_variant": "speed",
+      "hook": "3 từ Pharmacy English trong 30 giây",
+      "slot": 0,
+      "time": "17:50",
+      "voice": 6,
+      "terms": [
+        {
+          "term": "bioavailability",
+          "ipa": "/ˌbaɪəʊəˌveɪləˈbɪləti/",
+          "meaning": "sinh khả dụng",
+          "definition": "The proportion of a drug that reaches the circulation.",
+          "example": "Oral bioavailability is about fifty percent."
+        },
+        {
+          "term": "adherence",
+          "ipa": "/ədˈhɪərəns/",
+          "meaning": "tuân thủ điều trị",
+          "definition": "How well a patient takes medicine as agreed.",
+          "example": "Good adherence improves outcomes."
+        },
+        {
+          "term": "overdose",
+          "ipa": "/ˈəʊvədəʊs/",
+          "meaning": "quá liều",
+          "definition": "Taking more of a drug than is safe.",
+          "example": "Keep medicines away from children to prevent overdose."
+        }
+      ],
+      "title": "3 Pharmacy English words in 30 seconds: bioavailability, adherence, overdose #Shorts",
+      "caption": "• bioavailability /ˌbaɪəʊəˌveɪləˈbɪləti/ = sinh khả dụng\n• adherence /ədˈhɪərəns/ = tuân thủ điều trị\n• overdose /ˈəʊvədəʊs/ = quá liều\n\nBạn đã biết mấy từ? Comment số 0–3 👇 Subscribe GE4u để học Pharmacy English miễn phí mỗi ngày.\n\n#PharmacyEnglish #hoctienganh #Shorts #GE4u",
+      "primary_metric": "views, average view duration",
+      "id": "2026-12-03-youtube-00-pharmacy",
+      "date": "2026-12-03",
+      "file": "2026-12-03-youtube-00-pharmacy.mp4",
+      "duration_s": 21.37
+    },
+    {
+      "discipline": "pharmaceutical-chemistry",
+      "discipline_vi": "Hóa dược",
+      "discipline_en": "Pharma Chemistry English",
+      "platform": "tiktok",
+      "format": "quiz",
+      "hook_variant": "question",
+      "hook": "Chỉ 1 đáp án đúng. Bạn chọn gì?",
+      "slot": 0,
+      "time": "19:10",
+      "voice": 1,
+      "terms": [
+        {
+          "term": "stability",
+          "ipa": "/stəˈbɪləti/",
+          "meaning": "độ ổn định",
+          "definition": "Ability of a substance to resist change over time.",
+          "example": "Stability testing runs for months."
+        }
+      ],
+      "quiz": {
+        "question": "Ability of a substance to resist change over time.",
+        "options": [
+          "stability",
+          "functional group",
+          "purity"
+        ],
+        "answer": "A"
+      },
+      "caption": "⚗️ Pharma Chemistry English quiz: \"Ability of a substance to resist change over time.\"\nA) stability  B) functional group  C) purity\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#PharmaChemistry #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
+      "title": "Pharma Chemistry English quiz: S…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-03-tiktok-00-pharmaceutical-chemistry",
+      "date": "2026-12-03",
+      "file": "2026-12-03-tiktok-00-pharmaceutical-chemistry.mp4",
+      "duration_s": 13.3
+    }
+  ],
+  "threads": [
+    {
+      "id": "2026-12-03-threads-00-psychology",
+      "time": "08:45",
+      "discipline": "psychology",
+      "format": "quiz",
+      "topic": "tienganh",
+      "text": "🧠 Psychology English quiz: \"Understanding and sharing another person's feelings.\"\nA) empathy  B) coping strategy  C) assessment\n\nComment A, B hoặc C trước khi xem đáp án 👇\n\n#tienganh"
+    }
+  ]
+}
