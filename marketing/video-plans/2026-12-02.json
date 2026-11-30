@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "phase": "quality: 12 videos, half clinical cases",
+  "rotation_day": 29,
+  "items": [
+    {
+      "discipline": "public-health",
+      "discipline_vi": "Y tế công cộng",
+      "discipline_en": "Public Health English",
+      "platform": "instagram",
+      "format": "quiz",
+      "hook_variant": "dare",
+      "hook": "Sinh viên Y tế công cộng có trả lời được không?",
+      "slot": 0,
+      "time": "12:30",
+      "voice": 3,
+      "terms": [
+        {
+          "term": "outbreak",
+          "ipa": "/ˈaʊtbreɪk/",
+          "meaning": "ổ dịch / bùng phát",
+          "definition": "A sudden rise in cases in a limited area.",
+          "example": "An outbreak was reported at the school."
+        }
+      ],
+      "quiz": {
+        "question": "A sudden rise in cases in a limited area.",
+        "options": [
+          "life expectancy",
+          "outbreak",
+          "case-control study"
+        ],
+        "answer": "B"
+      },
+      "caption": "🌍 Public Health English quiz: \"A sudden rise in cases in a limited area.\"\nA) life expectancy  B) outbreak  C) case-control study\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#PublicHealthEnglish #hoctienganh #sinhvien #Reels #GE4u",
+      "title": "Public Health English quiz: O…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-02-instagram-00-public-health",
+      "date": "2026-12-02",
+      "file": "2026-12-02-instagram-00-public-health.mp4",
+      "duration_s": 13.27
+    },
+    {
+      "discipline": "medical",
+      "discipline_vi": "Y khoa",
+      "discipline_en": "Medical English",
+      "platform": "youtube",
+      "format": "case",
+      "hook_variant": "case",
+      "hook": "Mẹ bé An (Ms. Thao) · Nhi",
+      "slot": 0,
+      "time": "16:50",
+      "voice": 6,
+      "terms": [],
+      "case": {
+        "id": 20,
+        "dept": "ped",
+        "er": false,
+        "cc": "Bé 2 tuổi tiêu chảy 8 lần/ngày, nôn, quấy khóc",
+        "who": "Mẹ bé An (Ms. Thao)",
+        "vit": {
+          "hr": 130,
+          "bp": "95/60",
+          "sp": 99,
+          "t": 37.8
+        },
+        "says": "My son has had watery diarrhoea eight times today, and he's been sick twice.",
+        "options": [
+          {
+            "en": "There's no dehydration. You can go home.",
+            "ok": false,
+            "vi": "Không mất nước",
+            "why": "Có ≥ 2 dấu hiệu: kích thích, mắt trũng, uống háo hức, véo da mất chậm → có mất nước."
+          },
+          {
+            "en": "He has diarrhoea with some dehydration. We can treat it with oral rehydration solution here.",
+            "ok": true,
+            "vi": "Tiêu chảy cấp có mất nước (phác đồ B của WHO)",
+            "why": ""
+          },
+          {
+            "en": "He has severe dehydration and needs a drip straight away.",
+            "ok": false,
+            "vi": "Mất nước nặng",
+            "why": "Bé tỉnh, kích thích, uống háo hức → mất nước (chưa nặng); mất nước nặng khi li bì, không uống được, véo da mất rất chậm."
+          }
+        ],
+        "src": [
+          "https://medicalguidelines.msf.org/en/node/663",
+          "https://rehydrate.org/zinc/index.html"
+        ],
+        "answer": "B",
+        "dept_vi": "Nhi"
+      },
+      "title": "Bé 2 tuổi tiêu chảy 8 lần/ngày, nôn, quấy khóc: bạn chẩn đoán gì? (Medical English) #Shorts",
+      "cta": true,
+      "primary_metric": "average watch time, comments with A/B/C, game trial starts",
+      "caption": "🚑 Mẹ bé An (Ms. Thao) vào khoa Nhi: \"My son has had watery diarrhoea eight times today, and he's been sick twice.\"\n(Bé 2 tuổi tiêu chảy 8 lần/ngày, nôn, quấy khóc)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Không mất nước\nB) Tiêu chảy cấp có mất nước (phác đồ B của WHO)\nC) Mất nước nặng\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#MedicalEnglish #TiengAnhYKhoa #hoctienganh #Shorts #GE4u",
+      "id": "2026-12-02-youtube-00-medical",
+      "date": "2026-12-02",
+      "file": "2026-12-02-youtube-00-medical.mp4",
+      "duration_s": 28.0
+    },
+    {
+      "discipline": "social-work",
+      "discipline_vi": "Công tác xã hội",
+      "discipline_en": "Social Work English",
+      "platform": "tiktok",
+      "format": "quiz",
+      "hook_variant": "dare",
+      "hook": "Sinh viên Công tác xã hội có trả lời được không?",
+      "slot": 0,
+      "time": "20:40",
+      "voice": 1,
+      "terms": [
+        {
+          "term": "vulnerable",
+          "ipa": "/ˈvʌlnərəbl/",
+          "meaning": "dễ tổn thương",
+          "definition": "At greater risk of harm.",
+          "example": "Vulnerable adults need extra support."
+        }
+      ],
+      "quiz": {
+        "question": "At greater risk of harm.",
+        "options": [
+          "confidentiality",
+          "vulnerable",
+          "needs assessment"
+        ],
+        "answer": "B"
+      },
+      "caption": "🤝 Social Work English quiz: \"At greater risk of harm.\"\nA) confidentiality  B) vulnerable  C) needs assessment\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#SocialWorkEnglish #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
+      "title": "Social Work English quiz: V…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-02-tiktok-00-social-work",
+      "date": "2026-12-02",
+      "file": "2026-12-02-tiktok-00-social-work.mp4",
+      "duration_s": 12.87
+    }
+  ],
+  "threads": [
+    {
+      "id": "2026-12-02-threads-00-social-work",
+      "time": "09:15",
+      "discipline": "social-work",
+      "format": "quiz",
+      "topic": "tienganh",
+      "text": "🤝 Social Work English quiz: \"At greater risk of harm.\"\nA) confidentiality  B) vulnerable  C) needs assessment\n\nComment A, B hoặc C trước khi xem đáp án 👇\n\n#tienganh"
+    }
+  ]
+}
