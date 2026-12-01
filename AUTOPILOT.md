@@ -45,7 +45,7 @@ Chủ sở hữu (owner) cho phép Claude **tự chạy mọi việc cần thi�
 | 08:00–22:00, mỗi 20' | Tự đăng IG / FB / Threads / YouTube (GitHub Actions) |
 | 08:13, 20:13 | Bản nháp bộ học liệu |
 | Thứ 2, 05:30 | Render video cả tuần (Thứ 2 → Chủ nhật), `social-video-week.yml`. Giờ đăng theo từng thứ: `GOLDEN` trong `social-video/ge4u_video.py` (owner 26/11/2026) |
-| 20:00 | **GE4u Autopilot** (1 tác vụ/ngày, gộp từ 12/11/2026): kiểm tra, sửa, chạy lại, cập nhật Hub, hẹn giờ video TikTok trên Studio: **Thứ 2 hẹn cả tuần (Thứ 2 → Chủ nhật)**, các ngày khác chỉ bù ngày còn thiếu |
+| Thứ 2, 13:37 | **GE4u Autopilot – 1 lần/tuần** (owner 01/12/2026): chuẩn bị cả tuần (Thứ 2 → Chủ nhật) cho mọi nền tảng theo giờ vàng `GOLDEN`: kiểm tra video 7 ngày, poster tự đăng, cập nhật Hub, hẹn giờ cả 7 video TikTok trên Studio. Không còn lượt chạy hằng ngày |
 | 14:13 | 2 mẫu Canva |
 
 ## 5. Báo cáo
