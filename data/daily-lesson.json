@@ -1,42 +1,42 @@
 {
-  "date": "2026-11-30",
-  "channel_id": "social-work",
-  "discipline": "Healthcare Social Work",
-  "topic": "Công tác xã hội · Healthcare Social Work",
-  "title": "GE4u Daily Practice: Healthcare Social Work",
-  "objective": "Review three core terms and practise one knowledge check in Healthcare Social Work.",
+  "date": "2026-12-01",
+  "channel_id": "pharmaceutical-chemistry",
+  "discipline": "Pharmaceutical Chemistry",
+  "topic": "Hóa dược · Pharmaceutical Chemistry",
+  "title": "GE4u Daily Practice: Pharmaceutical Chemistry",
+  "objective": "Review three core terms and practise one knowledge check in Pharmaceutical Chemistry.",
   "vocabulary": [
     {
-      "term": "confidentiality",
-      "ipa": "/ˌkɒnfɪdenʃiˈæləti/",
-      "meaning": "tính bảo mật",
-      "definition": "Protection of private information under applicable rules.",
-      "example": "Confidentiality matters in client discussions."
+      "term": "solubility",
+      "ipa": "/ˌsɒljʊˈbɪləti/",
+      "meaning": "độ tan",
+      "definition": "Ability of a substance to dissolve in a solvent.",
+      "example": "Solubility affects formulation."
     },
     {
-      "term": "referral",
-      "ipa": "/rɪˈfɜːrəl/",
-      "meaning": "chuyển gửi",
-      "definition": "Directing a person to another service or professional.",
-      "example": "The client received a referral."
+      "term": "synthesis",
+      "ipa": "/ˈsɪnθəsɪs/",
+      "meaning": "sự tổng hợp",
+      "definition": "Production of a compound through chemical reactions.",
+      "example": "The synthesis route was documented."
     },
     {
-      "term": "informed choice",
-      "ipa": "/ɪnˌfɔːmd tʃɔɪs/",
-      "meaning": "lựa chọn có đầy đủ thông tin",
-      "definition": "A choice made after understandable relevant information.",
-      "example": "The worker supported informed choice."
+      "term": "structure–activity relationship",
+      "ipa": "/ˈstrʌktʃə ækˈtɪvəti rɪˌleɪʃənʃɪp/",
+      "meaning": "mối liên hệ cấu trúc–tác dụng",
+      "definition": "Relationship between molecular structure and biological activity.",
+      "example": "The team discussed the structure–activity relationship."
     }
   ],
   "quiz": {
-    "question": "Which term is defined as: Protection of private information under applicable rules.",
+    "question": "Which term is defined as: Ability of a substance to dissolve in a solvent.",
     "options": [
-      "informed choice",
-      "confidentiality",
-      "referral"
+      "structure–activity relationship",
+      "solubility",
+      "synthesis"
     ],
-    "answer": "confidentiality",
-    "explanation": "confidentiality means Protection of private information under applicable rules."
+    "answer": "solubility",
+    "explanation": "solubility means Ability of a substance to dissolve in a solvent."
   },
   "source_mode": "curated-channel-data"
 }
