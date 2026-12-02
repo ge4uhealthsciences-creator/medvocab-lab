@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-01",
-  "channel_id": "pharmaceutical-chemistry",
-  "discipline": "Pharmaceutical Chemistry",
-  "topic": "Hóa dược · Pharmaceutical Chemistry",
-  "title": "GE4u Daily Practice: Pharmaceutical Chemistry",
-  "objective": "Review three core terms and practise one knowledge check in Pharmaceutical Chemistry.",
+  "date": "2026-12-03",
+  "channel_id": "traditional-medicine",
+  "discipline": "Traditional Medicine English",
+  "topic": "Y học cổ truyền · Traditional Medicine English",
+  "title": "GE4u Daily Practice: Traditional Medicine English",
+  "objective": "Review three core terms and practise one knowledge check in Traditional Medicine English.",
   "vocabulary": [
     {
-      "term": "solubility",
-      "ipa": "/ˌsɒljʊˈbɪləti/",
-      "meaning": "độ tan",
-      "definition": "Ability of a substance to dissolve in a solvent.",
-      "example": "Solubility affects formulation."
+      "term": "traditional diagnosis",
+      "ipa": "/trəˈdɪʃənəl ˌdaɪəɡˈnəʊsɪs/",
+      "meaning": "chẩn đoán theo y học cổ truyền",
+      "definition": "Assessment using a traditional medicine framework.",
+      "example": "The practitioner documented the traditional diagnosis."
     },
     {
-      "term": "synthesis",
-      "ipa": "/ˈsɪnθəsɪs/",
-      "meaning": "sự tổng hợp",
-      "definition": "Production of a compound through chemical reactions.",
-      "example": "The synthesis route was documented."
+      "term": "decoction",
+      "ipa": "/dɪˈkɒkʃən/",
+      "meaning": "thuốc sắc",
+      "definition": "A preparation made by boiling plant material in liquid.",
+      "example": "The decoction was prepared as directed."
     },
     {
-      "term": "structure–activity relationship",
-      "ipa": "/ˈstrʌktʃə ækˈtɪvəti rɪˌleɪʃənʃɪp/",
-      "meaning": "mối liên hệ cấu trúc–tác dụng",
-      "definition": "Relationship between molecular structure and biological activity.",
-      "example": "The team discussed the structure–activity relationship."
+      "term": "evidence base",
+      "ipa": "/ˈevɪdəns beɪs/",
+      "meaning": "cơ sở bằng chứng",
+      "definition": "Evidence supporting a claim or practice.",
+      "example": "The review discussed the evidence base."
     }
   ],
   "quiz": {
-    "question": "Which term is defined as: Ability of a substance to dissolve in a solvent.",
+    "question": "Which term is defined as: Assessment using a traditional medicine framework.",
     "options": [
-      "structure–activity relationship",
-      "solubility",
-      "synthesis"
+      "evidence base",
+      "traditional diagnosis",
+      "decoction"
     ],
-    "answer": "solubility",
-    "explanation": "solubility means Ability of a substance to dissolve in a solvent."
+    "answer": "traditional diagnosis",
+    "explanation": "traditional diagnosis means Assessment using a traditional medicine framework."
   },
   "source_mode": "curated-channel-data"
 }
