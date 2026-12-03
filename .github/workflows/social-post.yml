@@ -3,11 +3,12 @@ name: Social auto-post
 # Each platform is enabled only when its secrets exist (Settings → Secrets and variables → Actions).
 on:
   schedule:
-    # every 10 minutes, 07:00–22:59 Asia/Ho_Chi_Minh (00:00–15:59 UTC). GitHub often starts scheduled runs
-    # 10–60 min late and skips some at busy times, so frequent off-peak minutes keep posts close to their time.
-    - cron: '3,13,23,33,43,53 0-15 * * *'
-    # 06:07 VN: fill the Hub's "today" table before the morning report
-    - cron: '7 23 * * *'
+    # Owner 03/12/2026: "lên lịch 1 lần cho 1 tuần và chạy auto". GitHub skips most frequent cron runs
+    # (02-03/12/2026: whole days lost), so the poster now runs as ONE self-renewing loop: each run checks the
+    # plan every 10 minutes for ~5.5 h, then dispatches its own successor. Monday 06:07 VN starts the week;
+    # the hourly cron only restarts the loop if the chain ever breaks (it waits while a loop is running).
+    - cron: '7 23 * * 0'
+    - cron: '37 * * * *'
   workflow_dispatch:
     inputs:
       date:
@@ -27,18 +28,23 @@ on:
       late_limit_min:
         description: 'Post items up to this many minutes late (default 180)'
         required: false
+      loop:
+        description: 'Keep running: check every 10 min for ~5.5 h, then start the next run (normal mode)'
+        type: boolean
+        default: false
       tiktok_code:
         description: 'One-time: the code= value from the TikTok authorisation redirect (connects TikTok, posts nothing)'
         required: false
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: social-post
   cancel-in-progress: false
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - name: Post due items
@@ -59,6 +65,7 @@ jobs:
           YT_DAILY_MAX: ${{ vars.YT_DAILY_MAX || '6' }}
           LATE_LIMIT_MIN: ${{ github.event.inputs.late_limit_min || '180' }}
           TIKTOK_CODE: ${{ github.event.inputs.tiktok_code }}
+          LOOP: ${{ github.event_name == 'schedule' || github.event.inputs.loop == 'true' }}
         run: |
           if [ -n "$TIKTOK_CODE" ]; then python3 social-post/post.py --tiktok-code "$TIKTOK_CODE"; exit $?; fi
           ARGS=""
@@ -66,14 +73,32 @@ jobs:
           [ "${{ github.event.inputs.dry_run }}" = "true" ] && ARGS="$ARGS --dry-run"
           [ -n "${{ github.event.inputs.only }}" ] && ARGS="$ARGS --only ${{ github.event.inputs.only }}"
           [ "${{ github.event.inputs.retry_failed }}" = "true" ] && ARGS="$ARGS --retry-failed"
-          python3 social-post/post.py $ARGS
+          if [ "$LOOP" != "true" ]; then python3 social-post/post.py $ARGS; exit $?; fi
+          end=$(( $(date +%s) + 320 * 60 ))
+          while :; do
+            h=$(TZ=Asia/Ho_Chi_Minh date +%-H)
+            if [ "$h" -ge 6 ] && [ "$h" -le 22 ]; then
+              echo "::group::$(TZ=Asia/Ho_Chi_Minh date '+%F %H:%M') VN"
+              python3 social-post/post.py $ARGS || echo "post.py failed (exit $?), next check in 10 min"
+              echo "::endgroup::"
+            fi
+            [ "$(date +%s)" -ge "$end" ] && break
+            sleep 600
+          done
+      - name: Start the next loop run
+        if: always() && (github.event_name == 'schedule' || github.event.inputs.loop == 'true')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X POST "repos/${{ github.repository }}/actions/workflows/social-post.yml/dispatches" \
+            -f ref=main -f 'inputs[loop]=true' -f 'inputs[dry_run]=false' && echo "next loop run queued"
       - name: Keep the Threads token alive (Mondays)
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' || github.event.inputs.loop == 'true'
         env:
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
         run: |
           [ -z "$THREADS_TOKEN" ] && exit 0
-          if [ "$(TZ=Asia/Ho_Chi_Minh date +%u%H)" = "108" ]; then
+          if [ "$(TZ=Asia/Ho_Chi_Minh date +%u)" = "1" ]; then
             curl -s "https://graph.threads.net/refresh_access_token?grant_type=th_refresh_token&access_token=$THREADS_TOKEN" \
               | python3 -c "import json,sys; d=json.load(sys.stdin); print('Threads token refreshed, expires in', d.get('expires_in'), 's' if 'expires_in' in d else d)"
           fi
