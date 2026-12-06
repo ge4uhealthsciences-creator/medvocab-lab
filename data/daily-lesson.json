@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-05",
-  "channel_id": "psychology",
-  "discipline": "Psychology English",
-  "topic": "Tâm lý học · Psychology English",
-  "title": "GE4u Daily Practice: Psychology English",
-  "objective": "Review three core terms and practise one knowledge check in Psychology English.",
+  "date": "2026-12-06",
+  "channel_id": "nutrition",
+  "discipline": "Nutrition English",
+  "topic": "Dinh dưỡng · Nutrition English",
+  "title": "GE4u Daily Practice: Nutrition English",
+  "objective": "Review three core terms and practise one knowledge check in Nutrition English.",
   "vocabulary": [
     {
-      "term": "coping strategy",
-      "ipa": "/ˈkəʊpɪŋ ˌstrætədʒi/",
-      "meaning": "chiến lược ứng phó",
-      "definition": "A method used to manage stress or difficult situations.",
-      "example": "The counsellor discussed coping strategies."
+      "term": "malnutrition",
+      "ipa": "/ˌmælnjuːˈtrɪʃən/",
+      "meaning": "suy dinh dưỡng / rối loạn dinh dưỡng",
+      "definition": "A state caused by inadequate, excessive or imbalanced intake.",
+      "example": "Malnutrition can affect recovery."
     },
     {
-      "term": "assessment",
-      "ipa": "/əˈsesmənt/",
-      "meaning": "đánh giá",
-      "definition": "A systematic process of gathering information.",
-      "example": "The assessment considered several sources."
+      "term": "dietary intake",
+      "ipa": "/ˈdaɪətəri ˈɪnteɪk/",
+      "meaning": "lượng ăn vào",
+      "definition": "The food and nutrients consumed by a person.",
+      "example": "Dietary intake was assessed."
     },
     {
-      "term": "well-being",
-      "ipa": "/ˌwel ˈbiːɪŋ/",
-      "meaning": "sức khỏe và trạng thái an lạc",
-      "definition": "A state involving health and positive functioning.",
-      "example": "Social connection can support well-being."
+      "term": "diet therapy",
+      "ipa": "/ˈdaɪət ˌθerəpi/",
+      "meaning": "liệu pháp dinh dưỡng",
+      "definition": "Dietary changes used to help manage a condition.",
+      "example": "Diet therapy was tailored to the patient."
     }
   ],
   "quiz": {
-    "question": "Which term is defined as: A method used to manage stress or difficult situations.",
+    "question": "Which term is defined as: A state caused by inadequate, excessive or imbalanced intake.",
     "options": [
-      "well-being",
-      "coping strategy",
-      "assessment"
+      "diet therapy",
+      "malnutrition",
+      "dietary intake"
     ],
-    "answer": "coping strategy",
-    "explanation": "coping strategy means A method used to manage stress or difficult situations."
+    "answer": "malnutrition",
+    "explanation": "malnutrition means A state caused by inadequate, excessive or imbalanced intake."
   },
   "source_mode": "curated-channel-data"
 }
