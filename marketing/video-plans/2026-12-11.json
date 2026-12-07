@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "phase": "quality: 12 videos, half clinical cases",
+  "rotation_day": 38,
+  "items": [
+    {
+      "discipline": "psychology",
+      "discipline_vi": "Tâm lý học",
+      "discipline_en": "Psychology English",
+      "platform": "youtube",
+      "format": "three_terms",
+      "hook_variant": "test",
+      "hook": "Bạn biết mấy từ trong 3 từ này?",
+      "slot": 0,
+      "time": "16:00",
+      "voice": 6,
+      "terms": [
+        {
+          "term": "anxiety",
+          "ipa": "/æŋˈzaɪəti/",
+          "meaning": "lo âu",
+          "definition": "A feeling of worry or unease.",
+          "example": "Anxiety can affect sleep."
+        },
+        {
+          "term": "empathy",
+          "ipa": "/ˈempəθi/",
+          "meaning": "sự thấu cảm",
+          "definition": "Understanding and sharing another person's feelings.",
+          "example": "Empathy is key in counselling."
+        },
+        {
+          "term": "motivation",
+          "ipa": "/ˌməʊtɪˈveɪʃən/",
+          "meaning": "động lực",
+          "definition": "The reason or drive to act.",
+          "example": "Motivation increased after feedback."
+        }
+      ],
+      "title": "3 Psychology English words in 30 seconds: anxiety, empathy, motivation #Shorts",
+      "caption": "• anxiety /æŋˈzaɪəti/ = lo âu\n• empathy /ˈempəθi/ = sự thấu cảm\n• motivation /ˌməʊtɪˈveɪʃən/ = động lực\n\nBạn đã biết mấy từ? Comment số 0–3 👇 Subscribe GE4u để học Psychology English miễn phí mỗi ngày.\n\n#PsychologyEnglish #hoctienganh #Shorts #GE4u",
+      "primary_metric": "views, average view duration",
+      "id": "2026-12-11-youtube-00-psychology",
+      "date": "2026-12-11",
+      "file": "2026-12-11-youtube-00-psychology.mp4",
+      "duration_s": 19.47
+    },
+    {
+      "discipline": "pharmaceutical-chemistry",
+      "discipline_vi": "Hóa dược",
+      "discipline_en": "Pharma Chemistry English",
+      "platform": "instagram",
+      "format": "quiz",
+      "hook_variant": "dare",
+      "hook": "Sinh viên Hóa dược có trả lời được không?",
+      "slot": 0,
+      "time": "18:00",
+      "voice": 3,
+      "terms": [
+        {
+          "term": "pH",
+          "ipa": "/ˌpiː ˈeɪtʃ/",
+          "meaning": "độ pH",
+          "definition": "A measure of how acidic or basic a solution is.",
+          "example": "Adjust the pH to seven."
+        }
+      ],
+      "quiz": {
+        "question": "A measure of how acidic or basic a solution is.",
+        "options": [
+          "isomer",
+          "pH",
+          "structure–activity relationship"
+        ],
+        "answer": "B"
+      },
+      "caption": "⚗️ Pharma Chemistry English quiz: \"A measure of how acidic or basic a solution is.\"\nA) isomer  B) pH  C) structure–activity relationship\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#PharmaChemistry #hoctienganh #sinhvien #Reels #GE4u",
+      "title": "Pharma Chemistry English quiz: P…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-11-instagram-00-pharmaceutical-chemistry",
+      "date": "2026-12-11",
+      "file": "2026-12-11-instagram-00-pharmaceutical-chemistry.mp4",
+      "duration_s": 13.13
+    },
+    {
+      "discipline": "pharmacy",
+      "discipline_vi": "Dược học",
+      "discipline_en": "Pharmacy English",
+      "platform": "tiktok",
+      "format": "quiz",
+      "hook_variant": "dare",
+      "hook": "Sinh viên Dược học có trả lời được không?",
+      "slot": 0,
+      "time": "20:10",
+      "voice": 1,
+      "terms": [
+        {
+          "term": "side effect",
+          "ipa": "/ˈsaɪd ɪˌfekt/",
+          "meaning": "tác dụng phụ",
+          "definition": "An unwanted effect of a medicine.",
+          "example": "Drowsiness is a common side effect."
+        }
+      ],
+      "quiz": {
+        "question": "An unwanted effect of a medicine.",
+        "options": [
+          "over-the-counter",
+          "side effect",
+          "prescription"
+        ],
+        "answer": "B"
+      },
+      "caption": "💊 Pharmacy English quiz: \"An unwanted effect of a medicine.\"\nA) over-the-counter  B) side effect  C) prescription\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#PharmacyEnglish #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
+      "title": "Pharmacy English quiz: S…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-11-tiktok-00-pharmacy",
+      "date": "2026-12-11",
+      "file": "2026-12-11-tiktok-00-pharmacy.mp4",
+      "duration_s": 12.67
+    }
+  ],
+  "threads": [
+    {
+      "id": "2026-12-11-threads-00-pharmaceutical-chemistry",
+      "time": "10:45",
+      "discipline": "pharmaceutical-chemistry",
+      "format": "quiz",
+      "topic": "tienganh",
+      "text": "⚗️ Pharma Chemistry English quiz: \"A measure of how acidic or basic a solution is.\"\nA) isomer  B) pH  C) structure–activity relationship\n\nComment A, B hoặc C trước khi xem đáp án 👇\n\n#tienganh"
+    }
+  ]
+}
