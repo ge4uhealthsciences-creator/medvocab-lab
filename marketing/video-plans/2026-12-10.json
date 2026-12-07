@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-10",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "phase": "quality: 12 videos, half clinical cases",
+  "rotation_day": 37,
+  "items": [
+    {
+      "discipline": "social-work",
+      "discipline_vi": "Công tác xã hội",
+      "discipline_en": "Social Work English",
+      "platform": "instagram",
+      "format": "quiz",
+      "hook_variant": "timer",
+      "hook": "3 giây. Chọn nhanh!",
+      "slot": 0,
+      "time": "09:30",
+      "voice": 3,
+      "terms": [
+        {
+          "term": "confidentiality",
+          "ipa": "/ˌkɒnfɪdenʃiˈæləti/",
+          "meaning": "tính bảo mật",
+          "definition": "Protection of private information under applicable rules.",
+          "example": "Confidentiality matters in client discussions."
+        }
+      ],
+      "quiz": {
+        "question": "Protection of private information under applicable rules.",
+        "options": [
+          "wellbeing",
+          "stigma",
+          "confidentiality"
+        ],
+        "answer": "C"
+      },
+      "caption": "🤝 Social Work English quiz: \"Protection of private information under applicable rules.\"\nA) wellbeing  B) stigma  C) confidentiality\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#SocialWorkEnglish #hoctienganh #sinhvien #Reels #GE4u",
+      "title": "Social Work English quiz: C…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-10-instagram-00-social-work",
+      "date": "2026-12-10",
+      "file": "2026-12-10-instagram-00-social-work.mp4",
+      "duration_s": 15.03
+    },
+    {
+      "discipline": "public-health",
+      "discipline_vi": "Y tế công cộng",
+      "discipline_en": "Public Health English",
+      "platform": "youtube",
+      "format": "three_terms",
+      "hook_variant": "list",
+      "hook": "3 từ bạn sẽ gặp khi học Y tế công cộng",
+      "slot": 0,
+      "time": "17:50",
+      "voice": 6,
+      "terms": [
+        {
+          "term": "health promotion",
+          "ipa": "/helθ prəˈməʊʃən/",
+          "meaning": "nâng cao sức khỏe",
+          "definition": "Enabling people to improve control over their health.",
+          "example": "Health promotion may include community education."
+        },
+        {
+          "term": "surveillance",
+          "ipa": "/sɜːˈveɪləns/",
+          "meaning": "giám sát dịch tễ",
+          "definition": "Ongoing collection and interpretation of health data.",
+          "example": "Surveillance can identify trends."
+        },
+        {
+          "term": "epidemic",
+          "ipa": "/ˌepɪˈdemɪk/",
+          "meaning": "dịch bệnh",
+          "definition": "A sudden increase in cases in a region.",
+          "example": "The epidemic peaked in March."
+        }
+      ],
+      "title": "3 Public Health English words in 30 seconds: health promotion, surveillance, epidemic #Shorts",
+      "caption": "• health promotion /helθ prəˈməʊʃən/ = nâng cao sức khỏe\n• surveillance /sɜːˈveɪləns/ = giám sát dịch tễ\n• epidemic /ˌepɪˈdemɪk/ = dịch bệnh\n\nBạn đã biết mấy từ? Comment số 0–3 👇 Subscribe GE4u để học Public Health English miễn phí mỗi ngày.\n\n#PublicHealthEnglish #hoctienganh #Shorts #GE4u",
+      "primary_metric": "views, average view duration",
+      "id": "2026-12-10-youtube-00-public-health",
+      "date": "2026-12-10",
+      "file": "2026-12-10-youtube-00-public-health.mp4",
+      "duration_s": 21.67
+    },
+    {
+      "discipline": "medical",
+      "discipline_vi": "Y khoa",
+      "discipline_en": "Medical English",
+      "platform": "tiktok",
+      "format": "case",
+      "hook_variant": "case",
+      "hook": "Mr. Dung, 58 · Cấp cứu",
+      "slot": 0,
+      "time": "19:10",
+      "voice": 1,
+      "terms": [],
+      "case": {
+        "id": 16,
+        "dept": "er",
+        "er": true,
+        "cc": "Đau thắt ngực trái lan tay trái, vã mồ hôi 1 giờ",
+        "who": "Mr. Dung, 58",
+        "vit": {
+          "hr": 98,
+          "bp": "150/90",
+          "sp": 95,
+          "t": 36.8
+        },
+        "says": "I've had a crushing pain in my chest for about an hour. It goes down my left arm.",
+        "options": [
+          {
+            "en": "This is probably reflux from your stomach.",
+            "ok": false,
+            "vi": "Trào ngược dạ dày – thực quản",
+            "why": "ST chênh lên vùng V1–V4 + đau kiểu đè ép lan tay trái → STEMI, không được bỏ sót."
+          },
+          {
+            "en": "It's a pulled muscle in your chest.",
+            "ok": false,
+            "vi": "Đau cơ thành ngực",
+            "why": "Đau cơ không gây ST chênh lên và troponin tăng."
+          },
+          {
+            "en": "You're having a heart attack. One of the arteries supplying your heart is blocked.",
+            "ok": true,
+            "vi": "Nhồi máu cơ tim cấp ST chênh lên (STEMI) thành trước",
+            "why": ""
+          }
+        ],
+        "src": [
+          "https://www.emrsscotland.org/s/CG008-Acute-Coronary-Syndromes-v2.pdf"
+        ],
+        "answer": "C",
+        "dept_vi": "Cấp cứu"
+      },
+      "title": "Đau thắt ngực trái lan tay trái, vã mồ hôi 1 giờ: bạn chẩn đoán gì? (Medical English)",
+      "cta": true,
+      "primary_metric": "average watch time, comments with A/B/C, game trial starts",
+      "caption": "🚑 Mr. Dung, 58 vào khoa Cấp cứu: \"I've had a crushing pain in my chest for about an hour. It goes down my left arm.\"\n(Đau thắt ngực trái lan tay trái, vã mồ hôi 1 giờ)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Trào ngược dạ dày – thực quản\nB) Đau cơ thành ngực\nC) Nhồi máu cơ tim cấp ST chênh lên (STEMI) thành trước\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#MedicalEnglish #TiengAnhYKhoa #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
+      "id": "2026-12-10-tiktok-00-medical",
+      "date": "2026-12-10",
+      "file": "2026-12-10-tiktok-00-medical.mp4",
+      "duration_s": 26.33
+    }
+  ],
+  "threads": [
+    {
+      "id": "2026-12-10-threads-00-social-work",
+      "time": "08:45",
+      "discipline": "social-work",
+      "format": "quiz",
+      "topic": "tienganh",
+      "text": "🤝 Social Work English quiz: \"Protection of private information under applicable rules.\"\nA) wellbeing  B) stigma  C) confidentiality\n\nComment A, B hoặc C trước khi xem đáp án 👇\n\n#tienganh"
+    }
+  ]
+}
