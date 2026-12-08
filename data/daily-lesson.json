@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-07",
-  "channel_id": "dentistry",
-  "discipline": "Dental English",
-  "topic": "Răng Hàm Mặt · Dental English",
-  "title": "GE4u Daily Practice: Dental English",
-  "objective": "Review three core terms and practise one knowledge check in Dental English.",
+  "date": "2026-12-08",
+  "channel_id": "medical",
+  "discipline": "Medical English",
+  "topic": "Y khoa · Medical English",
+  "title": "GE4u Daily Practice: Medical English",
+  "objective": "Review three core terms and practise one knowledge check in Medical English.",
   "vocabulary": [
     {
-      "term": "radiograph",
-      "ipa": "/ˈreɪdiəɡrɑːf/",
-      "meaning": "phim X-quang",
-      "definition": "An image produced using X-rays for diagnostic assessment.",
-      "example": "The dentist reviewed the dental radiograph."
+      "term": "physical examination",
+      "ipa": "/ˈfɪzɪkəl ɪɡˌzæmɪˈneɪʃən/",
+      "meaning": "khám thực thể",
+      "definition": "Assessment of the body for clinical signs.",
+      "example": "A physical examination was performed."
     },
     {
-      "term": "restoration",
-      "ipa": "/ˌrestəˈreɪʃən/",
-      "meaning": "phục hồi răng",
-      "definition": "A filling or other material used to restore damaged tooth structure.",
-      "example": "The restoration was checked for marginal integrity."
+      "term": "prognosis",
+      "ipa": "/prɒɡˈnəʊsɪs/",
+      "meaning": "tiên lượng",
+      "definition": "The expected course or outcome of a condition.",
+      "example": "The physician explained the prognosis."
     },
     {
-      "term": "extraction",
-      "ipa": "/ɪkˈstrækʃən/",
-      "meaning": "nhổ răng",
-      "definition": "The removal of a tooth from its socket.",
-      "example": "The dentist explained the extraction procedure."
+      "term": "symptom",
+      "ipa": "/ˈsɪmptəm/",
+      "meaning": "triệu chứng",
+      "definition": "A change in health noticed by a patient.",
+      "example": "The patient described each symptom."
     }
   ],
   "quiz": {
-    "question": "Which phrase means the main problem that brings a patient to seek care?",
+    "question": "Which term is defined as: Assessment of the body for clinical signs.",
     "options": [
-      "Follow-up appointment",
-      "Chief complaint",
-      "Informed consent"
+      "physical examination",
+      "prognosis",
+      "symptom"
     ],
-    "answer": "Chief complaint",
-    "explanation": "The chief complaint is the patient's main reason for seeking care."
+    "answer": "physical examination",
+    "explanation": "physical examination means Assessment of the body for clinical signs."
   },
   "source_mode": "curated-channel-data"
 }
