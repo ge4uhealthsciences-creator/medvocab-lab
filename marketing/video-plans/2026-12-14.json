@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-14",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "phase": "quality: 12 videos, half clinical cases",
+  "rotation_day": 41,
+  "items": [
+    {
+      "discipline": "medical",
+      "discipline_vi": "Y khoa",
+      "discipline_en": "Medical English",
+      "platform": "youtube",
+      "format": "case",
+      "hook_variant": "case",
+      "hook": "Ms. Nga, 45 · Nội tiết",
+      "slot": 0,
+      "time": "12:50",
+      "voice": 6,
+      "terms": [],
+      "case": {
+        "id": 42,
+        "dept": "endo",
+        "er": false,
+        "cc": "Mệt, tăng cân, sợ lạnh, táo bón",
+        "who": "Ms. Nga, 45",
+        "vit": {
+          "hr": 56,
+          "bp": "130/85",
+          "sp": 98,
+          "t": 36.1
+        },
+        "says": "I feel exhausted all the time, I've put on weight, and I'm always cold.",
+        "options": [
+          {
+            "en": "You're anaemic.",
+            "ok": false,
+            "vi": "Thiếu máu",
+            "why": "Xét nghiệm tuyến giáp bất thường rõ."
+          },
+          {
+            "en": "Your thyroid gland is underactive. This is hypothyroidism, probably from Hashimoto's disease.",
+            "ok": true,
+            "vi": "Suy giáp (Hashimoto)",
+            "why": ""
+          },
+          {
+            "en": "It's depression.",
+            "ok": false,
+            "vi": "Trầm cảm",
+            "why": "TSH cao, FT4 thấp → suy giáp."
+          }
+        ],
+        "src": null,
+        "answer": "B",
+        "dept_vi": "Nội tiết"
+      },
+      "title": "Mệt, tăng cân, sợ lạnh, táo bón: bạn chẩn đoán gì? (Medical English) #Shorts",
+      "cta": true,
+      "primary_metric": "average watch time, comments with A/B/C, game trial starts",
+      "caption": "🚑 Ms. Nga, 45 vào khoa Nội tiết: \"I feel exhausted all the time, I've put on weight, and I'm always cold.\"\n(Mệt, tăng cân, sợ lạnh, táo bón)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Thiếu máu\nB) Suy giáp (Hashimoto)\nC) Trầm cảm\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#MedicalEnglish #TiengAnhYKhoa #hoctienganh #Shorts #GE4u",
+      "id": "2026-12-14-youtube-00-medical",
+      "date": "2026-12-14",
+      "file": "2026-12-14-youtube-00-medical.mp4",
+      "duration_s": 28.17
+    },
+    {
+      "discipline": "public-health",
+      "discipline_vi": "Y tế công cộng",
+      "discipline_en": "Public Health English",
+      "platform": "instagram",
+      "format": "quiz",
+      "hook_variant": "dare",
+      "hook": "Sinh viên Y tế công cộng có trả lời được không?",
+      "slot": 0,
+      "time": "18:30",
+      "voice": 3,
+      "terms": [
+        {
+          "term": "burden of disease",
+          "ipa": "/ˌbɜːdn əv dɪˈziːz/",
+          "meaning": "gánh nặng bệnh tật",
+          "definition": "The overall impact of a disease on a population.",
+          "example": "The burden of disease from diabetes is rising."
+        }
+      ],
+      "quiz": {
+        "question": "The overall impact of a disease on a population.",
+        "options": [
+          "vaccination",
+          "burden of disease",
+          "outbreak"
+        ],
+        "answer": "B"
+      },
+      "caption": "🌍 Public Health English quiz: \"The overall impact of a disease on a population.\"\nA) vaccination  B) burden of disease  C) outbreak\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#PublicHealthEnglish #hoctienganh #sinhvien #Reels #GE4u",
+      "title": "Public Health English quiz: B…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-14-instagram-00-public-health",
+      "date": "2026-12-14",
+      "file": "2026-12-14-instagram-00-public-health.mp4",
+      "duration_s": 14.5
+    },
+    {
+      "discipline": "social-work",
+      "discipline_vi": "Công tác xã hội",
+      "discipline_en": "Social Work English",
+      "platform": "tiktok",
+      "format": "quiz",
+      "hook_variant": "dare",
+      "hook": "Sinh viên Công tác xã hội có trả lời được không?",
+      "slot": 0,
+      "time": "20:10",
+      "voice": 1,
+      "terms": [
+        {
+          "term": "follow-up",
+          "ipa": "/ˈfɒləʊ ʌp/",
+          "meaning": "theo dõi tiếp",
+          "definition": "Contact after an action to check progress.",
+          "example": "Schedule a follow-up in two weeks."
+        }
+      ],
+      "quiz": {
+        "question": "Contact after an action to check progress.",
+        "options": [
+          "risk assessment",
+          "follow-up",
+          "stigma"
+        ],
+        "answer": "B"
+      },
+      "caption": "🤝 Social Work English quiz: \"Contact after an action to check progress.\"\nA) risk assessment  B) follow-up  C) stigma\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#SocialWorkEnglish #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
+      "title": "Social Work English quiz: F…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-14-tiktok-00-social-work",
+      "date": "2026-12-14",
+      "file": "2026-12-14-tiktok-00-social-work.mp4",
+      "duration_s": 12.7
+    }
+  ],
+  "threads": [
+    {
+      "id": "2026-12-14-threads-00-social-work",
+      "time": "11:45",
+      "discipline": "social-work",
+      "format": "quiz",
+      "topic": "tienganh",
+      "text": "🤝 Social Work English quiz: \"Contact after an action to check progress.\"\nA) risk assessment  B) follow-up  C) stigma\n\nComment A, B hoặc C trước khi xem đáp án 👇\n\n#tienganh"
+    }
+  ]
+}
