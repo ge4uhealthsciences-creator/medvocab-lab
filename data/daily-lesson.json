@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-08",
-  "channel_id": "medical",
-  "discipline": "Medical English",
-  "topic": "Y khoa · Medical English",
-  "title": "GE4u Daily Practice: Medical English",
-  "objective": "Review three core terms and practise one knowledge check in Medical English.",
+  "date": "2026-12-09",
+  "channel_id": "pharmacy",
+  "discipline": "Pharmacy English",
+  "topic": "Dược học · Pharmacy English",
+  "title": "GE4u Daily Practice: Pharmacy English",
+  "objective": "Review three core terms and practise one knowledge check in Pharmacy English.",
   "vocabulary": [
     {
-      "term": "physical examination",
-      "ipa": "/ˈfɪzɪkəl ɪɡˌzæmɪˈneɪʃən/",
-      "meaning": "khám thực thể",
-      "definition": "Assessment of the body for clinical signs.",
-      "example": "A physical examination was performed."
+      "term": "dosage",
+      "ipa": "/ˈdəʊsɪdʒ/",
+      "meaning": "liều dùng",
+      "definition": "The amount and frequency of a medicine taken.",
+      "example": "Follow the prescribed dosage."
     },
     {
-      "term": "prognosis",
-      "ipa": "/prɒɡˈnəʊsɪs/",
-      "meaning": "tiên lượng",
-      "definition": "The expected course or outcome of a condition.",
-      "example": "The physician explained the prognosis."
+      "term": "drug interaction",
+      "ipa": "/drʌɡ ˌɪntərˈækʃən/",
+      "meaning": "tương tác thuốc",
+      "definition": "An effect when one substance affects another medicine.",
+      "example": "The pharmacist checked for drug interactions."
     },
     {
-      "term": "symptom",
-      "ipa": "/ˈsɪmptəm/",
-      "meaning": "triệu chứng",
-      "definition": "A change in health noticed by a patient.",
-      "example": "The patient described each symptom."
+      "term": "indication",
+      "ipa": "/ˌɪndɪˈkeɪʃən/",
+      "meaning": "chỉ định",
+      "definition": "A reason for using a medicine or treatment.",
+      "example": "The pharmacist checked the indication."
     }
   ],
   "quiz": {
-    "question": "Which term is defined as: Assessment of the body for clinical signs.",
+    "question": "Which term is defined as: The amount and frequency of a medicine taken.",
     "options": [
-      "physical examination",
-      "prognosis",
-      "symptom"
+      "dosage",
+      "drug interaction",
+      "indication"
     ],
-    "answer": "physical examination",
-    "explanation": "physical examination means Assessment of the body for clinical signs."
+    "answer": "dosage",
+    "explanation": "dosage means The amount and frequency of a medicine taken."
   },
   "source_mode": "curated-channel-data"
 }
