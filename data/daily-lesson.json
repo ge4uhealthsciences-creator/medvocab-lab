@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-09",
-  "channel_id": "pharmacy",
-  "discipline": "Pharmacy English",
-  "topic": "Dược học · Pharmacy English",
-  "title": "GE4u Daily Practice: Pharmacy English",
-  "objective": "Review three core terms and practise one knowledge check in Pharmacy English.",
+  "date": "2026-12-10",
+  "channel_id": "nursing",
+  "discipline": "Nursing English",
+  "topic": "Điều dưỡng · Nursing English",
+  "title": "GE4u Daily Practice: Nursing English",
+  "objective": "Review three core terms and practise one knowledge check in Nursing English.",
   "vocabulary": [
     {
-      "term": "dosage",
-      "ipa": "/ˈdəʊsɪdʒ/",
-      "meaning": "liều dùng",
-      "definition": "The amount and frequency of a medicine taken.",
-      "example": "Follow the prescribed dosage."
+      "term": "handover",
+      "ipa": "/ˈhændəʊvə/",
+      "meaning": "bàn giao ca",
+      "definition": "Transfer of relevant patient information.",
+      "example": "The nurse gave a structured handover."
     },
     {
-      "term": "drug interaction",
-      "ipa": "/drʌɡ ˌɪntərˈækʃən/",
-      "meaning": "tương tác thuốc",
-      "definition": "An effect when one substance affects another medicine.",
-      "example": "The pharmacist checked for drug interactions."
+      "term": "patient safety",
+      "ipa": "/ˈpeɪʃənt ˈseɪfti/",
+      "meaning": "an toàn người bệnh",
+      "definition": "Prevention of avoidable harm in healthcare.",
+      "example": "Patient safety is a priority."
     },
     {
-      "term": "indication",
-      "ipa": "/ˌɪndɪˈkeɪʃən/",
-      "meaning": "chỉ định",
-      "definition": "A reason for using a medicine or treatment.",
-      "example": "The pharmacist checked the indication."
+      "term": "vital signs",
+      "ipa": "/ˈvaɪtəl saɪnz/",
+      "meaning": "dấu hiệu sinh tồn",
+      "definition": "Measurements including pulse, respiration and blood pressure.",
+      "example": "The nurse recorded vital signs."
     }
   ],
   "quiz": {
-    "question": "Which term is defined as: The amount and frequency of a medicine taken.",
+    "question": "Which term is defined as: Transfer of relevant patient information.",
     "options": [
-      "dosage",
-      "drug interaction",
-      "indication"
+      "handover",
+      "patient safety",
+      "vital signs"
     ],
-    "answer": "dosage",
-    "explanation": "dosage means The amount and frequency of a medicine taken."
+    "answer": "handover",
+    "explanation": "handover means Transfer of relevant patient information."
   },
   "source_mode": "curated-channel-data"
 }
