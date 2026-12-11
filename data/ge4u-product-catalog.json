@@ -2,7 +2,7 @@
   "title": "GE4u Health Sciences Product Catalogue",
   "currency": "VND",
   "pilot_price": 99000,
-  "price_status": "pilot",
+  "price_status": "confirmed",
   "products": [
     {
       "id": "dentistry",
