@@ -223,10 +223,13 @@ products_ui = (ROOT / "ge4u-products.html").read_text(encoding="utf-8")
 for marker in ("Chọn mua bộ này", "Gửi yêu cầu mua", "name=\"product\"", "name=\"consent\"", "name=\"website\""):
     if marker not in products_ui:
         raise SystemExit(f"FAIL: catalogue purchase flow missing {marker}")
-if "data.pilot_price" not in products_ui or "Giá thử nghiệm, chưa phải giá bán được xác nhận" not in products_ui:
-    raise SystemExit("FAIL: catalogue purchase cards must show the configured pilot price with a clear disclaimer")
+if "data.pilot_price" not in products_ui or "Thanh toán bằng mã QR ngân hàng" not in products_ui:
+    raise SystemExit("FAIL: catalogue purchase cards must show the configured price and the QR payment note")
+gs_src = (ROOT / "google-apps-script" / "Code.gs").read_text(encoding="utf-8")
+if "paymentBlock_(orderId)" not in gs_src or "addInfo=\" + encodeURIComponent(orderId)" not in gs_src:
+    raise SystemExit("FAIL: order confirmation page must show a VietQR with the order id as transfer note")
 if "function chooseProduct" not in products_ui or "select.value=id" not in products_ui:
     raise SystemExit("FAIL: selecting a product card must preselect that product in the order form")
 if products_ui.count("p.products") > 0:
     raise SystemExit("FAIL: purchase UI contains an unexpected products variable")
-print("PASS: all-discipline purchase CTA, product preselection, consent/honeypot and pilot-price disclaimer")
+print("PASS: all-discipline purchase CTA, product preselection, consent/honeypot and QR payment note")
