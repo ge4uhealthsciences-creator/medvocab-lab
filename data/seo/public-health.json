@@ -1,0 +1,194 @@
+{
+ "slug": "tieng-anh-y-te-cong-cong",
+ "vi": "Y tế công cộng",
+ "en": "Public Health English",
+ "keyword": "tiếng Anh y tế công cộng",
+ "title": "Tiếng Anh y tế công cộng: từ vựng dịch tễ và bài luyện",
+ "meta": "Học tiếng Anh y tế công cộng miễn phí: từ vựng dịch tễ học có IPA và nghĩa tiếng Việt, học liệu chuyên sâu về đọc và trình bày số liệu, trắc nghiệm có giải thích.",
+ "intro": [
+  "Tiếng Anh y tế công cộng giúp sinh viên đọc báo cáo của WHO, bài báo dịch tễ và trình bày kết quả nghiên cứu cộng đồng. Các thuật ngữ dưới đây có phiên âm, nghĩa tiếng Việt và ví dụ.",
+  "Học liệu chuyên sâu tập trung vào cách đọc và nói về số liệu dịch tễ như tỷ lệ hiện mắc, tỷ lệ mới mắc và nguy cơ tương đối, vì đây là phần dễ nhầm nhất khi viết luận văn và báo cáo."
+ ],
+ "deep": {
+  "title": "Đọc và trình bày số liệu dịch tễ bằng tiếng Anh",
+  "outcomes": [
+   "Phân biệt prevalence, incidence và các chỉ số nguy cơ.",
+   "Mô tả thiết kế nghiên cứu và mẫu nghiên cứu.",
+   "Trình bày kết quả có khoảng tin cậy bằng câu chuẩn."
+  ],
+  "terms": [
+   {
+    "term": "prevalence",
+    "ipa": "/ˈprevələns/",
+    "vi": "tỷ lệ hiện mắc",
+    "word_parts": "prevail + -ence",
+    "definition": "The proportion of a population that has a condition at a given time.",
+    "collocations": [
+     "prevalence of hypertension",
+     "point prevalence"
+    ],
+    "example": "The prevalence of hypertension was 25%.",
+    "confusion": "Khác incidence (ca mới trong một khoảng thời gian)."
+   },
+   {
+    "term": "incidence",
+    "ipa": "/ˈɪnsɪdəns/",
+    "vi": "tỷ lệ mới mắc",
+    "word_parts": "incident + -ence",
+    "definition": "The number of new cases in a population over a period of time.",
+    "collocations": [
+     "incidence rate",
+     "annual incidence"
+    ],
+    "example": "The annual incidence was 12 per 100,000.",
+    "confusion": "Luôn nêu mẫu số và khoảng thời gian."
+   },
+   {
+    "term": "cross-sectional study",
+    "ipa": "/ˌkrɒs ˈsekʃənəl ˈstʌdi/",
+    "vi": "nghiên cứu cắt ngang",
+    "word_parts": "cross + section + -al",
+    "definition": "A study that measures exposure and outcome at one point in time.",
+    "collocations": [
+     "conduct a cross-sectional study",
+     "cross-sectional survey"
+    ],
+    "example": "We conducted a cross-sectional study in three districts.",
+    "confusion": "Không chứng minh được quan hệ nhân quả."
+   },
+   {
+    "term": "cohort",
+    "ipa": "/ˈkəʊhɔːt/",
+    "vi": "đoàn hệ",
+    "word_parts": "cohort",
+    "definition": "A group of people followed over time.",
+    "collocations": [
+     "cohort study",
+     "birth cohort"
+    ],
+    "example": "The cohort was followed for five years.",
+    "confusion": "Prospective = tiến cứu; retrospective = hồi cứu."
+   },
+   {
+    "term": "relative risk",
+    "ipa": "/ˈrelətɪv rɪsk/",
+    "vi": "nguy cơ tương đối",
+    "word_parts": "relative + risk",
+    "definition": "The ratio of risk in an exposed group to risk in an unexposed group.",
+    "collocations": [
+     "relative risk of 2.1",
+     "calculate the relative risk"
+    ],
+    "example": "Smokers had a relative risk of 2.1 compared with non-smokers.",
+    "confusion": "Viết tắt RR; khác odds ratio (OR)."
+   },
+   {
+    "term": "confidence interval",
+    "ipa": "/ˈkɒnfɪdəns ˈɪntəvəl/",
+    "vi": "khoảng tin cậy",
+    "word_parts": "confide + -ence; inter- + val",
+    "definition": "A range of values likely to contain the true population value.",
+    "collocations": [
+     "95% confidence interval",
+     "narrow confidence interval"
+    ],
+    "example": "RR 2.1 (95% CI 1.4 to 3.2).",
+    "confusion": "Viết tắt CI; đọc “ninety-five percent C-I”."
+   },
+   {
+    "term": "determinant",
+    "ipa": "/dɪˈtɜːmɪnənt/",
+    "vi": "yếu tố quyết định",
+    "word_parts": "determine + -ant",
+    "definition": "A factor that influences health.",
+    "collocations": [
+     "social determinants of health",
+     "key determinant"
+    ],
+    "example": "Income is a key social determinant of health.",
+    "confusion": "Thường dùng số nhiều: determinants."
+   },
+   {
+    "term": "intervention",
+    "ipa": "/ˌɪntəˈvenʃən/",
+    "vi": "can thiệp",
+    "word_parts": "inter- (between) + vene (come) + -tion",
+    "definition": "An action or programme intended to improve health.",
+    "collocations": [
+     "community intervention",
+     "evaluate the intervention"
+    ],
+    "example": "The intervention reduced salt intake by 15%.",
+    "confusion": "Động từ: intervene."
+   }
+  ],
+  "case": {
+   "title": "Trình bày kết quả khảo sát cộng đồng",
+   "scenario": "You present results of a community survey on hypertension at a seminar. Describe the design, sample and main findings. This scenario is for language practice only.",
+   "model_response": "We conducted a cross-sectional study of 1,200 adults in three districts. The prevalence of hypertension was 25 percent. People with high salt intake were more likely to have hypertension, with a relative risk of 1.8 and a 95 percent confidence interval of 1.3 to 2.4.",
+   "target_collocations": [
+    "conducted a cross-sectional study",
+    "the prevalence of",
+    "were more likely to",
+    "95 percent confidence interval"
+   ]
+  },
+  "quiz": [
+   {
+    "q": "New cases over a period of time describe…",
+    "options": [
+     "incidence",
+     "prevalence",
+     "mortality"
+    ],
+    "answer": "incidence",
+    "explanation": "Incidence counts new cases."
+   },
+   {
+    "q": "A study measuring exposure and outcome at one time point is…",
+    "options": [
+     "cross-sectional",
+     "cohort",
+     "randomised"
+    ],
+    "answer": "cross-sectional",
+    "explanation": "Cross-sectional studies are a snapshot."
+   },
+   {
+    "q": "RR stands for…",
+    "options": [
+     "relative risk",
+     "risk reduction rate",
+     "rate ratio only"
+    ],
+    "answer": "relative risk",
+    "explanation": "RR compares risk in two groups."
+   },
+   {
+    "q": "Which phrase reports a CI correctly?",
+    "options": [
+     "95% CI 1.3 to 2.4",
+     "CI is 95 percents",
+     "with confidence 1.3–2.4%"
+    ],
+    "answer": "95% CI 1.3 to 2.4",
+    "explanation": "Give the level and the two limits."
+   }
+  ]
+ },
+ "faq": [
+  [
+   "Prevalence và incidence khác nhau thế nào?",
+   "Prevalence là tỷ lệ đang mắc tại một thời điểm; incidence là số ca mới trong một khoảng thời gian."
+  ],
+  [
+   "Có cần tiếng Anh để đọc tài liệu WHO?",
+   "Nhiều báo cáo của WHO có bản tiếng Anh trước, nên nắm từ vựng dịch tễ giúp đọc nhanh và chính xác hơn."
+  ],
+  [
+   "Bộ học liệu Y tế công cộng gồm những gì?",
+   "Khoảng 100 thuật ngữ theo chuyên đề, flashcard nghe phát âm, kéo thả nối nghĩa, trắc nghiệm, phần tiền tố – gốc từ – hậu tố và bản PDF in được kèm đáp án."
+  ]
+ ],
+ "id": "public-health"
+}

@@ -1,0 +1,194 @@
+{
+ "slug": "tieng-anh-rang-ham-mat",
+ "vi": "Răng Hàm Mặt",
+ "en": "Dental English",
+ "keyword": "tiếng Anh nha khoa",
+ "title": "Tiếng Anh nha khoa (Răng Hàm Mặt): từ vựng và bài luyện",
+ "meta": "Học tiếng Anh nha khoa miễn phí: từ vựng Răng Hàm Mặt có IPA và nghĩa tiếng Việt, học liệu chuyên sâu về giải thích điều trị cho bệnh nhân và trắc nghiệm.",
+ "intro": [
+  "Tiếng Anh nha khoa giúp sinh viên và bác sĩ Răng Hàm Mặt đọc tài liệu, ghi hồ sơ và giải thích điều trị cho bệnh nhân. Các thuật ngữ dưới đây gồm giải phẫu răng, bệnh lý và thủ thuật thường gặp, mỗi từ có phiên âm, nghĩa và ví dụ.",
+  "Học liệu chuyên sâu tập trung vào cách giải thích một điều trị và xin đồng ý của bệnh nhân, vì đây là kỹ năng giao tiếp dùng hằng ngày ở phòng khám. Cuối trang có tình huống mẫu và bài trắc nghiệm."
+ ],
+ "deep": {
+  "title": "Giải thích điều trị nha khoa cho bệnh nhân",
+  "outcomes": [
+   "Giải thích một thủ thuật bằng từ ngữ thường ngày thay cho thuật ngữ chuyên môn.",
+   "Nói rõ lợi ích, rủi ro và lựa chọn khác khi xin đồng ý.",
+   "Kiểm tra bệnh nhân đã hiểu bằng câu hỏi mở."
+  ],
+  "terms": [
+   {
+    "term": "dental caries",
+    "ipa": "/ˈdentəl ˈkeəriːz/",
+    "vi": "sâu răng",
+    "word_parts": "dent- (tooth) + -al; caries (decay)",
+    "definition": "Destruction of tooth tissue caused by acids produced by bacteria.",
+    "collocations": [
+     "dental caries",
+     "caries risk"
+    ],
+    "example": "The X-ray shows dental caries on the lower molar.",
+    "confusion": "Với bệnh nhân, nói tooth decay hoặc a cavity."
+   },
+   {
+    "term": "root canal treatment",
+    "ipa": "/ruːt kəˈnæl ˈtriːtmənt/",
+    "vi": "điều trị tủy",
+    "word_parts": "root + canal + treatment",
+    "definition": "Removal of infected or inflamed pulp from inside the tooth, followed by cleaning and filling of the canals.",
+    "collocations": [
+     "need root canal treatment",
+     "complete root canal treatment"
+    ],
+    "example": "This tooth needs root canal treatment to save it.",
+    "confusion": "Thuật ngữ chuyên môn: endodontic treatment."
+   },
+   {
+    "term": "pulp",
+    "ipa": "/pʌlp/",
+    "vi": "tủy răng",
+    "word_parts": "pulp",
+    "definition": "The soft tissue inside the tooth containing nerves and blood vessels.",
+    "collocations": [
+     "inflamed pulp",
+     "pulp exposure"
+    ],
+    "example": "The decay has reached the pulp.",
+    "confusion": "Pulpitis = viêm tủy."
+   },
+   {
+    "term": "extraction",
+    "ipa": "/ɪkˈstrækʃən/",
+    "vi": "nhổ răng",
+    "word_parts": "ex- (out) + tract (pull) + -ion",
+    "definition": "Removal of a tooth from its socket.",
+    "collocations": [
+     "tooth extraction",
+     "simple extraction"
+    ],
+    "example": "If we cannot save the tooth, the other option is extraction.",
+    "confusion": "Với bệnh nhân có thể nói take the tooth out."
+   },
+   {
+    "term": "local anaesthetic",
+    "ipa": "/ˈləʊkəl ˌænəsˈθetɪk/",
+    "vi": "thuốc tê tại chỗ",
+    "word_parts": "an- (without) + aesthe- (sensation) + -tic",
+    "definition": "A medicine that numbs a small area of the body.",
+    "collocations": [
+     "give a local anaesthetic",
+     "the area will feel numb"
+    ],
+    "example": "I will give you a local anaesthetic, so you should not feel pain.",
+    "confusion": "Anh Mỹ viết anesthetic."
+   },
+   {
+    "term": "gingivitis",
+    "ipa": "/ˌdʒɪndʒɪˈvaɪtɪs/",
+    "vi": "viêm nướu",
+    "word_parts": "gingiv- (gum) + -itis (inflammation)",
+    "definition": "Inflammation of the gums, often with bleeding on brushing.",
+    "collocations": [
+     "signs of gingivitis",
+     "bleeding gums"
+    ],
+    "example": "Your gums bleed when you brush, which suggests gingivitis.",
+    "confusion": "Nặng hơn là periodontitis (viêm nha chu)."
+   },
+   {
+    "term": "crown",
+    "ipa": "/kraʊn/",
+    "vi": "mão răng / thân răng",
+    "word_parts": "crown",
+    "definition": "The visible part of a tooth, or a cap that covers a damaged tooth.",
+    "collocations": [
+     "fit a crown",
+     "porcelain crown"
+    ],
+    "example": "After root canal treatment, a crown can protect the tooth.",
+    "confusion": "Một từ hai nghĩa: phần thân răng tự nhiên và mão phục hình."
+   },
+   {
+    "term": "informed consent",
+    "ipa": "/ɪnˈfɔːmd kənˈsent/",
+    "vi": "đồng ý sau khi được giải thích",
+    "word_parts": "informed + consent",
+    "definition": "Agreement to treatment given after understanding its benefits, risks and alternatives.",
+    "collocations": [
+     "obtain informed consent",
+     "sign the consent form"
+    ],
+    "example": "Before we start, I need your informed consent.",
+    "confusion": "Phải nói cả lựa chọn khác, kể cả không điều trị."
+   }
+  ],
+  "case": {
+   "title": "Đề nghị điều trị tủy",
+   "scenario": "A patient has severe toothache. The tooth can be saved with root canal treatment. Explain the options in plain English. This scenario is for language practice only.",
+   "model_response": "The decay has reached the nerve inside your tooth, which is why it hurts. We have two options: we can clean out the inside of the tooth and seal it, which is called root canal treatment, or we can take the tooth out. I will numb the area first. Do you have any questions about either option?",
+   "target_collocations": [
+    "the decay has reached",
+    "we have two options",
+    "I will numb the area first",
+    "do you have any questions"
+   ]
+  },
+  "quiz": [
+   {
+    "q": "In plain English, “dental caries” is…",
+    "options": [
+     "tooth decay",
+     "gum disease",
+     "a crown"
+    ],
+    "answer": "tooth decay",
+    "explanation": "Caries is the technical term for tooth decay."
+   },
+   {
+    "q": "Inflammation of the gums is…",
+    "options": [
+     "gingivitis",
+     "pulpitis",
+     "extraction"
+    ],
+    "answer": "gingivitis",
+    "explanation": "gingiv- means gum and -itis means inflammation."
+   },
+   {
+    "q": "Informed consent must include…",
+    "options": [
+     "benefits, risks and alternatives",
+     "only the price",
+     "only the benefits"
+    ],
+    "answer": "benefits, risks and alternatives",
+    "explanation": "Patients need all three to decide."
+   },
+   {
+    "q": "“I will numb the area first” refers to…",
+    "options": [
+     "local anaesthetic",
+     "extraction",
+     "crown"
+    ],
+    "answer": "local anaesthetic",
+    "explanation": "A local anaesthetic numbs a small area."
+   }
+  ]
+ },
+ "faq": [
+  [
+   "Tiếng Anh Răng Hàm Mặt có khó không?",
+   "Phần lớn thuật ngữ được ghép từ các gốc từ như dent-, gingiv-, -itis, -ectomy. Học các gốc từ này giúp bạn tự đoán nghĩa nhiều từ mới."
+  ],
+  [
+   "Có nên nói thuật ngữ chuyên môn với bệnh nhân?",
+   "Không nên. Hãy dùng từ thường ngày như tooth decay thay cho dental caries, rồi hỏi lại để chắc bệnh nhân đã hiểu."
+  ],
+  [
+   "Bộ học liệu Răng Hàm Mặt gồm những gì?",
+   "Khoảng 100 thuật ngữ theo chuyên đề, flashcard nghe phát âm, kéo thả nối nghĩa, trắc nghiệm, phần tiền tố – gốc từ – hậu tố và bản PDF in được kèm đáp án."
+  ]
+ ],
+ "id": "dentistry"
+}

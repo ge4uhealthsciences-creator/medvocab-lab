@@ -1,0 +1,194 @@
+{
+ "slug": "tieng-anh-ho-sinh",
+ "vi": "Hộ sinh",
+ "en": "Midwifery English",
+ "keyword": "tiếng Anh hộ sinh",
+ "title": "Tiếng Anh hộ sinh: từ vựng chăm sóc thai sản và bài luyện",
+ "meta": "Học tiếng Anh hộ sinh miễn phí: từ vựng có IPA và nghĩa tiếng Việt, học liệu chuyên sâu về theo dõi chuyển dạ, tình huống và trắc nghiệm.",
+ "intro": [
+  "Tiếng Anh hộ sinh giúp nữ hộ sinh trao đổi với sản phụ, đọc hướng dẫn chuyên môn và ghi chép quá trình chuyển dạ. Các thuật ngữ dưới đây xoay quanh khám thai, chuyển dạ và chăm sóc sau sinh, mỗi từ có phiên âm, nghĩa và ví dụ.",
+  "Học liệu chuyên sâu tập trung vào theo dõi chuyển dạ, vì đây là lúc thông tin phải được báo cáo chính xác và kịp thời. Hãy luyện với tình huống mẫu rồi làm bài trắc nghiệm cuối trang."
+ ],
+ "deep": {
+  "title": "Theo dõi chuyển dạ bằng tiếng Anh",
+  "outcomes": [
+   "Gọi đúng tên các giai đoạn chuyển dạ và các thông số theo dõi.",
+   "Giải thích cho sản phụ các bước theo dõi bằng câu đơn giản.",
+   "Báo cáo bất thường cho bác sĩ sản khoa theo trình tự rõ ràng."
+  ],
+  "terms": [
+   {
+    "term": "labour",
+    "ipa": "/ˈleɪbə/",
+    "vi": "chuyển dạ",
+    "word_parts": "labour (work)",
+    "definition": "The process of childbirth, from the start of regular contractions to delivery of the placenta.",
+    "collocations": [
+     "in labour",
+     "established labour"
+    ],
+    "example": "She has been in established labour since 3 a.m.",
+    "confusion": "Anh Mỹ viết labor."
+   },
+   {
+    "term": "contraction",
+    "ipa": "/kənˈtrækʃən/",
+    "vi": "cơn co tử cung",
+    "word_parts": "con- (together) + tract (draw) + -ion",
+    "definition": "A tightening of the uterine muscle during labour.",
+    "collocations": [
+     "regular contractions",
+     "contractions every three minutes"
+    ],
+    "example": "Her contractions are coming every three minutes.",
+    "confusion": "Đếm số cơn trong 10 phút để mô tả tần số."
+   },
+   {
+    "term": "cervical dilatation",
+    "ipa": "/səˈvaɪkəl ˌdaɪləˈteɪʃən/",
+    "vi": "độ mở cổ tử cung",
+    "word_parts": "cervic- (neck, cervix) + -al; dilat- (widen) + -ation",
+    "definition": "The opening of the cervix, measured in centimetres.",
+    "collocations": [
+     "cervical dilatation of 6 cm",
+     "fully dilated"
+    ],
+    "example": "On examination, the cervix was 6 centimetres dilated.",
+    "confusion": "Fully dilated = mở trọn (10 cm)."
+   },
+   {
+    "term": "fetal heart rate",
+    "ipa": "/ˈfiːtəl hɑːt reɪt/",
+    "vi": "nhịp tim thai",
+    "word_parts": "fet- (fetus) + -al; heart rate",
+    "definition": "The number of fetal heartbeats per minute.",
+    "collocations": [
+     "monitor the fetal heart rate",
+     "baseline fetal heart rate"
+    ],
+    "example": "The fetal heart rate is 140 beats per minute.",
+    "confusion": "Anh Anh cũ có thể viết foetal; nên dùng fetal."
+   },
+   {
+    "term": "partograph",
+    "ipa": "/ˈpɑːtəɡrɑːf/",
+    "vi": "biểu đồ chuyển dạ",
+    "word_parts": "parto- (birth) + -graph (record)",
+    "definition": "A chart used to record the progress of labour and the condition of mother and fetus.",
+    "collocations": [
+     "plot on the partograph",
+     "partograph alert line"
+    ],
+    "example": "Her progress crossed the alert line on the partograph.",
+    "confusion": "Một số nơi dùng labour care guide thay cho partograph."
+   },
+   {
+    "term": "rupture of membranes",
+    "ipa": "/ˈrʌptʃə əv ˈmembreɪnz/",
+    "vi": "vỡ ối",
+    "word_parts": "rupture + of + membranes",
+    "definition": "The breaking of the amniotic sac, releasing amniotic fluid.",
+    "collocations": [
+     "spontaneous rupture of membranes",
+     "artificial rupture of membranes"
+    ],
+    "example": "Spontaneous rupture of membranes occurred at 2 a.m. with clear fluid.",
+    "confusion": "Mô tả kèm màu dịch ối: clear, meconium-stained."
+   },
+   {
+    "term": "postpartum haemorrhage",
+    "ipa": "/ˌpəʊstˈpɑːtəm ˈhemərɪdʒ/",
+    "vi": "băng huyết sau sinh",
+    "word_parts": "post- (after) + partum (birth); haem- (blood) + -rrhage (burst)",
+    "definition": "Excessive bleeding after birth.",
+    "collocations": [
+     "risk of postpartum haemorrhage",
+     "manage postpartum haemorrhage"
+    ],
+    "example": "She is at increased risk of postpartum haemorrhage.",
+    "confusion": "Viết tắt PPH; Anh Mỹ viết hemorrhage."
+   },
+   {
+    "term": "skin-to-skin contact",
+    "ipa": "/skɪn tə skɪn ˈkɒntækt/",
+    "vi": "da kề da",
+    "word_parts": "skin + to + skin + contact",
+    "definition": "Placing the naked newborn on the mother's bare chest after birth.",
+    "collocations": [
+     "immediate skin-to-skin contact",
+     "support skin-to-skin"
+    ],
+    "example": "We encourage skin-to-skin contact straight after birth.",
+    "confusion": "Dùng dấu gạch nối khi làm tính từ."
+   }
+  ],
+  "case": {
+   "title": "Báo cáo nhịp tim thai bất thường",
+   "scenario": "During labour, you notice the fetal heart rate is persistently higher than the woman's usual baseline. You inform the obstetrician. This scenario is for language practice only.",
+   "model_response": "I am calling about Ms Lan in room 4, 39 weeks, in established labour. Her cervix was 7 centimetres dilated an hour ago. The fetal heart rate has been around 175 beats per minute for the last 20 minutes. I am concerned and would like you to review her now.",
+   "target_collocations": [
+    "in established labour",
+    "centimetres dilated",
+    "fetal heart rate has been",
+    "I would like you to review her now"
+   ]
+  },
+  "quiz": [
+   {
+    "q": "The opening of the cervix in centimetres is called…",
+    "options": [
+     "cervical dilatation",
+     "contraction",
+     "rupture"
+    ],
+    "answer": "cervical dilatation",
+    "explanation": "Dilatation is measured in centimetres."
+   },
+   {
+    "q": "PPH stands for…",
+    "options": [
+     "postpartum haemorrhage",
+     "partograph phase",
+     "post-procedure hypertension"
+    ],
+    "answer": "postpartum haemorrhage",
+    "explanation": "PPH means excessive bleeding after birth."
+   },
+   {
+    "q": "“Contractions every three minutes” describes their…",
+    "options": [
+     "frequency",
+     "duration",
+     "strength"
+    ],
+    "answer": "frequency",
+    "explanation": "How often contractions occur is their frequency."
+   },
+   {
+    "q": "A chart recording the progress of labour is a…",
+    "options": [
+     "partograph",
+     "fluid chart",
+     "drug chart"
+    ],
+    "answer": "partograph",
+    "explanation": "The partograph records labour progress and maternal and fetal condition."
+   }
+  ]
+ },
+ "faq": [
+  [
+   "Nữ hộ sinh cần tiếng Anh ở mức nào?",
+   "Đủ để đọc hướng dẫn chuyên môn, ghi chép bằng thuật ngữ chuẩn và giải thích các bước chăm sóc cho sản phụ bằng câu đơn giản."
+  ],
+  [
+   "Nên học labour hay labor?",
+   "Cả hai đều đúng: labour là Anh Anh, labor là Anh Mỹ. Nên chọn một kiểu và dùng nhất quán."
+  ],
+  [
+   "Bộ học liệu Hộ sinh gồm những gì?",
+   "Khoảng 100 thuật ngữ theo chuyên đề, flashcard nghe phát âm, kéo thả nối nghĩa, trắc nghiệm, phần tiền tố – gốc từ – hậu tố và bản PDF in được kèm đáp án."
+  ]
+ ],
+ "id": "midwifery"
+}
