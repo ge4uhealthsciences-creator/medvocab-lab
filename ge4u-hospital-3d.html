@@ -78,6 +78,8 @@ html,body{font-family:"Plus Jakarta Sans","Trebuchet MS","Segoe UI",sans-serif;c
 .note{border-radius:10px}
 #toast{background:var(--rose);border-radius:12px;font-weight:700;box-shadow:0 8px 20px rgba(229,72,77,.35)}
 @media (prefers-reduced-motion:reduce){.big,.opt{transition:none}.big:hover{transform:none}}
+#goNext{margin-top:6px;border:0;border-radius:10px;padding:7px 12px;font:inherit;font-weight:700;background:#087e83;color:#fff;cursor:pointer}
+body.nogl{background:linear-gradient(180deg,#d6eef7,#bfe0f0)}body.nogl #joy{display:none}
 </style>
 </head>
 <body>
@@ -2120,7 +2122,8 @@ let mode=null,busy=true,keys={},joy={x:0,z:0},P=null,near=null,curF=1,score=0,do
 // ===================== 3D: VẬT LIỆU & HÌNH KHỐI =====================
 const scene=new THREE.Scene();scene.background=new THREE.Color(0xbfe0f0);
 const cam=new THREE.PerspectiveCamera(55,innerWidth/innerHeight,.1,300);
-const LOWP=matchMedia('(pointer:coarse)').matches||(navigator.hardwareConcurrency||8)<=4;const ren=new THREE.WebGLRenderer({antialias:!LOWP,powerPreference:'high-performance'});ren.setPixelRatio(Math.min(devicePixelRatio,LOWP?1.5:2));ren.setSize(innerWidth,innerHeight);document.body.prepend(ren.domElement);
+const LOWP=matchMedia('(pointer:coarse)').matches||(navigator.hardwareConcurrency||8)<=4;// No WebGL (3D switched off, old phone, some in-app browsers): keep the game playable as conversations only, instead of a dead menu.
+let NOGL=false;const ren=(()=>{try{return new THREE.WebGLRenderer({antialias:!LOWP,powerPreference:'high-performance'})}catch(e){NOGL=true;const c=document.createElement('canvas');c.id='noglbg';return{domElement:c,shadowMap:{},setPixelRatio(){},setSize(){},render(){}}}})();ren.setPixelRatio(Math.min(devicePixelRatio,LOWP?1.5:2));ren.setSize(innerWidth,innerHeight);document.body.prepend(ren.domElement);
 scene.add(new THREE.HemisphereLight(0xffffff,0x8899aa,.85));const dl=new THREE.DirectionalLight(0xfff4e0,.7);dl.position.set(8,20,10);scene.add(dl);scene.add(dl.target);
 scene.fog=new THREE.Fog(0xbfe0f0,45,140);
 if(!LOWP){ren.shadowMap.enabled=true;ren.shadowMap.type=THREE.PCFSoftShadowMap;dl.castShadow=true;dl.shadow.mapSize.set(2048,2048);Object.assign(dl.shadow.camera,{left:-18,right:18,top:18,bottom:-18,near:1,far:60});dl.shadow.bias=-.0008}
@@ -2752,8 +2755,12 @@ function debrief(cs){const src=cs._src||cs,box=document.createElement('div');box
 
 // ===================== HUD, MENU, THANG MÁY =====================
 const tgt=()=>mode=='P'&&J[ji]?NP[J[ji].to]:(mode=='D'||mode=='R')&&pat?{g:pat,f:spD.f}:null;
+function goNext(){if(mode!='P'||busy)return;const s=J[ji],t=s&&NP[s.to];if(!t)return;busy=true;
+  const rk=s.to.replace('doc_',''),nm=s.to=='park'?'Car park':R[rk]?R[rk].n:'Next stop';fadeTo('⏩ '+nm,()=>{setFloor(t.f);const g=t.g.position,ry=t.g.rotation?t.g.rotation.y:0;let x=g.x+Math.sin(ry)*1.4,z=g.z+Math.cos(ry)*1.4;
+    if(!allowed(x,z)){for(const a of [0,1,2,3,4,5,6,7].map(i=>i*Math.PI/4)){const X=g.x+Math.sin(a)*1.4,Z=g.z+Math.cos(a)*1.4;if(allowed(X,Z)){x=X;z=Z;break}}}
+    P.position.set(x,0,z);P.rotation.y=Math.atan2(g.x-x,g.z-z);cam.position.set(x,10.5,z+7.5);near=t;busy=false;hud();talk()})}
 function hud(){let h='';
-  if(mode=='P'){const s=J[ji],t=s&&NP[s.to];h='🧑‍🦱 <b>'+PC.who+'</b> · '+PC.cc+'<br>'+(s?(ji+1)+'/'+J.length+' · '+s.h+(t&&t.f!=curF?'<br>🛗 Take the elevator (east end of the corridor) to <b>floor '+t.f+'</b>':''):'')}
+  if(mode=='P'){const s=J[ji],t=s&&NP[s.to];h='🧑‍🦱 <b>'+PC.who+'</b> · '+PC.cc+'<br>'+(s?(ji+1)+'/'+J.length+' · '+s.h+(t&&t.f!=curF&&!NOGL?'<br>🛗 Take the elevator (east end of the corridor) to <b>floor '+t.f+'</b>':'')+'<br><button id="goNext">⏩ '+(NOGL?'Start this conversation':'Go there now')+'</button>':'')}
   else if(mode=='D')h='🩺 <b>Doctor · '+spD.vi+'</b> · room '+spD.no+'<br>Ca: '+(cur?cur.cc+' — '+cur.who:'')+(cur&&cur._k=='c'?' · <b>full consultation</b>':cur&&cur._k=='g'?' · ⚡ scripted':'');
   else if(mode=='R')h='🎭 <b>'+spD.pf.vi+'</b> ('+spD.pf.n+') · '+spD.vi+'<br>Scenario: '+(cur?cur.cc+' — '+cur.who:'');
   else if(mode=='T')h='🚶 Free tour · Floor '+curF+'<br><small>'+FLOORS[curF]+'</small>';
@@ -2798,7 +2805,10 @@ function talk(){if(!near||busy)return;
   TALK_SEX=near.g&&near.g.sex||null;TALK_OLD=!!(near.g&&near.g.old);if(mode!='P'&&near.g===pat&&cur){TALK_SEX=sexOf(cur)||TALK_SEX;TALK_OLD=oldOf(cur)}
   if(mode=='P'){const s=J[ji];if(!s||NP[s.to]!==near)return;busy=true;s.go(stepDone)}
   else if((mode=='D'||mode=='R')&&near.g===pat){busy=true;runDoctorCase()}}
-$('talk').onclick=talk;
+$('talk').onclick=talk;$('hud').addEventListener('click',e=>{if(e.target.id=='goNext')goNext()});
+if(NOGL){document.body.classList.add('nogl');const n=document.createElement('p');n.id='noGL';n.style.cssText='background:#fff4dc;color:#10283a;border-radius:12px;padding:8px 12px;max-width:440px;font-size:13.5px';
+  n.innerHTML='ℹ️ This browser has 3D graphics switched off, so the hospital is shown without pictures. All conversations still work: tap <b>⏩ Start this conversation</b> at each step.<br><small>Trình duyệt này đang tắt đồ hoạ 3D. Bạn vẫn chơi được toàn bộ hội thoại. Muốn xem bệnh viện 3D, hãy mở bằng Chrome và bật “Dùng tăng tốc phần cứng”.</small>';
+  $('menu').insertBefore(n,$('mP'));$('mT').style.display='none'}
 // e.key can be missing (password managers / autofill send synthetic key events); typing in a form field must not move or talk
 const typing=e=>{const t=e.target;return t&&(t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName||''))};
 addEventListener('keydown',e=>{if(typeof e.key!='string'||typing(e))return;const k=e.key.toLowerCase();keys[k]=1;if(k=='e'||k=='enter')talk()});

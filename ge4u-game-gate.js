@@ -67,15 +67,16 @@ const gate = document.createElement("div");
 gate.id = "g4gate";
 gate.innerHTML = `<div class="card">
   <h2>🏥 GE4u English Ward</h2>
-  <p>Create a free account to play. Free: ${FREE_CASES_PER_DAY} games a day and unlimited hospital tours. Premium: unlimited games plus the GE4u learning-pack vocabulary.</p><p style="font-size:12.5px">Tạo tài khoản miễn phí để chơi.</p>
-  <button class="pri" id="g4google">Continue with Google</button>
+  <p>Talk your way through real hospital conversations in English: patient, doctor, nurse, midwife, pharmacist and more.</p>
+  <button class="pri" id="g4trial" style="background:#f5a30a;color:#10283a;font-size:17px">▶ Play now, no account needed<small style="display:block;font-weight:400;font-size:12px">Chơi ngay, không cần tài khoản: 3 phút mỗi chế độ</small></button>
+  <p style="font-size:13px;margin-top:4px">Have an account, or want to keep playing? Free account: ${FREE_CASES_PER_DAY} games a day and unlimited hospital tours. Premium: unlimited games plus the GE4u learning-pack vocabulary.</p>
+  <button class="sec" id="g4google">Continue with Google</button>
   <p style="text-align:center">or use email</p>
   <input id="g4email" type="email" autocomplete="email" placeholder="Email">
   <input id="g4pass" type="password" autocomplete="current-password" placeholder="Password (at least 6 characters)">
   <button class="sec" id="g4in">Sign in</button>
   <button class="sec" id="g4up">Create account</button>
   <button class="sec" id="g4guest" hidden>Play as guest (${GUEST_CASES_PER_DAY} game a day)</button>
-  <button class="sec" id="g4trial" style="background:#fff4dc">▶ Try without an account · 3 minutes in each mode<small style="display:block;font-weight:400;font-size:12px">Chơi thử không cần tài khoản: 3 phút mỗi chế độ</small></button>
   <p id="g4trialNote" style="font-size:11.5px">Chơi thử được giới hạn theo máy: GE4u lưu một mã băm đặc điểm thiết bị (màn hình, hệ điều hành, chip đồ hoạ) trong ${TRIAL_DAYS} ngày để chặn chơi thử lặp lại. Hết thời gian chơi thử cần tạo tài khoản miễn phí.</p>
   <div class="msg" id="g4msg"></div>
 </div>`;
