@@ -1,0 +1,194 @@
+{
+ "slug": "tieng-anh-dinh-duong",
+ "vi": "Dinh dưỡng",
+ "en": "Clinical Nutrition English",
+ "keyword": "tiếng Anh dinh dưỡng",
+ "title": "Tiếng Anh dinh dưỡng lâm sàng: từ vựng và bài luyện",
+ "meta": "Học tiếng Anh dinh dưỡng lâm sàng miễn phí: từ vựng có IPA và nghĩa tiếng Việt, học liệu chuyên sâu về đánh giá dinh dưỡng, tình huống mẫu và trắc nghiệm.",
+ "intro": [
+  "Tiếng Anh dinh dưỡng lâm sàng giúp sinh viên và chuyên viên dinh dưỡng đọc hướng dẫn, ghi hồ sơ và tư vấn người bệnh. Các thuật ngữ dưới đây có phiên âm, nghĩa tiếng Việt và ví dụ trong bệnh viện.",
+  "Học liệu chuyên sâu tập trung vào đánh giá dinh dưỡng và tư vấn chế độ ăn, vì đây là hai việc chuyên viên dinh dưỡng làm hằng ngày với người bệnh nội trú."
+ ],
+ "deep": {
+  "title": "Đánh giá dinh dưỡng và tư vấn bằng tiếng Anh",
+  "outcomes": [
+   "Dùng đúng thuật ngữ sàng lọc và đánh giá dinh dưỡng.",
+   "Hỏi về chế độ ăn bằng câu hỏi rõ ràng.",
+   "Giải thích kế hoạch dinh dưỡng bằng ngôn ngữ dễ hiểu."
+  ],
+  "terms": [
+   {
+    "term": "malnutrition",
+    "ipa": "/ˌmælnjuːˈtrɪʃən/",
+    "vi": "suy dinh dưỡng",
+    "word_parts": "mal- (bad) + nutrition",
+    "definition": "A state of deficiency, excess or imbalance in energy or nutrients.",
+    "collocations": [
+     "risk of malnutrition",
+     "hospital malnutrition"
+    ],
+    "example": "He is at high risk of malnutrition.",
+    "confusion": "Bao gồm cả thiếu và thừa dinh dưỡng."
+   },
+   {
+    "term": "nutrition screening",
+    "ipa": "/njuːˈtrɪʃən ˈskriːnɪŋ/",
+    "vi": "sàng lọc dinh dưỡng",
+    "word_parts": "nutrition + screen + -ing",
+    "definition": "A quick check to identify people at nutritional risk.",
+    "collocations": [
+     "nutrition screening tool",
+     "complete nutrition screening"
+    ],
+    "example": "Nutrition screening is done within 24 hours of admission.",
+    "confusion": "Sàng lọc trước, đánh giá chi tiết sau."
+   },
+   {
+    "term": "body mass index",
+    "ipa": "/ˈbɒdi mæs ˈɪndeks/",
+    "vi": "chỉ số khối cơ thể",
+    "word_parts": "body + mass + index",
+    "definition": "Weight in kilograms divided by height in metres squared.",
+    "collocations": [
+     "calculate body mass index",
+     "BMI of 17"
+    ],
+    "example": "Her BMI is 17.2.",
+    "confusion": "Viết tắt BMI, đọc từng chữ cái."
+   },
+   {
+    "term": "unintentional weight loss",
+    "ipa": "/ˌʌnɪnˈtenʃənəl weɪt lɒs/",
+    "vi": "sụt cân không chủ ý",
+    "word_parts": "un- + intention + -al",
+    "definition": "Weight loss that the person did not plan.",
+    "collocations": [
+     "unintentional weight loss of 6 kg",
+     "recent unintentional weight loss"
+    ],
+    "example": "She reports unintentional weight loss of 6 kg in three months.",
+    "confusion": "Nêu số kg và khoảng thời gian."
+   },
+   {
+    "term": "dietary intake",
+    "ipa": "/ˈdaɪətəri ˈɪnteɪk/",
+    "vi": "khẩu phần ăn",
+    "word_parts": "diet + -ary; in + take",
+    "definition": "The food and drink a person consumes.",
+    "collocations": [
+     "assess dietary intake",
+     "reduced dietary intake"
+    ],
+    "example": "Dietary intake has been reduced for two weeks.",
+    "confusion": "Có thể hỏi bằng 24-hour recall."
+   },
+   {
+    "term": "enteral nutrition",
+    "ipa": "/ˈentərəl njuːˈtrɪʃən/",
+    "vi": "nuôi dưỡng qua đường tiêu hóa",
+    "word_parts": "enter- (intestine) + -al",
+    "definition": "Feeding through the gut, often via a feeding tube.",
+    "collocations": [
+     "start enteral nutrition",
+     "enteral feeding"
+    ],
+    "example": "Enteral nutrition was started via a nasogastric tube.",
+    "confusion": "Khác parenteral (qua đường tĩnh mạch)."
+   },
+   {
+    "term": "parenteral nutrition",
+    "ipa": "/pəˈrentərəl njuːˈtrɪʃən/",
+    "vi": "nuôi dưỡng qua đường tĩnh mạch",
+    "word_parts": "par- (beside) + enter- + -al",
+    "definition": "Feeding given directly into a vein.",
+    "collocations": [
+     "total parenteral nutrition",
+     "start parenteral nutrition"
+    ],
+    "example": "Parenteral nutrition is used when the gut cannot be used.",
+    "confusion": "Viết tắt PN; TPN = total parenteral nutrition."
+   },
+   {
+    "term": "oral nutritional supplement",
+    "ipa": "/ˈɔːrəl njuːˈtrɪʃənəl ˈsʌplɪmənt/",
+    "vi": "sản phẩm bổ sung dinh dưỡng đường uống",
+    "word_parts": "oral + nutrition + -al + supplement",
+    "definition": "A drink or food product that adds energy and nutrients to the diet.",
+    "collocations": [
+     "prescribe an oral nutritional supplement",
+     "ONS twice daily"
+    ],
+    "example": "She was given an oral nutritional supplement twice daily.",
+    "confusion": "Viết tắt ONS."
+   }
+  ],
+  "case": {
+   "title": "Tư vấn người bệnh sụt cân",
+   "scenario": "An inpatient has lost weight and is eating poorly. Ask about intake and explain the nutrition plan. This scenario is for language practice only.",
+   "model_response": "I am the dietitian on the ward. Your weight has gone down recently, so I would like to understand how you have been eating. What did you eat yesterday, from breakfast to dinner? To help you get enough energy and protein, I suggest small meals more often and a nutritional drink twice a day. How does that sound?",
+   "target_collocations": [
+    "how you have been eating",
+    "what did you eat yesterday",
+    "enough energy and protein",
+    "small meals more often"
+   ]
+  },
+  "quiz": [
+   {
+    "q": "Feeding directly into a vein is…",
+    "options": [
+     "parenteral nutrition",
+     "enteral nutrition",
+     "oral intake"
+    ],
+    "answer": "parenteral nutrition",
+    "explanation": "Parenteral means outside the gut."
+   },
+   {
+    "q": "A quick check to find people at nutritional risk is…",
+    "options": [
+     "nutrition screening",
+     "nutrition assessment",
+     "diet history"
+    ],
+    "answer": "nutrition screening",
+    "explanation": "Screening comes before full assessment."
+   },
+   {
+    "q": "Which phrase describes weight loss correctly?",
+    "options": [
+     "unintentional weight loss of 6 kg in three months",
+     "lose weight 6 kg",
+     "weight is down much"
+    ],
+    "answer": "unintentional weight loss of 6 kg in three months",
+    "explanation": "Give the amount and the time period."
+   },
+   {
+    "q": "ONS stands for…",
+    "options": [
+     "oral nutritional supplement",
+     "overall nutrition score",
+     "oral nasal supply"
+    ],
+    "answer": "oral nutritional supplement",
+    "explanation": "ONS adds energy and nutrients."
+   }
+  ]
+ },
+ "faq": [
+  [
+   "Dietitian và nutritionist khác nhau thế nào?",
+   "Ở nhiều nước, dietitian là chức danh được cấp phép trong bệnh viện; nutritionist có phạm vi rộng hơn. Hãy theo chức danh ở nơi bạn làm."
+  ],
+  [
+   "Enteral và parenteral khác nhau thế nào?",
+   "Enteral là nuôi dưỡng qua đường tiêu hóa (ăn qua ống); parenteral là truyền thẳng vào tĩnh mạch."
+  ],
+  [
+   "Bộ học liệu Dinh dưỡng gồm những gì?",
+   "Bộ khởi động 23 thuật ngữ cốt lõi có IPA, nghĩa tiếng Việt, định nghĩa và ví dụ. Người mua được nhận miễn phí bản chuyên đề ~100 từ khi ra mắt. Gồm: file học tương tác mở trên điện thoại, học offline; flashcard có nút nghe phát âm, kéo-thả nối nghĩa, trắc nghiệm, điền từ; phần từ nguyên: 60 tiền tố – gốc từ – hậu tố; bản PDF in được kèm đáp án và lộ trình ôn 7 ngày."
+  ]
+ ],
+ "id": "nutrition"
+}

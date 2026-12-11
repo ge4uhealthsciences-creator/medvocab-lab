@@ -1,0 +1,194 @@
+{
+ "slug": "tieng-anh-cong-tac-xa-hoi",
+ "vi": "Công tác xã hội",
+ "en": "Healthcare Social Work English",
+ "keyword": "tiếng Anh công tác xã hội",
+ "title": "Tiếng Anh công tác xã hội trong y tế: từ vựng và bài luyện",
+ "meta": "Học tiếng Anh công tác xã hội trong bệnh viện miễn phí: từ vựng có IPA và nghĩa tiếng Việt, học liệu chuyên sâu về đánh giá nhu cầu, tình huống và trắc nghiệm.",
+ "intro": [
+  "Tiếng Anh công tác xã hội trong y tế giúp nhân viên công tác xã hội đọc tài liệu, viết báo cáo ca và trao đổi với người bệnh, gia đình và các tổ chức hỗ trợ. Các thuật ngữ dưới đây có phiên âm, nghĩa tiếng Việt và ví dụ.",
+  "Học liệu chuyên sâu tập trung vào buổi đánh giá nhu cầu ban đầu, vì đây là bước quyết định người bệnh được kết nối với dịch vụ nào. Hãy luyện tình huống mẫu rồi làm trắc nghiệm cuối trang."
+ ],
+ "deep": {
+  "title": "Đánh giá nhu cầu người bệnh bằng tiếng Anh",
+  "outcomes": [
+   "Dùng đúng các thuật ngữ đánh giá nhu cầu và lập kế hoạch hỗ trợ.",
+   "Đặt câu hỏi tôn trọng, lấy người bệnh làm trung tâm.",
+   "Tóm tắt nhu cầu và đề xuất chuyển gửi trong báo cáo ngắn."
+  ],
+  "terms": [
+   {
+    "term": "needs assessment",
+    "ipa": "/niːdz əˈsesmənt/",
+    "vi": "đánh giá nhu cầu",
+    "word_parts": "needs + assess + -ment",
+    "definition": "A structured review of a person's physical, social, emotional and practical needs.",
+    "collocations": [
+     "carry out a needs assessment",
+     "initial needs assessment"
+    ],
+    "example": "We carried out a needs assessment before discharge.",
+    "confusion": "Không chỉ hỏi về bệnh, mà cả nhà ở, thu nhập, người chăm sóc."
+   },
+   {
+    "term": "client-centred",
+    "ipa": "/ˈklaɪənt ˈsentəd/",
+    "vi": "lấy thân chủ làm trung tâm",
+    "word_parts": "client + centre + -ed",
+    "definition": "Focused on the person's own goals, values and choices.",
+    "collocations": [
+     "client-centred approach",
+     "client-centred practice"
+    ],
+    "example": "A client-centred approach respects her choice to return home.",
+    "confusion": "Anh Mỹ viết client-centered."
+   },
+   {
+    "term": "referral",
+    "ipa": "/rɪˈfɜːrəl/",
+    "vi": "chuyển gửi",
+    "word_parts": "refer + -al",
+    "definition": "Directing a person to another service for support.",
+    "collocations": [
+     "make a referral",
+     "referral to community services"
+    ],
+    "example": "I made a referral to the home-care service.",
+    "confusion": "Động từ: refer someone to a service."
+   },
+   {
+    "term": "caregiver",
+    "ipa": "/ˈkeəɡɪvə/",
+    "vi": "người chăm sóc",
+    "word_parts": "care + giver",
+    "definition": "A family member or other person who provides ongoing care.",
+    "collocations": [
+     "caregiver burden",
+     "primary caregiver"
+    ],
+    "example": "His daughter is his primary caregiver.",
+    "confusion": "Anh Anh hay dùng carer."
+   },
+   {
+    "term": "discharge planning",
+    "ipa": "/ˈdɪstʃɑːdʒ ˈplænɪŋ/",
+    "vi": "lập kế hoạch xuất viện",
+    "word_parts": "discharge + planning",
+    "definition": "Preparing the support a patient will need after leaving hospital.",
+    "collocations": [
+     "start discharge planning early",
+     "discharge planning meeting"
+    ],
+    "example": "Discharge planning began on the second day of admission.",
+    "confusion": "Discharge ở đây là xuất viện, không phải dịch tiết."
+   },
+   {
+    "term": "confidentiality",
+    "ipa": "/ˌkɒnfɪˌdenʃiˈæləti/",
+    "vi": "bảo mật thông tin",
+    "word_parts": "confident- (trust) + -ial + -ity",
+    "definition": "The duty to keep personal information private unless sharing is justified.",
+    "collocations": [
+     "maintain confidentiality",
+     "limits of confidentiality"
+    ],
+    "example": "I explained the limits of confidentiality at the start.",
+    "confusion": "Nên nói rõ giới hạn bảo mật, ví dụ khi có nguy cơ gây hại."
+   },
+   {
+    "term": "safeguarding",
+    "ipa": "/ˈseɪfɡɑːdɪŋ/",
+    "vi": "bảo vệ người dễ bị tổn thương",
+    "word_parts": "safe + guard + -ing",
+    "definition": "Actions taken to protect people from abuse, neglect or harm.",
+    "collocations": [
+     "raise a safeguarding concern",
+     "safeguarding policy"
+    ],
+    "example": "She raised a safeguarding concern with the team leader.",
+    "confusion": "Thực hiện theo quy trình của cơ sở, không tự xử lý một mình."
+   },
+   {
+    "term": "advocacy",
+    "ipa": "/ˈædvəkəsi/",
+    "vi": "biện hộ / vận động quyền lợi",
+    "word_parts": "advoc- (call to) + -acy",
+    "definition": "Speaking up for a person's rights and needs.",
+    "collocations": [
+     "provide advocacy",
+     "self-advocacy"
+    ],
+    "example": "Advocacy helped him access financial support.",
+    "confusion": "Advocate là người hoặc động từ “biện hộ”."
+   }
+  ],
+  "case": {
+   "title": "Gặp gia đình trước xuất viện",
+   "scenario": "An older patient lives alone and is due to be discharged. You meet him and his daughter to assess support needs. This scenario is for language practice only.",
+   "model_response": "Thank you for meeting with me. I would like to understand how things are at home so we can plan the right support. Could you tell me how you manage day to day, for example with meals and getting around? Who helps you at the moment? Is there anything you are worried about when you go home?",
+   "target_collocations": [
+    "I would like to understand",
+    "plan the right support",
+    "how you manage day to day",
+    "is there anything you are worried about"
+   ]
+  },
+  "quiz": [
+   {
+    "q": "Directing a person to another service is a…",
+    "options": [
+     "referral",
+     "discharge",
+     "diagnosis"
+    ],
+    "answer": "referral",
+    "explanation": "A referral connects the person with another service."
+   },
+   {
+    "q": "A family member providing ongoing care is the…",
+    "options": [
+     "caregiver",
+     "advocate",
+     "client"
+    ],
+    "answer": "caregiver",
+    "explanation": "Caregiver (or carer) is the person who provides care."
+   },
+   {
+    "q": "Which question is most client-centred?",
+    "options": [
+     "You must go to a care home.",
+     "What matters most to you about going home?",
+     "Your daughter will decide."
+    ],
+    "answer": "What matters most to you about going home?",
+    "explanation": "It asks about the person's own goals."
+   },
+   {
+    "q": "Protecting a person from abuse or neglect is…",
+    "options": [
+     "safeguarding",
+     "confidentiality",
+     "triage"
+    ],
+    "answer": "safeguarding",
+    "explanation": "Safeguarding covers protection from harm."
+   }
+  ]
+ },
+ "faq": [
+  [
+   "Nhân viên công tác xã hội bệnh viện cần tiếng Anh gì?",
+   "Từ vựng về đánh giá nhu cầu, chuyển gửi, xuất viện, bảo mật và các mẫu câu hỏi tôn trọng người bệnh."
+  ],
+  [
+   "Client hay patient?",
+   "Trong công tác xã hội hay dùng client hoặc service user; trong bệnh viện vẫn có thể dùng patient. Hãy theo cách gọi của cơ sở."
+  ],
+  [
+   "Bộ học liệu Công tác xã hội gồm những gì?",
+   "Bộ khởi động 23 thuật ngữ cốt lõi có IPA, nghĩa tiếng Việt, định nghĩa và ví dụ. Người mua được nhận miễn phí bản chuyên đề ~100 từ khi ra mắt. Gồm: file học tương tác mở trên điện thoại, học offline; flashcard có nút nghe phát âm, kéo-thả nối nghĩa, trắc nghiệm, điền từ; phần từ nguyên: 60 tiền tố – gốc từ – hậu tố; bản PDF in được kèm đáp án và lộ trình ôn 7 ngày."
+  ]
+ ],
+ "id": "social-work"
+}

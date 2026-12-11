@@ -1,0 +1,194 @@
+{
+ "slug": "tieng-anh-cong-nghe-duoc-pham",
+ "vi": "Công nghệ dược phẩm",
+ "en": "Pharmaceutical Technology English",
+ "keyword": "tiếng Anh bào chế",
+ "title": "Tiếng Anh công nghệ dược phẩm và bào chế: từ vựng và bài luyện",
+ "meta": "Học tiếng Anh công nghệ dược phẩm và bào chế miễn phí: từ vựng có IPA và nghĩa tiếng Việt, học liệu chuyên sâu về quy trình sản xuất viên nén và trắc nghiệm.",
+ "intro": [
+  "Tiếng Anh công nghệ dược phẩm giúp sinh viên và kỹ sư đọc hồ sơ sản xuất, tài liệu GMP và dược điển. Các thuật ngữ dưới đây về dạng bào chế, tá dược và kiểm soát chất lượng có phiên âm, nghĩa và ví dụ.",
+  "Học liệu chuyên sâu đi theo quy trình sản xuất viên nén, từ tạo hạt đến kiểm nghiệm thành phẩm, vì đây là quy trình được hỏi nhiều nhất khi đi thực tập và phỏng vấn ở nhà máy."
+ ],
+ "deep": {
+  "title": "Quy trình sản xuất viên nén bằng tiếng Anh",
+  "outcomes": [
+   "Gọi đúng tên các công đoạn sản xuất viên nén.",
+   "Mô tả các phép thử kiểm soát chất lượng thường gặp.",
+   "Báo cáo sai lệch trong sản xuất bằng câu rõ ràng."
+  ],
+  "terms": [
+   {
+    "term": "granulation",
+    "ipa": "/ˌɡrænjʊˈleɪʃən/",
+    "vi": "tạo hạt",
+    "word_parts": "granule + -ation",
+    "definition": "Forming powder particles into larger granules to improve flow and compression.",
+    "collocations": [
+     "wet granulation",
+     "dry granulation"
+    ],
+    "example": "Wet granulation was used to improve powder flow.",
+    "confusion": "Wet granulation dùng tá dược dính lỏng; dry granulation thì không."
+   },
+   {
+    "term": "compression",
+    "ipa": "/kəmˈpreʃən/",
+    "vi": "dập viên",
+    "word_parts": "com- (together) + press + -ion",
+    "definition": "Pressing granules or powder into tablets.",
+    "collocations": [
+     "tablet compression",
+     "compression force"
+    ],
+    "example": "Compression force was adjusted to reach the target hardness.",
+    "confusion": "Máy dập viên: tablet press."
+   },
+   {
+    "term": "excipient",
+    "ipa": "/ɪkˈsɪpiənt/",
+    "vi": "tá dược",
+    "word_parts": "excipient",
+    "definition": "An ingredient other than the active substance in a medicine.",
+    "collocations": [
+     "common excipients",
+     "excipient compatibility"
+    ],
+    "example": "Lactose and magnesium stearate are common excipients.",
+    "confusion": "Hoạt chất là active pharmaceutical ingredient (API)."
+   },
+   {
+    "term": "disintegration",
+    "ipa": "/dɪsˌɪntɪˈɡreɪʃən/",
+    "vi": "độ rã",
+    "word_parts": "dis- (apart) + integrate + -ion",
+    "definition": "The breaking up of a tablet into smaller particles in liquid.",
+    "collocations": [
+     "disintegration test",
+     "disintegration time"
+    ],
+    "example": "All tablets disintegrated within 15 minutes.",
+    "confusion": "Khác dissolution (độ hòa tan)."
+   },
+   {
+    "term": "dissolution",
+    "ipa": "/ˌdɪsəˈluːʃən/",
+    "vi": "độ hòa tan",
+    "word_parts": "dis- + solu- (loosen) + -tion",
+    "definition": "The process by which the active substance dissolves in a medium over time.",
+    "collocations": [
+     "dissolution test",
+     "dissolution profile"
+    ],
+    "example": "The dissolution profile met the specification at 30 minutes.",
+    "confusion": "Đo lượng hoạt chất đã tan, không phải viên đã rã."
+   },
+   {
+    "term": "coating",
+    "ipa": "/ˈkəʊtɪŋ/",
+    "vi": "bao phim / bao viên",
+    "word_parts": "coat + -ing",
+    "definition": "A layer applied to tablets for protection, taste masking or release control.",
+    "collocations": [
+     "film coating",
+     "enteric coating"
+    ],
+    "example": "An enteric coating protects the drug from stomach acid.",
+    "confusion": "Enteric coating = bao tan trong ruột."
+   },
+   {
+    "term": "batch record",
+    "ipa": "/bætʃ ˈrekɔːd/",
+    "vi": "hồ sơ lô",
+    "word_parts": "batch + record",
+    "definition": "A document recording every step and result in manufacturing one batch.",
+    "collocations": [
+     "batch manufacturing record",
+     "review the batch record"
+    ],
+    "example": "The batch record was reviewed before release.",
+    "confusion": "Viết tắt BMR."
+   },
+   {
+    "term": "deviation",
+    "ipa": "/ˌdiːviˈeɪʃən/",
+    "vi": "sai lệch",
+    "word_parts": "de- (away) + via (way) + -tion",
+    "definition": "A departure from an approved procedure or specification.",
+    "collocations": [
+     "report a deviation",
+     "investigate a deviation"
+    ],
+    "example": "A deviation was reported when the tablet weight exceeded the limit.",
+    "confusion": "Phải ghi nhận và điều tra theo quy trình GMP."
+   }
+  ],
+  "case": {
+   "title": "Báo cáo sai lệch khối lượng viên",
+   "scenario": "During compression, in-process checks show tablet weight above the upper limit. You report it to the supervisor. This scenario is for language practice only.",
+   "model_response": "I would like to report a deviation on batch 2412. At 10:20, in-process checks showed tablet weight above the upper limit. I stopped the tablet press and quarantined the affected tablets. Could you advise on the next step for the investigation?",
+   "target_collocations": [
+    "report a deviation",
+    "in-process checks showed",
+    "stopped the tablet press",
+    "quarantined the affected tablets"
+   ]
+  },
+  "quiz": [
+   {
+    "q": "Which test measures how fast the drug dissolves in a medium?",
+    "options": [
+     "dissolution",
+     "disintegration",
+     "friability"
+    ],
+    "answer": "dissolution",
+    "explanation": "Dissolution measures dissolved active substance over time."
+   },
+   {
+    "q": "An inactive ingredient in a tablet is an…",
+    "options": [
+     "excipient",
+     "API",
+     "impurity"
+    ],
+    "answer": "excipient",
+    "explanation": "Excipients are ingredients other than the active substance."
+   },
+   {
+    "q": "A departure from an approved procedure is a…",
+    "options": [
+     "deviation",
+     "granulation",
+     "batch"
+    ],
+    "answer": "deviation",
+    "explanation": "Deviations must be reported and investigated."
+   },
+   {
+    "q": "A coating that resists stomach acid is…",
+    "options": [
+     "enteric coating",
+     "sugar coating",
+     "film coating only"
+    ],
+    "answer": "enteric coating",
+    "explanation": "Enteric coatings release the drug in the intestine."
+   }
+  ]
+ },
+ "faq": [
+  [
+   "Tiếng Anh bào chế có cần cho làm việc ở nhà máy dược?",
+   "Có. Hồ sơ GMP, quy trình thao tác chuẩn (SOP) và dược điển thường viết bằng tiếng Anh hoặc dùng thuật ngữ tiếng Anh."
+  ],
+  [
+   "Disintegration và dissolution khác nhau thế nào?",
+   "Disintegration là viên rã thành mảnh; dissolution là hoạt chất tan vào môi trường. Viên rã nhanh chưa chắc hoạt chất tan nhanh."
+  ],
+  [
+   "Bộ học liệu Công nghệ dược phẩm gồm những gì?",
+   "Bộ khởi động 21 thuật ngữ cốt lõi có IPA, nghĩa tiếng Việt, định nghĩa và ví dụ. Người mua được nhận miễn phí bản chuyên đề ~100 từ khi ra mắt. Gồm: file học tương tác mở trên điện thoại, học offline; flashcard có nút nghe phát âm, kéo-thả nối nghĩa, trắc nghiệm, điền từ; phần từ nguyên: 60 tiền tố – gốc từ – hậu tố; bản PDF in được kèm đáp án và lộ trình ôn 7 ngày."
+  ]
+ ],
+ "id": "pharmaceutical-technology"
+}

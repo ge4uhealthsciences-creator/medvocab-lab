@@ -1,0 +1,194 @@
+{
+ "slug": "tieng-anh-y-hoc-co-truyen",
+ "vi": "Y học cổ truyền",
+ "en": "Traditional Medicine English",
+ "keyword": "tiếng Anh y học cổ truyền",
+ "title": "Tiếng Anh y học cổ truyền: từ vựng, dược liệu và bài luyện",
+ "meta": "Học tiếng Anh y học cổ truyền miễn phí: từ vựng có IPA và nghĩa tiếng Việt, học liệu chuyên sâu về giới thiệu dược liệu và châm cứu, trắc nghiệm có giải thích.",
+ "intro": [
+  "Tiếng Anh y học cổ truyền giúp sinh viên và thầy thuốc giới thiệu phương pháp điều trị, đọc tài liệu quốc tế về dược liệu và trao đổi với người bệnh nước ngoài. Các thuật ngữ dưới đây có phiên âm, nghĩa và ví dụ.",
+  "Học liệu chuyên sâu tập trung vào cách mô tả một dược liệu và một liệu trình châm cứu bằng ngôn ngữ thận trọng, có cơ sở, vì người nghe quốc tế thường hỏi về bằng chứng và an toàn."
+ ],
+ "deep": {
+  "title": "Giới thiệu dược liệu và châm cứu bằng tiếng Anh",
+  "outcomes": [
+   "Gọi tên dược liệu theo tên khoa học và bộ phận dùng.",
+   "Mô tả liệu trình châm cứu và lưu ý an toàn.",
+   "Dùng ngôn ngữ thận trọng khi nói về hiệu quả điều trị."
+  ],
+  "terms": [
+   {
+    "term": "medicinal plant",
+    "ipa": "/məˈdɪsɪnəl plɑːnt/",
+    "vi": "cây thuốc",
+    "word_parts": "medicin- + -al; plant",
+    "definition": "A plant used as a source of medicine.",
+    "collocations": [
+     "medicinal plant species",
+     "cultivate medicinal plants"
+    ],
+    "example": "Vietnam has a wide range of medicinal plants.",
+    "confusion": "Dược liệu (đã chế biến) có thể gọi herbal material."
+   },
+   {
+    "term": "herbal medicine",
+    "ipa": "/ˈhɜːbəl ˈmedsən/",
+    "vi": "thuốc dược liệu / thuốc thảo dược",
+    "word_parts": "herb + -al; medicine",
+    "definition": "A medicine made from plant materials.",
+    "collocations": [
+     "herbal medicine product",
+     "use herbal medicines"
+    ],
+    "example": "Patients should tell their doctor about any herbal medicines they take.",
+    "confusion": "Anh Mỹ thường đọc /ˈɜːrbəl/."
+   },
+   {
+    "term": "decoction",
+    "ipa": "/dɪˈkɒkʃən/",
+    "vi": "thuốc sắc",
+    "word_parts": "de- (down) + coct (boil) + -ion",
+    "definition": "A preparation made by boiling plant material in water.",
+    "collocations": [
+     "prepare a decoction",
+     "herbal decoction"
+    ],
+    "example": "The decoction is taken twice a day after meals.",
+    "confusion": "Khác infusion (hãm, ngâm nước nóng)."
+   },
+   {
+    "term": "acupuncture point",
+    "ipa": "/ˈækjʊpʌŋktʃə pɔɪnt/",
+    "vi": "huyệt",
+    "word_parts": "acu- (needle) + puncture (pierce); point",
+    "definition": "A specific site on the body where needles are inserted.",
+    "collocations": [
+     "locate an acupuncture point",
+     "stimulate the point"
+    ],
+    "example": "Zusanli (ST36) is a commonly used acupuncture point.",
+    "confusion": "Còn gọi acupoint."
+   },
+   {
+    "term": "meridian",
+    "ipa": "/məˈrɪdiən/",
+    "vi": "kinh lạc",
+    "word_parts": "meridian",
+    "definition": "A pathway along which qi is believed to flow in traditional Chinese medicine theory.",
+    "collocations": [
+     "along the meridian",
+     "meridian theory"
+    ],
+    "example": "The point lies on the stomach meridian.",
+    "confusion": "Dùng “is believed to” khi nói về khái niệm lý thuyết."
+   },
+   {
+    "term": "cupping",
+    "ipa": "/ˈkʌpɪŋ/",
+    "vi": "giác hơi",
+    "word_parts": "cup + -ing",
+    "definition": "A therapy that places cups on the skin to create suction.",
+    "collocations": [
+     "cupping therapy",
+     "cupping marks"
+    ],
+    "example": "Cupping may leave temporary marks on the skin.",
+    "confusion": "Nói trước với người bệnh về vết bầm tạm thời."
+   },
+   {
+    "term": "adverse effect",
+    "ipa": "/ˈædvɜːs ɪˈfekt/",
+    "vi": "tác dụng không mong muốn",
+    "word_parts": "adverse + effect",
+    "definition": "An unwanted and harmful effect of a treatment.",
+    "collocations": [
+     "report adverse effects",
+     "potential adverse effects"
+    ],
+    "example": "Herbal products can also have adverse effects.",
+    "confusion": "“Natural” không có nghĩa là luôn an toàn."
+   },
+   {
+    "term": "herb–drug interaction",
+    "ipa": "/hɜːb drʌɡ ˌɪntərˈækʃən/",
+    "vi": "tương tác dược liệu – thuốc",
+    "word_parts": "herb + drug + interaction",
+    "definition": "A change in the effect of a medicine caused by a herbal product.",
+    "collocations": [
+     "risk of herb–drug interaction",
+     "check for interactions"
+    ],
+    "example": "We check for herb–drug interactions with warfarin.",
+    "confusion": "Luôn hỏi người bệnh đang dùng thuốc gì."
+   }
+  ],
+  "case": {
+   "title": "Tư vấn người bệnh nước ngoài về châm cứu",
+   "scenario": "A foreign patient with chronic low back pain asks about acupuncture. Explain what it involves and how to stay safe. This scenario is for language practice only.",
+   "model_response": "Acupuncture uses very fine, sterile, single-use needles at specific points on the body. Some studies suggest it may help some people with chronic low back pain, but results vary. You might feel a slight ache or tingling. Please tell me about any medicines you take, especially blood thinners, before we start.",
+   "target_collocations": [
+    "sterile, single-use needles",
+    "some studies suggest it may help",
+    "results vary",
+    "tell me about any medicines you take"
+   ]
+  },
+  "quiz": [
+   {
+    "q": "A preparation made by boiling herbs in water is a…",
+    "options": [
+     "decoction",
+     "infusion",
+     "tincture"
+    ],
+    "answer": "decoction",
+    "explanation": "Decoctions are boiled; infusions are steeped."
+   },
+   {
+    "q": "Which sentence uses appropriately cautious language?",
+    "options": [
+     "Acupuncture cures all back pain.",
+     "Some studies suggest it may help.",
+     "It never has side effects."
+    ],
+    "answer": "Some studies suggest it may help.",
+    "explanation": "Cautious language reflects the evidence."
+   },
+   {
+    "q": "“Huyệt” in English is an…",
+    "options": [
+     "acupuncture point",
+     "meridian",
+     "decoction"
+    ],
+    "answer": "acupuncture point",
+    "explanation": "Also called an acupoint."
+   },
+   {
+    "q": "Why ask about warfarin before herbal treatment?",
+    "options": [
+     "Risk of herb–drug interaction",
+     "To set the price",
+     "It is not relevant"
+    ],
+    "answer": "Risk of herb–drug interaction",
+    "explanation": "Some herbs can change the effect of warfarin."
+   }
+  ]
+ },
+ "faq": [
+  [
+   "Nên dịch tên vị thuốc thế nào?",
+   "Ghi tên khoa học (Latin), kèm tên tiếng Việt và bộ phận dùng, ví dụ: Panax ginseng, radix (rễ)."
+  ],
+  [
+   "Có nên nói “chữa khỏi” khi giới thiệu y học cổ truyền?",
+   "Không nên. Hãy dùng ngôn ngữ thận trọng như may help hoặc some studies suggest, và nói rõ lưu ý an toàn."
+  ],
+  [
+   "Bộ học liệu Y học cổ truyền gồm những gì?",
+   "Bộ khởi động 23 thuật ngữ cốt lõi có IPA, nghĩa tiếng Việt, định nghĩa và ví dụ. Người mua được nhận miễn phí bản chuyên đề ~100 từ khi ra mắt. Gồm: file học tương tác mở trên điện thoại, học offline; flashcard có nút nghe phát âm, kéo-thả nối nghĩa, trắc nghiệm, điền từ; phần từ nguyên: 60 tiền tố – gốc từ – hậu tố; bản PDF in được kèm đáp án và lộ trình ôn 7 ngày."
+  ]
+ ],
+ "id": "traditional-medicine"
+}

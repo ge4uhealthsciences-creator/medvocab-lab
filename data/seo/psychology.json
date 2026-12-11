@@ -1,0 +1,194 @@
+{
+ "slug": "tieng-anh-tam-ly-hoc",
+ "vi": "Tâm lý học",
+ "en": "Clinical Psychology English",
+ "keyword": "tiếng Anh tâm lý học",
+ "title": "Tiếng Anh tâm lý học lâm sàng: từ vựng và bài luyện",
+ "meta": "Học tiếng Anh tâm lý học lâm sàng miễn phí: từ vựng có IPA và nghĩa tiếng Việt, học liệu chuyên sâu về buổi đánh giá ban đầu, tình huống mẫu và trắc nghiệm.",
+ "intro": [
+  "Tiếng Anh tâm lý học lâm sàng giúp sinh viên đọc tài liệu chuyên môn, công cụ đánh giá và trao đổi với thân chủ bằng ngôn ngữ tôn trọng, không phán xét. Các thuật ngữ dưới đây có phiên âm, nghĩa và ví dụ.",
+  "Học liệu chuyên sâu tập trung vào buổi đánh giá ban đầu, nơi cách đặt câu hỏi mở và phản hồi thấu cảm quan trọng không kém từ vựng chuyên môn."
+ ],
+ "deep": {
+  "title": "Buổi đánh giá ban đầu bằng tiếng Anh",
+  "outcomes": [
+   "Dùng đúng thuật ngữ đánh giá và trị liệu cơ bản.",
+   "Đặt câu hỏi mở và phản hồi thấu cảm.",
+   "Giải thích bảo mật và đồng thuận ở đầu buổi."
+  ],
+  "terms": [
+   {
+    "term": "intake assessment",
+    "ipa": "/ˈɪnteɪk əˈsesmənt/",
+    "vi": "đánh giá ban đầu",
+    "word_parts": "in + take; assess + -ment",
+    "definition": "The first meeting to understand a client's concerns, history and goals.",
+    "collocations": [
+     "complete an intake assessment",
+     "intake session"
+    ],
+    "example": "The intake assessment took about an hour.",
+    "confusion": "Còn gọi initial assessment."
+   },
+   {
+    "term": "rapport",
+    "ipa": "/ræˈpɔː/",
+    "vi": "sự tin cậy, gắn kết",
+    "word_parts": "rapport",
+    "definition": "A relationship of trust and understanding between clinician and client.",
+    "collocations": [
+     "build rapport",
+     "establish rapport"
+    ],
+    "example": "Building rapport is the first goal of the session.",
+    "confusion": "Chữ t cuối không phát âm."
+   },
+   {
+    "term": "open-ended question",
+    "ipa": "/ˌəʊpən ˈendɪd ˈkwestʃən/",
+    "vi": "câu hỏi mở",
+    "word_parts": "open + end + -ed",
+    "definition": "A question that cannot be answered with yes or no.",
+    "collocations": [
+     "ask open-ended questions",
+     "use an open-ended question"
+    ],
+    "example": "An open-ended question: “What brings you here today?”",
+    "confusion": "Câu hỏi đóng: “Are you sad?”"
+   },
+   {
+    "term": "reflective listening",
+    "ipa": "/rɪˈflektɪv ˈlɪsənɪŋ/",
+    "vi": "lắng nghe phản hồi",
+    "word_parts": "reflect + -ive; listen + -ing",
+    "definition": "Repeating or paraphrasing what the client says to show understanding.",
+    "collocations": [
+     "use reflective listening",
+     "reflective statement"
+    ],
+    "example": "“It sounds like work has been very stressful.”",
+    "confusion": "Không thêm phán xét hay lời khuyên."
+   },
+   {
+    "term": "informed consent",
+    "ipa": "/ɪnˈfɔːmd kənˈsent/",
+    "vi": "đồng thuận sau khi được thông tin",
+    "word_parts": "inform + -ed; consent",
+    "definition": "Agreement given after understanding the purpose, process and limits of a service.",
+    "collocations": [
+     "obtain informed consent",
+     "informed consent form"
+    ],
+    "example": "We discussed informed consent before starting.",
+    "confusion": "Bao gồm giới hạn của bảo mật."
+   },
+   {
+    "term": "coping strategy",
+    "ipa": "/ˈkəʊpɪŋ ˈstrætədʒi/",
+    "vi": "chiến lược ứng phó",
+    "word_parts": "cope + -ing; strategy",
+    "definition": "A way a person manages stress or difficult emotions.",
+    "collocations": [
+     "healthy coping strategies",
+     "develop coping strategies"
+    ],
+    "example": "We explored her current coping strategies.",
+    "confusion": "Động từ: cope with stress."
+   },
+   {
+    "term": "cognitive behavioural therapy",
+    "ipa": "/ˈkɒɡnɪtɪv bɪˈheɪvjərəl ˈθerəpi/",
+    "vi": "liệu pháp nhận thức – hành vi",
+    "word_parts": "cognit- (know) + -ive; behaviour + -al",
+    "definition": "A structured therapy that works on thoughts and behaviours.",
+    "collocations": [
+     "a course of CBT",
+     "CBT techniques"
+    ],
+    "example": "She was offered a course of CBT.",
+    "confusion": "Viết tắt CBT; Anh Mỹ: behavioral."
+   },
+   {
+    "term": "risk assessment",
+    "ipa": "/rɪsk əˈsesmənt/",
+    "vi": "đánh giá nguy cơ",
+    "word_parts": "risk + assess + -ment",
+    "definition": "A structured review of possible harm to the client or others.",
+    "collocations": [
+     "carry out a risk assessment",
+     "risk assessment protocol"
+    ],
+    "example": "A risk assessment is part of every intake.",
+    "confusion": "Thực hiện theo quy trình và giám sát chuyên môn của cơ sở."
+   }
+  ],
+  "case": {
+   "title": "Mở đầu buổi đánh giá ban đầu",
+   "scenario": "A university student comes for a first session about stress. Open the session, explain confidentiality and ask an open-ended question. This scenario is for language practice only.",
+   "model_response": "Thank you for coming in today. Before we start, I would like to explain how confidentiality works here, including its limits. Is that okay? So, what brings you here today? Take your time, and we can go at your pace.",
+   "target_collocations": [
+    "explain how confidentiality works",
+    "including its limits",
+    "what brings you here today",
+    "we can go at your pace"
+   ]
+  },
+  "quiz": [
+   {
+    "q": "Which is an open-ended question?",
+    "options": [
+     "Are you stressed?",
+     "What has been on your mind lately?",
+     "Do you sleep well?"
+    ],
+    "answer": "What has been on your mind lately?",
+    "explanation": "It cannot be answered with yes or no."
+   },
+   {
+    "q": "“It sounds like you feel overwhelmed.” is an example of…",
+    "options": [
+     "reflective listening",
+     "closed questioning",
+     "diagnosis"
+    ],
+    "answer": "reflective listening",
+    "explanation": "It paraphrases the client's feelings."
+   },
+   {
+    "q": "CBT focuses on…",
+    "options": [
+     "thoughts and behaviours",
+     "medication only",
+     "dreams only"
+    ],
+    "answer": "thoughts and behaviours",
+    "explanation": "Cognitive behavioural therapy works on both."
+   },
+   {
+    "q": "Agreement after understanding the process and its limits is…",
+    "options": [
+     "informed consent",
+     "rapport",
+     "referral"
+    ],
+    "answer": "informed consent",
+    "explanation": "Informed consent includes the limits of confidentiality."
+   }
+  ]
+ },
+ "faq": [
+  [
+   "Nên gọi người đến tư vấn là patient hay client?",
+   "Trong tâm lý học thường dùng client; trong bệnh viện có thể dùng patient. Hãy theo cách gọi của cơ sở."
+  ],
+  [
+   "Làm sao để câu hỏi tiếng Anh nghe không phán xét?",
+   "Dùng câu hỏi mở, tránh “why” dồn dập, và phản hồi bằng câu như “It sounds like…”."
+  ],
+  [
+   "Bộ học liệu Tâm lý học gồm những gì?",
+   "Bộ khởi động 25 thuật ngữ cốt lõi có IPA, nghĩa tiếng Việt, định nghĩa và ví dụ. Người mua được nhận miễn phí bản chuyên đề ~100 từ khi ra mắt. Gồm: file học tương tác mở trên điện thoại, học offline; flashcard có nút nghe phát âm, kéo-thả nối nghĩa, trắc nghiệm, điền từ; phần từ nguyên: 60 tiền tố – gốc từ – hậu tố; bản PDF in được kèm đáp án và lộ trình ôn 7 ngày."
+  ]
+ ],
+ "id": "psychology"
+}

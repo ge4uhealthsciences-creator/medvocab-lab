@@ -1,0 +1,29 @@
+{
+ "slug": "tieng-anh-duoc",
+ "vi": "Dược học",
+ "en": "Pharmacy English",
+ "keyword": "tiếng Anh chuyên ngành dược",
+ "title": "Tiếng Anh chuyên ngành Dược: từ vựng, dược động học và bài luyện",
+ "meta": "Học tiếng Anh chuyên ngành Dược miễn phí: từ vựng có IPA và nghĩa tiếng Việt, học liệu chuyên sâu về dược động học lâm sàng, tình huống tương tác thuốc và trắc nghiệm.",
+ "intro": [
+  "Tiếng Anh chuyên ngành Dược giúp sinh viên và dược sĩ đọc tờ hướng dẫn sử dụng, tài liệu nghiên cứu và tư vấn dùng thuốc. Các thuật ngữ dưới đây gồm liều dùng, chỉ định, tác dụng phụ và tương tác, mỗi từ có phiên âm, nghĩa và ví dụ.",
+  "Học liệu chuyên sâu là module dược động học lâm sàng: Cmax, Tmax, AUC, độ thanh thải và cách nói thận trọng khi phát hiện tương tác thuốc. Cuối trang có tình huống mẫu và bài trắc nghiệm có giải thích."
+ ],
+ "deep_source": "data/ge4u-pharmacy-clinical-pharmacokinetics-01.json",
+ "deep_page": "ge4u-pharmacy-clinical-pharmacokinetics.html",
+ "faq": [
+  [
+   "Dược sĩ cần tiếng Anh để làm gì?",
+   "Để đọc tờ hướng dẫn sử dụng, tra cứu tương tác, đọc nghiên cứu và tư vấn cho người bệnh nước ngoài."
+  ],
+  [
+   "Pharmacokinetics khác pharmacodynamics thế nào?",
+   "Pharmacokinetics (dược động học) mô tả cơ thể làm gì với thuốc; pharmacodynamics (dược lực học) mô tả thuốc làm gì với cơ thể."
+  ],
+  [
+   "Bộ học liệu Dược gồm những gì?",
+   "Bộ khởi động 23 thuật ngữ cốt lõi có IPA, nghĩa tiếng Việt, định nghĩa và ví dụ. Người mua được nhận miễn phí bản chuyên đề ~100 từ khi ra mắt. Gồm: file học tương tác mở trên điện thoại, học offline; flashcard có nút nghe phát âm, kéo-thả nối nghĩa, trắc nghiệm, điền từ; phần từ nguyên: 60 tiền tố – gốc từ – hậu tố; bản PDF in được kèm đáp án và lộ trình ôn 7 ngày."
+  ]
+ ],
+ "id": "pharmacy"
+}

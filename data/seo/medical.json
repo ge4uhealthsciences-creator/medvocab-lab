@@ -1,0 +1,195 @@
+{
+ "slug": "tieng-anh-y-khoa",
+ "vi": "Y khoa",
+ "en": "Medical English",
+ "keyword": "tiếng Anh y khoa",
+ "title": "Tiếng Anh y khoa: từ vựng, mẫu câu khám bệnh và bài luyện",
+ "meta": "Học tiếng Anh y khoa miễn phí: từ vựng có IPA và nghĩa tiếng Việt, học liệu chuyên sâu về hỏi bệnh sử, tình huống lâm sàng và trắc nghiệm có đáp án.",
+ "intro": [
+  "Tiếng Anh y khoa là công cụ để sinh viên và bác sĩ đọc tài liệu, viết bệnh án và trao đổi với người bệnh nước ngoài. Trang này gom các thuật ngữ nền tảng nhất, mỗi từ có phiên âm, nghĩa tiếng Việt và câu ví dụ, để bạn học nhanh trong vài phút mỗi ngày.",
+  "Phần học liệu chuyên sâu tập trung vào kỹ năng hỏi bệnh sử theo cấu trúc chuẩn, vì đây là bước giao tiếp đầu tiên của mọi lần khám. Cuối trang có bài trắc nghiệm ngắn để bạn tự kiểm tra trước khi chuyển sang chơi thử tình huống trong game."
+ ],
+ "deep": {
+  "title": "Hỏi bệnh sử bằng tiếng Anh (History taking)",
+  "outcomes": [
+   "Dùng đúng các thuật ngữ cấu trúc bệnh sử: presenting complaint, history of presenting complaint, past medical history.",
+   "Đặt câu hỏi mở và câu hỏi đóng đúng lúc khi khai thác triệu chứng.",
+   "Tóm tắt bệnh sử ngắn gọn khi bàn giao cho đồng nghiệp."
+  ],
+  "terms": [
+   {
+    "term": "presenting complaint",
+    "ipa": "/prɪˈzentɪŋ kəmˈpleɪnt/",
+    "vi": "lý do vào viện / triệu chứng chính",
+    "word_parts": "present + -ing; complaint",
+    "definition": "The main problem that brought the patient to seek care, ideally in the patient's own words.",
+    "collocations": [
+     "record the presenting complaint",
+     "main presenting complaint"
+    ],
+    "example": "Her presenting complaint was chest pain for two hours.",
+    "confusion": "Ghi bằng lời người bệnh, không ghi chẩn đoán thay cho triệu chứng."
+   },
+   {
+    "term": "history of presenting complaint",
+    "ipa": "/ˈhɪstəri əv prɪˈzentɪŋ kəmˈpleɪnt/",
+    "vi": "bệnh sử",
+    "word_parts": "history + of + presenting complaint",
+    "definition": "A detailed account of the onset, course and features of the main complaint.",
+    "collocations": [
+     "take a history",
+     "explore the history of presenting complaint"
+    ],
+    "example": "In the history of presenting complaint, the pain began suddenly at rest.",
+    "confusion": "Bệnh sử khác tiền sử: bệnh sử nói về đợt bệnh hiện tại."
+   },
+   {
+    "term": "onset",
+    "ipa": "/ˈɒnset/",
+    "vi": "khởi phát",
+    "word_parts": "on + set",
+    "definition": "The time and manner in which a symptom begins.",
+    "collocations": [
+     "sudden onset",
+     "gradual onset"
+    ],
+    "example": "The onset of breathlessness was gradual over three days.",
+    "confusion": "Onset nói cách bắt đầu, duration nói thời gian kéo dài."
+   },
+   {
+    "term": "duration",
+    "ipa": "/djʊˈreɪʃən/",
+    "vi": "thời gian kéo dài",
+    "word_parts": "dur- (last) + -ation",
+    "definition": "How long a symptom has been present.",
+    "collocations": [
+     "duration of symptoms",
+     "short duration"
+    ],
+    "example": "What is the duration of the cough?",
+    "confusion": "Không nhầm với frequency (tần suất)."
+   },
+   {
+    "term": "radiation",
+    "ipa": "/ˌreɪdiˈeɪʃən/",
+    "vi": "lan (của cơn đau)",
+    "word_parts": "radi- (ray, spread) + -ation",
+    "definition": "Spread of pain from its original site to another area.",
+    "collocations": [
+     "pain radiating to the left arm",
+     "radiation of pain"
+    ],
+    "example": "Does the pain radiate anywhere?",
+    "confusion": "Trong hỏi đau, radiation là đau lan, không phải tia xạ."
+   },
+   {
+    "term": "aggravating factor",
+    "ipa": "/ˈæɡrəveɪtɪŋ ˈfæktə/",
+    "vi": "yếu tố làm nặng",
+    "word_parts": "aggravate + -ing; factor",
+    "definition": "Something that makes a symptom worse.",
+    "collocations": [
+     "identify aggravating factors",
+     "aggravated by exertion"
+    ],
+    "example": "Exertion is an aggravating factor for his chest pain.",
+    "confusion": "Đối lập với relieving factor (yếu tố làm giảm)."
+   },
+   {
+    "term": "past medical history",
+    "ipa": "/pɑːst ˈmedɪkəl ˈhɪstəri/",
+    "vi": "tiền sử bệnh",
+    "word_parts": "past + medical + history",
+    "definition": "Previous illnesses, operations and hospital admissions.",
+    "collocations": [
+     "significant past medical history",
+     "no relevant past medical history"
+    ],
+    "example": "Her past medical history includes type 2 diabetes.",
+    "confusion": "Viết tắt PMH trong bệnh án."
+   },
+   {
+    "term": "drug history",
+    "ipa": "/drʌɡ ˈhɪstəri/",
+    "vi": "tiền sử dùng thuốc",
+    "word_parts": "drug + history",
+    "definition": "Current and recent medicines, including over-the-counter products, and any allergies.",
+    "collocations": [
+     "take a drug history",
+     "drug allergies"
+    ],
+    "example": "The drug history should include any herbal remedies.",
+    "confusion": "Luôn hỏi kèm dị ứng thuốc (drug allergies) và phản ứng gặp phải."
+   }
+  ],
+  "case": {
+   "title": "Đau ngực ở phòng khám",
+   "scenario": "A 58-year-old man attends the clinic with chest discomfort. You are asked to take a focused history in English. This scenario is for language practice only.",
+   "model_response": "Can you tell me what brought you in today? ... When did the discomfort start, and what were you doing at the time? Does it spread anywhere, for example to your arm or jaw? Is there anything that makes it worse or better? Have you had any heart problems in the past, and which medicines do you take?",
+   "target_collocations": [
+    "what brought you in today",
+    "when did it start",
+    "does it spread anywhere",
+    "makes it worse or better",
+    "any problems in the past"
+   ]
+  },
+  "quiz": [
+   {
+    "q": "Which part of the history records the main problem in the patient's own words?",
+    "options": [
+     "Past medical history",
+     "Presenting complaint",
+     "Drug history"
+    ],
+    "answer": "Presenting complaint",
+    "explanation": "The presenting complaint is the main reason the patient seeks care."
+   },
+   {
+    "q": "\"The pain spreads to my left arm\" describes…",
+    "options": [
+     "onset",
+     "radiation",
+     "duration"
+    ],
+    "answer": "radiation",
+    "explanation": "Radiation means spread of pain to another area."
+   },
+   {
+    "q": "Which question is an open question?",
+    "options": [
+     "Is the pain sharp?",
+     "Can you tell me more about the pain?",
+     "Did it start today?"
+    ],
+    "answer": "Can you tell me more about the pain?",
+    "explanation": "Open questions invite the patient to describe freely."
+   },
+   {
+    "q": "Herbal remedies should be recorded in…",
+    "options": [
+     "the drug history",
+     "the presenting complaint",
+     "the onset"
+    ],
+    "answer": "the drug history",
+    "explanation": "The drug history covers all medicines, including over-the-counter and herbal products."
+   }
+  ]
+ },
+ "faq": [
+  [
+   "Tiếng Anh y khoa nên bắt đầu học từ đâu?",
+   "Nên bắt đầu từ thuật ngữ khám bệnh và hỏi bệnh sử, vì đây là phần dùng hằng ngày. Sau đó học thêm tiền tố, hậu tố và gốc từ để tự đoán nghĩa từ mới."
+  ],
+  [
+   "Học bao nhiêu từ mỗi ngày là đủ?",
+   "Khoảng 5 đến 10 từ mỗi ngày, có ôn lại sau 1, 3 và 7 ngày, giúp nhớ lâu hơn học dồn nhiều từ một lúc."
+  ],
+  [
+   "Bộ học liệu đầy đủ gồm những gì?",
+   "Chọn 1 chuyên đề ~100 thuật ngữ: Giải phẫu (97 từ) · Sinh lý (103 từ) · Nội khoa (110 từ). Ghi chuyên đề bạn chọn khi đặt mua. Gồm: file học tương tác mở trên điện thoại, học offline; flashcard có nút nghe phát âm, kéo-thả nối nghĩa, trắc nghiệm, điền từ; phần từ nguyên: 60 tiền tố – gốc từ – hậu tố; bản PDF in được kèm đáp án và lộ trình ôn 7 ngày."
+  ]
+ ],
+ "id": "medical"
+}
