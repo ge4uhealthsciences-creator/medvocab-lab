@@ -14,7 +14,7 @@ SITE = "https://ge4u.trungminhle.com"
 ORDER = ["medical", "nursing", "midwifery", "dentistry", "pharmacy", "social-work",
          "pharmaceutical-chemistry", "pharmaceutical-technology", "traditional-medicine",
          "public-health", "psychology", "nutrition"]
-MAX_FREE = 25
+MAX_FREE = 12  # a taster only: the starter packs are built from these same public lists
 
 def load(p):
     return json.loads((ROOT / p).read_text(encoding="utf-8"))
@@ -23,7 +23,7 @@ def free_terms(cid):
     rows = []
     if cid == "dentistry":
         for t in load("data/dental-english-pack.json")["topics"]:
-            for w in t["words"][:3]:  # keep most of the paid starter pack off this page
+            for w in t["words"][:2]:  # keep most of the paid starter pack off this page
                 rows.append([w["term"], w["ipa"], w["meaning"], w["definition"], w["example"]])
     else:
         rows += load("data/social-video-bank.json")["channels"].get(cid, [])
@@ -117,7 +117,7 @@ def page(d, names):
 <div class="tablewrap"><table><thead><tr><th>Thuật ngữ</th><th>IPA</th><th>Nghĩa</th><th>Định nghĩa và ví dụ</th></tr></thead><tbody>{rows}</tbody></table></div>
 <div class="cta"><strong>Luyện tiếp các từ này trong game</strong><p class="muted">GE4u English Ward là game bệnh viện 3D để luyện từ vựng và tình huống bằng tiếng Anh, chơi thử miễn phí trên trình duyệt.</p><a class="btn primary" href="ge4u-hospital-3d.html?src=seo-{cid}">Vào game</a> <a class="btn" href="ge4u-case-deep-practice.html?channel={cid}">Luyện hội thoại tình huống</a></div>
 {deep_module(d)}
-<div class="cta"><strong>Bộ học liệu {e(d["vi"])}: 99.000đ</strong><p class="muted">{e(d["faq"][-1][1])}</p><a class="btn primary" href="ge4u-products.html?product={cid}#order">Xem bộ học liệu</a></div>
+<div class="cta"><strong>Bộ học liệu {e(d["vi"])}: 99.000đ</strong><p class="muted">{e(d["faq"][-1][1])}</p><p class="muted">Bản đầy đủ có flashcard, bài tập kéo thả và PDF in được; trang này chỉ là phần học thử.</p><a class="btn primary" href="ge4u-products.html?product={cid}#order">Xem bộ học liệu</a></div>
 <h2>Câu hỏi thường gặp</h2>
 {faq}
 <div class="box muted">Nội dung chỉ dùng để học tiếng Anh chuyên ngành, không thay thế tư vấn chuyên môn, hướng dẫn hay phác đồ của cơ sở y tế.</div>
