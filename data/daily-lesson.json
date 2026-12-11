@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-10",
-  "channel_id": "nursing",
-  "discipline": "Nursing English",
-  "topic": "Điều dưỡng · Nursing English",
-  "title": "GE4u Daily Practice: Nursing English",
-  "objective": "Review three core terms and practise one knowledge check in Nursing English.",
+  "date": "2026-12-11",
+  "channel_id": "midwifery",
+  "discipline": "Midwifery English",
+  "topic": "Hộ sinh · Midwifery English",
+  "title": "GE4u Daily Practice: Midwifery English",
+  "objective": "Review three core terms and practise one knowledge check in Midwifery English.",
   "vocabulary": [
     {
-      "term": "handover",
-      "ipa": "/ˈhændəʊvə/",
-      "meaning": "bàn giao ca",
-      "definition": "Transfer of relevant patient information.",
-      "example": "The nurse gave a structured handover."
+      "term": "postpartum",
+      "ipa": "/ˌpəʊstˈpɑːtəm/",
+      "meaning": "sau sinh",
+      "definition": "The period following childbirth.",
+      "example": "Postpartum care includes assessment."
     },
     {
-      "term": "patient safety",
-      "ipa": "/ˈpeɪʃənt ˈseɪfti/",
-      "meaning": "an toàn người bệnh",
-      "definition": "Prevention of avoidable harm in healthcare.",
-      "example": "Patient safety is a priority."
+      "term": "newborn",
+      "ipa": "/ˈnjuːbɔːn/",
+      "meaning": "trẻ sơ sinh",
+      "definition": "A recently born infant.",
+      "example": "The midwife assessed the newborn."
     },
     {
-      "term": "vital signs",
-      "ipa": "/ˈvaɪtəl saɪnz/",
-      "meaning": "dấu hiệu sinh tồn",
-      "definition": "Measurements including pulse, respiration and blood pressure.",
-      "example": "The nurse recorded vital signs."
+      "term": "antenatal care",
+      "ipa": "/ˌæntiˈneɪtəl keə/",
+      "meaning": "chăm sóc trước sinh",
+      "definition": "Healthcare provided during pregnancy.",
+      "example": "Antenatal care supports maternal health."
     }
   ],
   "quiz": {
-    "question": "Which term is defined as: Transfer of relevant patient information.",
+    "question": "Which term is defined as: The period following childbirth.",
     "options": [
-      "handover",
-      "patient safety",
-      "vital signs"
+      "postpartum",
+      "newborn",
+      "antenatal care"
     ],
-    "answer": "handover",
-    "explanation": "handover means Transfer of relevant patient information."
+    "answer": "postpartum",
+    "explanation": "postpartum means The period following childbirth."
   },
   "source_mode": "curated-channel-data"
 }
