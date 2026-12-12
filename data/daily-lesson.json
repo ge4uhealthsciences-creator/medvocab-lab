@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-11",
-  "channel_id": "midwifery",
-  "discipline": "Midwifery English",
-  "topic": "Hộ sinh · Midwifery English",
-  "title": "GE4u Daily Practice: Midwifery English",
-  "objective": "Review three core terms and practise one knowledge check in Midwifery English.",
+  "date": "2026-12-12",
+  "channel_id": "social-work",
+  "discipline": "Healthcare Social Work",
+  "topic": "Công tác xã hội · Healthcare Social Work",
+  "title": "GE4u Daily Practice: Healthcare Social Work",
+  "objective": "Review three core terms and practise one knowledge check in Healthcare Social Work.",
   "vocabulary": [
     {
-      "term": "postpartum",
-      "ipa": "/ˌpəʊstˈpɑːtəm/",
-      "meaning": "sau sinh",
-      "definition": "The period following childbirth.",
-      "example": "Postpartum care includes assessment."
+      "term": "referral",
+      "ipa": "/rɪˈfɜːrəl/",
+      "meaning": "chuyển gửi",
+      "definition": "Directing a person to another service or professional.",
+      "example": "The client received a referral."
     },
     {
-      "term": "newborn",
-      "ipa": "/ˈnjuːbɔːn/",
-      "meaning": "trẻ sơ sinh",
-      "definition": "A recently born infant.",
-      "example": "The midwife assessed the newborn."
+      "term": "informed choice",
+      "ipa": "/ɪnˌfɔːmd tʃɔɪs/",
+      "meaning": "lựa chọn có đầy đủ thông tin",
+      "definition": "A choice made after understandable relevant information.",
+      "example": "The worker supported informed choice."
     },
     {
-      "term": "antenatal care",
-      "ipa": "/ˌæntiˈneɪtəl keə/",
-      "meaning": "chăm sóc trước sinh",
-      "definition": "Healthcare provided during pregnancy.",
-      "example": "Antenatal care supports maternal health."
+      "term": "case management",
+      "ipa": "/ˈkeɪs ˌmænɪdʒmənt/",
+      "meaning": "quản lý ca",
+      "definition": "Coordination of services around a person's needs.",
+      "example": "Case management coordinated support."
     }
   ],
   "quiz": {
-    "question": "Which term is defined as: The period following childbirth.",
+    "question": "Which term is defined as: Directing a person to another service or professional.",
     "options": [
-      "postpartum",
-      "newborn",
-      "antenatal care"
+      "referral",
+      "informed choice",
+      "case management"
     ],
-    "answer": "postpartum",
-    "explanation": "postpartum means The period following childbirth."
+    "answer": "referral",
+    "explanation": "referral means Directing a person to another service or professional."
   },
   "source_mode": "curated-channel-data"
 }
