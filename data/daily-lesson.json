@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-12",
-  "channel_id": "social-work",
-  "discipline": "Healthcare Social Work",
-  "topic": "Công tác xã hội · Healthcare Social Work",
-  "title": "GE4u Daily Practice: Healthcare Social Work",
-  "objective": "Review three core terms and practise one knowledge check in Healthcare Social Work.",
+  "date": "2026-12-13",
+  "channel_id": "pharmaceutical-chemistry",
+  "discipline": "Pharmaceutical Chemistry",
+  "topic": "Hóa dược · Pharmaceutical Chemistry",
+  "title": "GE4u Daily Practice: Pharmaceutical Chemistry",
+  "objective": "Review three core terms and practise one knowledge check in Pharmaceutical Chemistry.",
   "vocabulary": [
     {
-      "term": "referral",
-      "ipa": "/rɪˈfɜːrəl/",
-      "meaning": "chuyển gửi",
-      "definition": "Directing a person to another service or professional.",
-      "example": "The client received a referral."
+      "term": "synthesis",
+      "ipa": "/ˈsɪnθəsɪs/",
+      "meaning": "sự tổng hợp",
+      "definition": "Production of a compound through chemical reactions.",
+      "example": "The synthesis route was documented."
     },
     {
-      "term": "informed choice",
-      "ipa": "/ɪnˌfɔːmd tʃɔɪs/",
-      "meaning": "lựa chọn có đầy đủ thông tin",
-      "definition": "A choice made after understandable relevant information.",
-      "example": "The worker supported informed choice."
+      "term": "structure–activity relationship",
+      "ipa": "/ˈstrʌktʃə ækˈtɪvəti rɪˌleɪʃənʃɪp/",
+      "meaning": "mối liên hệ cấu trúc–tác dụng",
+      "definition": "Relationship between molecular structure and biological activity.",
+      "example": "The team discussed the structure–activity relationship."
     },
     {
-      "term": "case management",
-      "ipa": "/ˈkeɪs ˌmænɪdʒmənt/",
-      "meaning": "quản lý ca",
-      "definition": "Coordination of services around a person's needs.",
-      "example": "Case management coordinated support."
+      "term": "molecular structure",
+      "ipa": "/məˈlekjələ ˈstrʌktʃə/",
+      "meaning": "cấu trúc phân tử",
+      "definition": "Arrangement of atoms in a molecule.",
+      "example": "The molecular structure was examined."
     }
   ],
   "quiz": {
-    "question": "Which term is defined as: Directing a person to another service or professional.",
+    "question": "Which term is defined as: Production of a compound through chemical reactions.",
     "options": [
-      "referral",
-      "informed choice",
-      "case management"
+      "synthesis",
+      "structure–activity relationship",
+      "molecular structure"
     ],
-    "answer": "referral",
-    "explanation": "referral means Directing a person to another service or professional."
+    "answer": "synthesis",
+    "explanation": "synthesis means Production of a compound through chemical reactions."
   },
   "source_mode": "curated-channel-data"
 }
