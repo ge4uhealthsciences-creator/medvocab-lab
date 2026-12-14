@@ -11,56 +11,56 @@
       "platform": "instagram",
       "format": "case",
       "hook_variant": "case",
-      "hook": "Ms. Thu, 35 · Răng Hàm Mặt",
+      "hook": "Bố bé Nam (Mr. Hai) · Răng Hàm Mặt",
       "slot": 0,
       "time": "09:30",
       "voice": 3,
       "terms": [],
       "case": {
-        "id": 4,
+        "id": 56,
         "dept": "dent",
         "er": false,
-        "cc": "Sưng má trái, đau răng hàm dưới",
-        "who": "Ms. Thu, 35",
+        "cc": "Bé 9 tuổi ngã, rơi hẳn răng cửa vĩnh viễn",
+        "who": "Bố bé Nam (Mr. Hai)",
         "vit": {
-          "hr": 92,
-          "bp": "120/75",
+          "hr": 110,
+          "bp": "—",
           "sp": 99,
-          "t": 38
+          "t": 36.8
         },
-        "says": "My left cheek is swollen and my back tooth is throbbing. I couldn't sleep last night.",
+        "says": "My son fell off his bike, and his front tooth came out completely! I've got it here in a cup of milk.",
         "options": [
           {
-            "en": "It's only gum disease.",
+            "en": "The tooth is broken in half.",
             "ok": false,
-            "vi": "Viêm nướu",
-            "why": "Nhiễm trùng xuất phát từ chóp răng."
+            "vi": "Gãy thân răng",
+            "why": "Răng nguyên vẹn, bật hẳn khỏi ổ."
           },
           {
-            "en": "You have an infection at the root of this tooth. It's a dental abscess.",
+            "en": "His adult front tooth has been completely knocked out, but because it was kept in milk, we can try to put it back.",
             "ok": true,
-            "vi": "Áp xe răng",
+            "vi": "Răng vĩnh viễn bật khỏi ổ",
             "why": ""
           },
           {
-            "en": "It's just a sensitive tooth.",
+            "en": "It's a baby tooth, so we'll leave it.",
             "ok": false,
-            "vi": "Răng ê buốt",
-            "why": "Sưng má, sốt, có mủ là áp xe."
+            "vi": "Răng sữa",
+            "why": "Bé 9 tuổi, răng cửa giữa hàm trên đã là răng vĩnh viễn."
           }
         ],
         "src": null,
         "answer": "B",
         "dept_vi": "Răng Hàm Mặt"
       },
-      "title": "Sưng má trái, đau răng hàm dưới: bạn chẩn đoán gì? (Dental English)",
+      "title": "Bé 9 tuổi ngã, rơi hẳn răng cửa vĩnh viễn: bạn chẩn đoán gì? (Dental English)",
       "cta": true,
       "primary_metric": "average watch time, comments with A/B/C, game trial starts",
-      "caption": "🚑 Ms. Thu, 35 vào khoa Răng Hàm Mặt: \"My left cheek is swollen and my back tooth is throbbing. I couldn't sleep last night.\"\n(Sưng má trái, đau răng hàm dưới)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Viêm nướu\nB) Áp xe răng\nC) Răng ê buốt\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#DentalEnglish #TiengAnhYKhoa #hoctienganh #sinhvien #Reels #GE4u",
+      "caption": "🚑 Bố bé Nam (Mr. Hai) vào khoa Răng Hàm Mặt: \"My son fell off his bike, and his front tooth came out completely! I've got it here in a cup of milk.\"\n(Bé 9 tuổi ngã, rơi hẳn răng cửa vĩnh viễn)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Gãy thân răng\nB) Răng vĩnh viễn bật khỏi ổ\nC) Răng sữa\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#DentalEnglish #TiengAnhYKhoa #hoctienganh #sinhvien #Reels #GE4u",
       "id": "2026-12-17-instagram-00-dentistry",
       "date": "2026-12-17",
       "file": "2026-12-17-instagram-00-dentistry.mp4",
-      "duration_s": 26.57
+      "duration_s": 28.73
     },
     {
       "discipline": "midwifery",
@@ -69,56 +69,60 @@
       "platform": "youtube",
       "format": "case",
       "hook_variant": "case",
-      "hook": "Ms. Thao, 27 · Sản",
+      "hook": "Ms. Trang, 26 · Sản",
       "slot": 0,
       "time": "17:50",
       "voice": 6,
       "terms": [],
       "case": {
-        "id": 38,
+        "id": 34,
         "dept": "ob",
         "er": false,
-        "cc": "Trễ kinh 7 tuần, đau bụng dưới phải, ra máu",
-        "who": "Ms. Thao, 27",
+        "cc": "Mới cưới, muốn tránh thai 2–3 năm, hay đau nửa đầu có thấy chớp sáng trước cơn",
+        "who": "Ms. Trang, 26",
         "vit": {
-          "hr": 110,
-          "bp": "95/60",
+          "hr": 72,
+          "bp": "115/75",
           "sp": 99,
-          "t": 36.8
+          "t": 36.6
         },
-        "says": "My period is seven weeks late. I've had a sharp pain low on the right since this morning, and some spotting.",
+        "says": "I've just got married and we don't want a baby for two or three years. A friend told me to take the pill.",
         "options": [
           {
-            "en": "The pregnancy is growing outside the womb, in your right tube. This is an ectopic pregnancy, and it may be bleeding.",
+            "en": "You're healthy, but because your migraines come with an aura, pills that contain oestrogen are not safe for you.",
             "ok": true,
-            "vi": "Thai ngoài tử cung (nghi vỡ)",
+            "vi": "Tư vấn tránh thai: đau nửa đầu có tiền triệu → không dùng thuốc chứa estrogen (US MEC loại 4)",
             "why": ""
           },
           {
-            "en": "It's a normal early pregnancy.",
+            "en": "You can start the combined pill today.",
             "ok": false,
-            "vi": "Thai trong tử cung bình thường",
-            "why": "Tử cung trống, khối phần phụ, dịch ổ bụng."
+            "vi": "Dùng thuốc tránh thai kết hợp",
+            "why": "Đau nửa đầu có tiền triệu (chớp sáng zigzag trước cơn) là US MEC loại 4 với biện pháp nội tiết kết hợp."
           },
           {
-            "en": "It's appendicitis.",
+            "en": "With migraines, you can't use any hormonal contraception.",
             "ok": false,
-            "vi": "Viêm ruột thừa",
-            "why": "βhCG dương tính, siêu âm thấy khối phần phụ."
+            "vi": "Không được dùng mọi biện pháp nội tiết",
+            "why": "Sai: dụng cụ tử cung nội tiết, que cấy, thuốc tiêm và viên chỉ có progestin đều là US MEC loại 1."
           }
         ],
-        "src": null,
+        "src": [
+          "https://stacks.cdc.gov/view/cdc/135298/cdc_135298_DS1.pdf",
+          "https://jamanetwork.com/journals/jama/fullarticle/2792212",
+          "https://www.vinmec.com/vie/bai-viet/ban-co-hieu-dung-ve-thuoc-tranh-thai-ket-hop-vi"
+        ],
         "answer": "A",
         "dept_vi": "Sản"
       },
-      "title": "Trễ kinh 7 tuần, đau bụng dưới phải, ra máu: bạn chẩn đoán gì? (Midwifery English) #Shorts",
+      "title": "Mới cưới, muốn tránh thai 2–3 năm, hay đau nửa đầu có thấy chớp sáng trước cơn: bạn chẩn đoán gì? (M",
       "cta": true,
       "primary_metric": "average watch time, comments with A/B/C, game trial starts",
-      "caption": "🚑 Ms. Thao, 27 vào khoa Sản: \"My period is seven weeks late. I've had a sharp pain low on the right since this morning, and some spotting.\"\n(Trễ kinh 7 tuần, đau bụng dưới phải, ra máu)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Thai ngoài tử cung (nghi vỡ)\nB) Thai trong tử cung bình thường\nC) Viêm ruột thừa\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#MidwiferyEnglish #TiengAnhYKhoa #hoctienganh #Shorts #GE4u",
+      "caption": "🚑 Ms. Trang, 26 vào khoa Sản: \"I've just got married and we don't want a baby for two or three years. A friend told me to take the pill.\"\n(Mới cưới, muốn tránh thai 2–3 năm, hay đau nửa đầu có thấy chớp sáng trước cơn)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Tư vấn tránh thai: đau nửa đầu có tiền triệu → không dùng thuốc chứa estrogen (US MEC loại 4)\nB) Dùng thuốc tránh thai kết hợp\nC) Không được dùng mọi biện pháp nội tiết\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#MidwiferyEnglish #TiengAnhYKhoa #hoctienganh #Shorts #GE4u",
       "id": "2026-12-17-youtube-00-midwifery",
       "date": "2026-12-17",
       "file": "2026-12-17-youtube-00-midwifery.mp4",
-      "duration_s": 30.57
+      "duration_s": 29.57
     },
     {
       "discipline": "traditional-medicine",
