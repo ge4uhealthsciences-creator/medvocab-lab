@@ -110,9 +110,11 @@ jobs:
           gh release delete "$TAG" --yes --cleanup-tag 2>/dev/null || true
           gh release create "$TAG" out/$D/*.mp4 out/$D/plan.json \
             --title "GE4u social videos $D" --notes "Auto-rendered short videos for $D (views & reach phase)." --latest=false
-          # keep the 7 most recent media releases only
-          gh release list --limit 100 --json tagName --jq '.[].tagName' | grep '^media-' | sort -r | tail -n +8 | \
-            while read t; do gh release delete "$t" --yes --cleanup-tag; done
+          # delete media releases older than 7 days before today (VN). Never count by newest tags: rendering ahead
+          # (e.g. 2 weeks) would otherwise delete this week's releases and their posted.json (14/12/2026).
+          CUT=$(TZ=Asia/Ho_Chi_Minh date -d '7 days ago' +%F)
+          gh release list --limit 100 --json tagName --jq '.[].tagName' | grep '^media-' | \
+            while read t; do if [[ "${t#media-}" < "$CUT" ]]; then gh release delete "$t" --yes --cleanup-tag; fi; done
       - name: Record plan in repo
         if: steps.pick.outputs.skip != 'true'
         run: |
