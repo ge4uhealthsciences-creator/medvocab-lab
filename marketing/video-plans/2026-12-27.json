@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-27",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "phase": "quality: 12 videos, half clinical cases",
+  "rotation_day": 54,
+  "items": [
+    {
+      "discipline": "pharmaceutical-chemistry",
+      "discipline_vi": "Hóa dược",
+      "discipline_en": "Pharma Chemistry English",
+      "platform": "tiktok",
+      "format": "quiz",
+      "hook_variant": "question",
+      "hook": "Chỉ 1 đáp án đúng. Bạn chọn gì?",
+      "slot": 0,
+      "time": "09:10",
+      "voice": 1,
+      "terms": [
+        {
+          "term": "functional group",
+          "ipa": "/ˈfʌŋkʃənəl ɡruːp/",
+          "meaning": "nhóm chức",
+          "definition": "A group of atoms that gives a molecule its reactions.",
+          "example": "The hydroxyl is a functional group."
+        }
+      ],
+      "quiz": {
+        "question": "A group of atoms that gives a molecule its reactions.",
+        "options": [
+          "functional group",
+          "precipitate",
+          "salt form"
+        ],
+        "answer": "A"
+      },
+      "caption": "⚗️ Pharma Chemistry English quiz: \"A group of atoms that gives a molecule its reactions.\"\nA) functional group  B) precipitate  C) salt form\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#PharmaChemistry #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
+      "title": "Pharma Chemistry English quiz: F…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-27-tiktok-00-pharmaceutical-chemistry",
+      "date": "2026-12-27",
+      "file": "2026-12-27-tiktok-00-pharmaceutical-chemistry.mp4",
+      "duration_s": 13.4
+    },
+    {
+      "discipline": "pharmacy",
+      "discipline_vi": "Dược học",
+      "discipline_en": "Pharmacy English",
+      "platform": "youtube",
+      "format": "three_terms",
+      "hook_variant": "speed",
+      "hook": "3 từ Pharmacy English trong 30 giây",
+      "slot": 0,
+      "time": "16:50",
+      "voice": 6,
+      "terms": [
+        {
+          "term": "analgesic",
+          "ipa": "/ˌænəlˈdʒiːzɪk/",
+          "meaning": "thuốc giảm đau",
+          "definition": "A medicine that relieves pain.",
+          "example": "An analgesic was given after surgery."
+        },
+        {
+          "term": "placebo",
+          "ipa": "/pləˈsiːbəʊ/",
+          "meaning": "giả dược",
+          "definition": "An inactive substance used as a control.",
+          "example": "One group received a placebo."
+        },
+        {
+          "term": "formulary",
+          "ipa": "/ˈfɔːmjələri/",
+          "meaning": "danh mục thuốc",
+          "definition": "An approved list of medicines for use.",
+          "example": "The drug is on the hospital formulary."
+        }
+      ],
+      "title": "3 Pharmacy English words in 30 seconds: analgesic, placebo, formulary #Shorts",
+      "caption": "• analgesic /ˌænəlˈdʒiːzɪk/ = thuốc giảm đau\n• placebo /pləˈsiːbəʊ/ = giả dược\n• formulary /ˈfɔːmjələri/ = danh mục thuốc\n\nBạn đã biết mấy từ? Comment số 0–3 👇 Subscribe GE4u để học Pharmacy English miễn phí mỗi ngày.\n\n#PharmacyEnglish #hoctienganh #Shorts #GE4u",
+      "primary_metric": "views, average view duration",
+      "id": "2026-12-27-youtube-00-pharmacy",
+      "date": "2026-12-27",
+      "file": "2026-12-27-youtube-00-pharmacy.mp4",
+      "duration_s": 19.13
+    },
+    {
+      "discipline": "psychology",
+      "discipline_vi": "Tâm lý học",
+      "discipline_en": "Psychology English",
+      "platform": "instagram",
+      "format": "quiz",
+      "hook_variant": "question",
+      "hook": "Chỉ 1 đáp án đúng. Bạn chọn gì?",
+      "slot": 0,
+      "time": "19:30",
+      "voice": 3,
+      "terms": [
+        {
+          "term": "cognition",
+          "ipa": "/kɒɡˈnɪʃən/",
+          "meaning": "nhận thức",
+          "definition": "Mental processes involved in acquiring and using knowledge.",
+          "example": "Attention and memory are aspects of cognition."
+        }
+      ],
+      "quiz": {
+        "question": "Mental processes involved in acquiring and using knowledge.",
+        "options": [
+          "cognition",
+          "assessment",
+          "well-being"
+        ],
+        "answer": "A"
+      },
+      "caption": "🧠 Psychology English quiz: \"Mental processes involved in acquiring and using knowledge.\"\nA) cognition  B) assessment  C) well-being\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#PsychologyEnglish #hoctienganh #sinhvien #Reels #GE4u",
+      "title": "Psychology English quiz: C…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-27-instagram-00-psychology",
+      "date": "2026-12-27",
+      "file": "2026-12-27-instagram-00-psychology.mp4",
+      "duration_s": 14.83
+    }
+  ],
+  "threads": [
+    {
+      "id": "2026-12-27-threads-00-pharmaceutical-chemistry",
+      "time": "10:15",
+      "discipline": "pharmaceutical-chemistry",
+      "format": "quiz",
+      "topic": "tienganh",
+      "text": "⚗️ Pharma Chemistry English quiz: \"A group of atoms that gives a molecule its reactions.\"\nA) functional group  B) precipitate  C) salt form\n\nComment A, B hoặc C trước khi xem đáp án 👇\n\n#tienganh"
+    }
+  ]
+}
