@@ -11,56 +11,56 @@
       "platform": "youtube",
       "format": "case",
       "hook_variant": "case",
-      "hook": "Mr. Long, 22 · Răng Hàm Mặt",
+      "hook": "Ms. Ha, 19 · Răng Hàm Mặt",
       "slot": 0,
       "time": "16:00",
       "voice": 6,
       "terms": [],
       "case": {
-        "id": 32,
+        "id": 69,
         "dept": "dent",
         "er": false,
-        "cc": "Răng khôn mọc lệch, sưng lợi, khó há miệng",
-        "who": "Mr. Long, 22",
+        "cc": "Ê buốt răng hàm khi uống nước đá, hết sau vài giây",
+        "who": "Ms. Ha, 19",
         "vit": {
-          "hr": 88,
-          "bp": "118/72",
+          "hr": 76,
+          "bp": "110/70",
           "sp": 99,
-          "t": 37.9
+          "t": 36.6
         },
-        "says": "The gum at the back on the lower right is swollen and sore, and I can't open my mouth fully.",
+        "says": "My back tooth hurts when I drink something cold. It's a sharp pain, but it goes away after a few seconds.",
         "options": [
           {
-            "en": "It's tonsillitis.",
+            "en": "You have a dental abscess.",
             "ok": false,
-            "vi": "Viêm amidan",
-            "why": "Sưng khu trú quanh răng 48."
+            "vi": "Áp xe răng",
+            "why": "Gõ không đau, chóp răng bình thường, không sưng."
           },
           {
-            "en": "Your wisdom tooth is stuck, and the gum over it is infected. This is called pericoronitis.",
+            "en": "You have tooth decay that is irritating the nerve, but the nerve is still healthy. A filling should fix it.",
             "ok": true,
-            "vi": "Viêm quanh thân răng khôn",
+            "vi": "Sâu ngà – viêm tủy có hồi phục",
             "why": ""
           },
           {
-            "en": "You've broken your jaw.",
+            "en": "The nerve is badly inflamed and the tooth needs a root canal.",
             "ok": false,
-            "vi": "Gãy xương hàm",
-            "why": "Không có chấn thương."
+            "vi": "Viêm tủy không hồi phục",
+            "why": "Đau không kéo dài, không đau tự phát, không đau đêm."
           }
         ],
         "src": null,
         "answer": "B",
         "dept_vi": "Răng Hàm Mặt"
       },
-      "title": "Răng khôn mọc lệch, sưng lợi, khó há miệng: bạn chẩn đoán gì? (Dental English) #Shorts",
+      "title": "Ê buốt răng hàm khi uống nước đá, hết sau vài giây: bạn chẩn đoán gì? (Dental English) #Shorts",
       "cta": true,
       "primary_metric": "average watch time, comments with A/B/C, game trial starts",
-      "caption": "🚑 Mr. Long, 22 vào khoa Răng Hàm Mặt: \"The gum at the back on the lower right is swollen and sore, and I can't open my mouth fully.\"\n(Răng khôn mọc lệch, sưng lợi, khó há miệng)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Viêm amidan\nB) Viêm quanh thân răng khôn\nC) Gãy xương hàm\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#DentalEnglish #TiengAnhYKhoa #hoctienganh #Shorts #GE4u",
+      "caption": "🚑 Ms. Ha, 19 vào khoa Răng Hàm Mặt: \"My back tooth hurts when I drink something cold. It's a sharp pain, but it goes away after a few seconds.\"\n(Ê buốt răng hàm khi uống nước đá, hết sau vài giây)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Áp xe răng\nB) Sâu ngà – viêm tủy có hồi phục\nC) Viêm tủy không hồi phục\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#DentalEnglish #TiengAnhYKhoa #hoctienganh #Shorts #GE4u",
       "id": "2026-12-25-youtube-00-dentistry",
       "date": "2026-12-25",
       "file": "2026-12-25-youtube-00-dentistry.mp4",
-      "duration_s": 28.57
+      "duration_s": 30.0
     },
     {
       "discipline": "traditional-medicine",
@@ -106,56 +106,60 @@
       "platform": "tiktok",
       "format": "case",
       "hook_variant": "case",
-      "hook": "Ms. Ngoc, 29 · Sản",
+      "hook": "Ms. Nhung, 27 · Sản",
       "slot": 0,
       "time": "20:10",
       "voice": 1,
       "terms": [],
       "case": {
-        "id": 10,
+        "id": 36,
         "dept": "ob",
         "er": false,
-        "cc": "Thai 32 tuần, nhức đầu, phù mặt",
-        "who": "Ms. Ngoc, 29",
+        "cc": "Thai 31 tuần, đau bụng từng cơn đều, ra dịch nhầy hồng",
+        "who": "Ms. Nhung, 27",
         "vit": {
-          "hr": 90,
-          "bp": "165/110",
-          "sp": 98,
+          "hr": 92,
+          "bp": "115/70",
+          "sp": 99,
           "t": 36.8
         },
-        "says": "I'm thirty-two weeks pregnant. I have a bad headache and my face and hands are swollen.",
+        "says": "I'm thirty-one weeks pregnant. Since this morning my tummy has been tightening every few minutes, and there's some pink mucus.",
         "options": [
           {
-            "en": "It's a normal pregnancy headache.",
+            "en": "These are just practice contractions. They're normal.",
             "ok": false,
-            "vi": "Đau đầu thai kỳ thông thường",
-            "why": "HA 165/110 + đạm niệu là tiền sản giật."
+            "vi": "Cơn co Braxton Hicks (cơn co sinh lý)",
+            "why": "Cổ tử cung 12 mm (≤ 15 mm ở thai ≥ 30 tuần) → chẩn đoán chuyển dạ sinh non theo NICE."
           },
           {
-            "en": "You have a migraine.",
+            "en": "You have a urine infection.",
             "ok": false,
-            "vi": "Đau nửa đầu",
-            "why": "Có dấu hiệu nặng: rối loạn thị giác, đau hạ sườn phải."
+            "vi": "Nhiễm khuẩn tiết niệu",
+            "why": "Tổng phân tích nước tiểu bình thường."
           },
           {
-            "en": "You have preeclampsia. It's high blood pressure in pregnancy that is affecting your kidneys and liver.",
+            "en": "You're in preterm labour. Your cervix has shortened, so the baby may come early.",
             "ok": true,
-            "vi": "Tiền sản giật nặng",
+            "vi": "Chuyển dạ sinh non (thai 31 tuần, chiều dài cổ tử cung ≤ 15 mm)",
             "why": ""
           }
         ],
-        "src": null,
+        "src": [
+          "https://www.nice.org.uk/guidance/NG25/chapter/Recommendations",
+          "https://www.msdmanuals.com/vi/professional/phụ-khoa-và-sản-khoa/biến-chứng-tiền-sản/sinh-non",
+          "https://www.vinmec.com/vie/bai-viet/nhung-dieu-can-biet-khi-ba-bau-tiem-truong-thanh-phoi-vi"
+        ],
         "answer": "C",
         "dept_vi": "Sản"
       },
-      "title": "Thai 32 tuần, nhức đầu, phù mặt: bạn chẩn đoán gì? (Midwifery English)",
+      "title": "Thai 31 tuần, đau bụng từng cơn đều, ra dịch nhầy hồng: bạn chẩn đoán gì? (Midwifery English)",
       "cta": true,
       "primary_metric": "average watch time, comments with A/B/C, game trial starts",
-      "caption": "🚑 Ms. Ngoc, 29 vào khoa Sản: \"I'm thirty-two weeks pregnant. I have a bad headache and my face and hands are swollen.\"\n(Thai 32 tuần, nhức đầu, phù mặt)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Đau đầu thai kỳ thông thường\nB) Đau nửa đầu\nC) Tiền sản giật nặng\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#MidwiferyEnglish #TiengAnhYKhoa #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
+      "caption": "🚑 Ms. Nhung, 27 vào khoa Sản: \"I'm thirty-one weeks pregnant. Since this morning my tummy has been tightening every few minutes, and there's some pink mucus.\"\n(Thai 31 tuần, đau bụng từng cơn đều, ra dịch nhầy hồng)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Cơn co Braxton Hicks (cơn co sinh lý)\nB) Nhiễm khuẩn tiết niệu\nC) Chuyển dạ sinh non (thai 31 tuần, chiều dài cổ tử cung ≤ 15 mm)\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#MidwiferyEnglish #TiengAnhYKhoa #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
       "id": "2026-12-25-tiktok-00-midwifery",
       "date": "2026-12-25",
       "file": "2026-12-25-tiktok-00-midwifery.mp4",
-      "duration_s": 28.57
+      "duration_s": 28.53
     }
   ],
   "threads": [
