@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-13",
-  "channel_id": "pharmaceutical-chemistry",
-  "discipline": "Pharmaceutical Chemistry",
-  "topic": "Hóa dược · Pharmaceutical Chemistry",
-  "title": "GE4u Daily Practice: Pharmaceutical Chemistry",
-  "objective": "Review three core terms and practise one knowledge check in Pharmaceutical Chemistry.",
+  "date": "2026-12-14",
+  "channel_id": "pharmaceutical-technology",
+  "discipline": "Pharmaceutical Technology",
+  "topic": "Công nghệ dược phẩm · Pharmaceutical Technology",
+  "title": "GE4u Daily Practice: Pharmaceutical Technology",
+  "objective": "Review three core terms and practise one knowledge check in Pharmaceutical Technology.",
   "vocabulary": [
     {
-      "term": "synthesis",
-      "ipa": "/ˈsɪnθəsɪs/",
-      "meaning": "sự tổng hợp",
-      "definition": "Production of a compound through chemical reactions.",
-      "example": "The synthesis route was documented."
+      "term": "batch",
+      "ipa": "/bætʃ/",
+      "meaning": "lô sản xuất",
+      "definition": "A defined quantity made in one manufacturing cycle.",
+      "example": "Each batch was documented."
     },
     {
-      "term": "structure–activity relationship",
-      "ipa": "/ˈstrʌktʃə ækˈtɪvəti rɪˌleɪʃənʃɪp/",
-      "meaning": "mối liên hệ cấu trúc–tác dụng",
-      "definition": "Relationship between molecular structure and biological activity.",
-      "example": "The team discussed the structure–activity relationship."
+      "term": "quality control",
+      "ipa": "/ˈkwɒləti kənˈtrəʊl/",
+      "meaning": "kiểm soát chất lượng",
+      "definition": "Activities that verify product quality.",
+      "example": "Quality control results were reviewed."
     },
     {
-      "term": "molecular structure",
-      "ipa": "/məˈlekjələ ˈstrʌktʃə/",
-      "meaning": "cấu trúc phân tử",
-      "definition": "Arrangement of atoms in a molecule.",
-      "example": "The molecular structure was examined."
+      "term": "dosage form",
+      "ipa": "/ˈdəʊsɪdʒ fɔːm/",
+      "meaning": "dạng bào chế",
+      "definition": "The physical form in which a medicine is produced.",
+      "example": "A tablet is a solid dosage form."
     }
   ],
   "quiz": {
-    "question": "Which term is defined as: Production of a compound through chemical reactions.",
+    "question": "Which term is defined as: A defined quantity made in one manufacturing cycle.",
     "options": [
-      "synthesis",
-      "structure–activity relationship",
-      "molecular structure"
+      "batch",
+      "quality control",
+      "dosage form"
     ],
-    "answer": "synthesis",
-    "explanation": "synthesis means Production of a compound through chemical reactions."
+    "answer": "batch",
+    "explanation": "batch means A defined quantity made in one manufacturing cycle."
   },
   "source_mode": "curated-channel-data"
 }
