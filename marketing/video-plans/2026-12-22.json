@@ -44,7 +44,7 @@
       "id": "2026-12-22-youtube-00-public-health",
       "date": "2026-12-22",
       "file": "2026-12-22-youtube-00-public-health.mp4",
-      "duration_s": 24.13
+      "duration_s": 24.1
     },
     {
       "discipline": "social-work",
@@ -90,56 +90,58 @@
       "platform": "tiktok",
       "format": "case",
       "hook_variant": "case",
-      "hook": "Ms. Hanh, 38 · Nội",
+      "hook": "Ms. Hang, 46 · Cấp cứu",
       "slot": 0,
       "time": "18:10",
       "voice": 1,
       "terms": [],
       "case": {
-        "id": 37,
-        "dept": "im",
-        "er": false,
-        "cc": "Mệt kéo dài, hoa mắt, khó thở khi leo cầu thang",
-        "who": "Ms. Hanh, 38",
+        "id": 17,
+        "dept": "er",
+        "er": true,
+        "cc": "Đau đầu dữ dội đột ngột \"như bị đánh vào đầu\", nôn",
+        "who": "Ms. Hang, 46",
         "vit": {
-          "hr": 104,
-          "bp": "110/70",
-          "sp": 99,
-          "t": 36.7
+          "hr": 88,
+          "bp": "170/95",
+          "sp": 98,
+          "t": 37
         },
-        "says": "I've been very tired for months, and I get out of breath walking up the stairs.",
+        "says": "I suddenly got the worst headache of my life. It felt like someone hit me on the head.",
         "options": [
           {
-            "en": "It's a thyroid problem.",
+            "en": "It's a migraine.",
             "ok": false,
-            "vi": "Bệnh tuyến giáp",
-            "why": "Hb thấp, hồng cầu nhỏ, ferritin thấp → thiếu sắt."
+            "vi": "Đau nửa đầu (migraine)",
+            "why": "Đau đỉnh điểm trong vài giây, lần đầu, cứng gáy và CT có máu → không phải migraine."
           },
           {
-            "en": "You're just stressed.",
+            "en": "It's a tension headache from stress.",
             "ok": false,
-            "vi": "Căng thẳng",
-            "why": "Có bằng chứng thiếu máu rõ."
+            "vi": "Đau đầu do căng thẳng",
+            "why": "Đau đầu căng thẳng không khởi phát kiểu sét đánh và không có máu trên CT."
           },
           {
-            "en": "You have anaemia because your body is low in iron, probably from heavy periods.",
+            "en": "The scan shows bleeding around the brain, called a subarachnoid haemorrhage. It's often caused by a weak, bulging blood vessel.",
             "ok": true,
-            "vi": "Thiếu máu thiếu sắt",
+            "vi": "Xuất huyết dưới nhện",
             "why": ""
           }
         ],
-        "src": null,
+        "src": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC3138338"
+        ],
         "answer": "C",
-        "dept_vi": "Nội"
+        "dept_vi": "Cấp cứu"
       },
-      "title": "Mệt kéo dài, hoa mắt, khó thở khi leo cầu thang: bạn chẩn đoán gì? (Medical English)",
+      "title": "Đau đầu dữ dội đột ngột \"như bị đánh vào đầu\", nôn: bạn chẩn đoán gì? (Medical English)",
       "cta": true,
       "primary_metric": "average watch time, comments with A/B/C, game trial starts",
-      "caption": "🚑 Ms. Hanh, 38 vào khoa Nội: \"I've been very tired for months, and I get out of breath walking up the stairs.\"\n(Mệt kéo dài, hoa mắt, khó thở khi leo cầu thang)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Bệnh tuyến giáp\nB) Căng thẳng\nC) Thiếu máu thiếu sắt\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#MedicalEnglish #TiengAnhYKhoa #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
+      "caption": "🚑 Ms. Hang, 46 vào khoa Cấp cứu: \"I suddenly got the worst headache of my life. It felt like someone hit me on the head.\"\n(Đau đầu dữ dội đột ngột \"như bị đánh vào đầu\", nôn)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Đau nửa đầu (migraine)\nB) Đau đầu do căng thẳng\nC) Xuất huyết dưới nhện\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#MedicalEnglish #TiengAnhYKhoa #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
       "id": "2026-12-22-tiktok-00-medical",
       "date": "2026-12-22",
       "file": "2026-12-22-tiktok-00-medical.mp4",
-      "duration_s": 26.17
+      "duration_s": 29.47
     }
   ],
   "threads": [
