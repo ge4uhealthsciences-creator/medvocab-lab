@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-15",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "phase": "quality: 12 videos, half clinical cases",
+  "rotation_day": 42,
+  "items": [
+    {
+      "discipline": "pharmacy",
+      "discipline_vi": "Dược học",
+      "discipline_en": "Pharmacy English",
+      "platform": "youtube",
+      "format": "three_terms",
+      "hook_variant": "speed",
+      "hook": "3 từ Pharmacy English trong 30 giây",
+      "slot": 0,
+      "time": "14:50",
+      "voice": 6,
+      "terms": [
+        {
+          "term": "prescription",
+          "ipa": "/prɪˈskrɪpʃən/",
+          "meaning": "đơn thuốc",
+          "definition": "A written order for a medicine from an authorised prescriber.",
+          "example": "You need a prescription for this antibiotic."
+        },
+        {
+          "term": "over-the-counter",
+          "ipa": "/ˌəʊvə ðə ˈkaʊntə/",
+          "meaning": "thuốc không kê đơn",
+          "definition": "Available without a prescription.",
+          "example": "Paracetamol is sold over-the-counter."
+        },
+        {
+          "term": "side effect",
+          "ipa": "/ˈsaɪd ɪˌfekt/",
+          "meaning": "tác dụng phụ",
+          "definition": "An unwanted effect of a medicine.",
+          "example": "Drowsiness is a common side effect."
+        }
+      ],
+      "title": "3 Pharmacy English words in 30 seconds: prescription, over-the-counter, side effect #Shorts",
+      "caption": "• prescription /prɪˈskrɪpʃən/ = đơn thuốc\n• over-the-counter /ˌəʊvə ðə ˈkaʊntə/ = thuốc không kê đơn\n• side effect /ˈsaɪd ɪˌfekt/ = tác dụng phụ\n\nBạn đã biết mấy từ? Comment số 0–3 👇 Subscribe GE4u để học Pharmacy English miễn phí mỗi ngày.\n\n#PharmacyEnglish #hoctienganh #Shorts #GE4u",
+      "primary_metric": "views, average view duration",
+      "id": "2026-12-15-youtube-00-pharmacy",
+      "date": "2026-12-15",
+      "file": "2026-12-15-youtube-00-pharmacy.mp4",
+      "duration_s": 20.4
+    },
+    {
+      "discipline": "psychology",
+      "discipline_vi": "Tâm lý học",
+      "discipline_en": "Psychology English",
+      "platform": "instagram",
+      "format": "quiz",
+      "hook_variant": "question",
+      "hook": "Chỉ 1 đáp án đúng. Bạn chọn gì?",
+      "slot": 0,
+      "time": "17:30",
+      "voice": 3,
+      "terms": [
+        {
+          "term": "assessment",
+          "ipa": "/əˈsesmənt/",
+          "meaning": "đánh giá",
+          "definition": "A systematic process of gathering information.",
+          "example": "The assessment considered several sources."
+        }
+      ],
+      "quiz": {
+        "question": "A systematic process of gathering information.",
+        "options": [
+          "assessment",
+          "conditioning",
+          "personality"
+        ],
+        "answer": "A"
+      },
+      "caption": "🧠 Psychology English quiz: \"A systematic process of gathering information.\"\nA) assessment  B) conditioning  C) personality\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#PsychologyEnglish #hoctienganh #sinhvien #Reels #GE4u",
+      "title": "Psychology English quiz: A…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-15-instagram-00-psychology",
+      "date": "2026-12-15",
+      "file": "2026-12-15-instagram-00-psychology.mp4",
+      "duration_s": 13.77
+    },
+    {
+      "discipline": "pharmaceutical-chemistry",
+      "discipline_vi": "Hóa dược",
+      "discipline_en": "Pharma Chemistry English",
+      "platform": "tiktok",
+      "format": "quiz",
+      "hook_variant": "question",
+      "hook": "Chỉ 1 đáp án đúng. Bạn chọn gì?",
+      "slot": 0,
+      "time": "18:10",
+      "voice": 1,
+      "terms": [
+        {
+          "term": "catalyst",
+          "ipa": "/ˈkætəlɪst/",
+          "meaning": "chất xúc tác",
+          "definition": "A substance that speeds up a reaction without being used up.",
+          "example": "The catalyst lowered the reaction time."
+        }
+      ],
+      "quiz": {
+        "question": "A substance that speeds up a reaction without being used up.",
+        "options": [
+          "catalyst",
+          "active pharmaceutical ingredient",
+          "solubility"
+        ],
+        "answer": "A"
+      },
+      "caption": "⚗️ Pharma Chemistry English quiz: \"A substance that speeds up a reaction without being used up.\"\nA) catalyst  B) active pharmaceutical ingredient  C) solubility\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#PharmaChemistry #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
+      "title": "Pharma Chemistry English quiz: C…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-15-tiktok-00-pharmaceutical-chemistry",
+      "date": "2026-12-15",
+      "file": "2026-12-15-tiktok-00-pharmaceutical-chemistry.mp4",
+      "duration_s": 13.9
+    }
+  ],
+  "threads": [
+    {
+      "id": "2026-12-15-threads-00-psychology",
+      "time": "09:45",
+      "discipline": "psychology",
+      "format": "quiz",
+      "topic": "tienganh",
+      "text": "🧠 Psychology English quiz: \"A systematic process of gathering information.\"\nA) assessment  B) conditioning  C) personality\n\nComment A, B hoặc C trước khi xem đáp án 👇\n\n#tienganh"
+    }
+  ]
+}
