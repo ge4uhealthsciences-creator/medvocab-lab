@@ -1308,6 +1308,54 @@ CASES.push(
  adm:1,pq:["Will you need to remove part of my bowel?","You will need remove part of my bowel?"]}
 );
 
+// ===================== ĐỢT 4 (14/12/2026): thêm 3 ca Răng Hàm Mặt để video không lặp ca =====================
+CASES.push(
+{dept:'dent',cc:'Nhổ răng khôn 3 ngày, đau dữ dội lan lên tai, miệng hôi',who:'Mr. Duy, 26',vit:{hr:88,bp:'122/78',sp:99,t:37.1},
+ v:[['extraction','nhổ răng'],['socket','ổ răng'],['blood clot','cục máu đông'],['dressing','băng thuốc'],['rinse','súc miệng']],
+ o:["I had my wisdom tooth taken out three days ago. Now the pain is terrible and it goes up to my ear. There's a bad taste in my mouth.","I take out wisdom tooth three day ago. Now pain very terrible, go up to my ear. Bad taste in mouth."],
+ h:[["When did the pain get worse?","It was getting better, then yesterday it suddenly got much worse.","It get better, then yesterday sudden much worse.",1],
+  ["Do you smoke?","Yes, I smoked the day after the extraction.","Yes, I smoke the day after extraction.",1],
+  ["Have you had a fever or any swelling of your face?","No fever, and my face isn't swollen.","No fever, face not swollen.",1],
+  ["Are you taking any painkillers?","Paracetamol, but it doesn't help much.","Paracetamol, but not help much.",0]],
+ x:[['🔦 Khám ổ răng',"Open wide. I'm going to look at the socket.",'Há miệng thật to','Ổ răng 38 trống, không còn cục máu đông, lộ xương ổ màu trắng xám, mùi hôi.',1],
+  ['✋ Sờ hạch và má',"I'm going to feel your cheek and under your jaw.",'Ngẩng cằm lên','Má không sưng, hạch dưới hàm không to.',1],
+  ['🌡️ Đo nhiệt độ',"I'll take your temperature.",'Ngậm nhiệt kế','37,1 °C — không sốt.',0]],
+ t:{},
+ d:[["The blood clot has come out of the socket, so the bone is exposed. This is called a dry socket.",1,'Viêm ổ răng khô (dry socket)'],["You have a serious infection in the socket.",0,'Nhiễm trùng ổ răng','Không sốt, không sưng mặt, không có mủ.'],["This is normal healing pain.",0,'Đau sau nhổ răng bình thường','Đau tăng dữ dội ngày 2–4, ổ răng trống là viêm ổ răng khô.']],
+ r:[["I'll gently rinse the socket and put a soothing dressing in it. Take painkillers regularly, don't smoke, and come back in two days.",2,''],["You need strong antibiotics for two weeks.",0,'Viêm ổ răng khô không phải nhiễm trùng; kháng sinh không phải điều trị chính.'],["Just leave it alone and it will heal.",1,'Có thể tự lành nhưng rất đau; nên bơm rửa và đặt thuốc giảm đau tại ổ răng.']],
+ pq:["Will smoking make it worse?","Smoking make it worse?"]},
+
+{dept:'dent',cc:'Ê buốt răng hàm khi uống nước đá, hết sau vài giây',who:'Ms. Ha, 19',vit:{hr:76,bp:'110/70',sp:99,t:36.6},
+ v:[['decay','sâu răng'],['filling','trám răng'],['sensitive','ê buốt'],['nerve','tủy răng'],['fluoride','fluor']],
+ o:["My back tooth hurts when I drink something cold. It's a sharp pain, but it goes away after a few seconds.","My back tooth hurt when drink cold. Sharp pain, but go away after few second."],
+ h:[["Does the pain stay after the cold drink is gone?","No, it stops within a few seconds.","No, it stop in few second.",1],
+  ["Does it ever hurt on its own, or wake you up at night?","No, never.","No, never.",1],
+  ["How much sweet food and drink do you have?","I drink milk tea almost every day.","I drink milk tea almost every day.",1],
+  ["How often do you brush your teeth?","Once a day, in the morning.","One time a day, morning.",0]],
+ x:[['🔦 Khám răng',"Open wide. I'm checking each tooth.",'Há miệng thật to','Răng 46 có lỗ sâu ở mặt nhai, chưa sâu tới tủy.',1],
+  ['❄️ Thử lạnh',"I'm going to touch the tooth with something cold. Raise your hand when you feel it.",'Giơ tay khi thấy buốt','Buốt nhanh, hết ngay khi bỏ kích thích lạnh.',1],
+  ['🔨 Gõ răng',"Tell me if this hurts.",'Báo khi thấy đau','Gõ không đau.',1]],
+ t:{xr:'X-quang cắn cánh: sâu ngà răng 46, còn lớp ngà lành phía trên tủy, chóp răng bình thường.'},
+ d:[["You have tooth decay that is irritating the nerve, but the nerve is still healthy. A filling should fix it.",1,'Sâu ngà – viêm tủy có hồi phục'],["The nerve is badly inflamed and the tooth needs a root canal.",0,'Viêm tủy không hồi phục','Đau không kéo dài, không đau tự phát, không đau đêm.'],["You have a dental abscess.",0,'Áp xe răng','Gõ không đau, chóp răng bình thường, không sưng.']],
+ r:[["I'll remove the decay and put in a filling today. Brush twice a day with fluoride toothpaste and cut down on sweet drinks.",2,''],["We should take the tooth out.",0,'Răng còn giữ được, chỉ cần trám.'],["Use sensitive toothpaste and come back if it gets worse.",1,'Có lỗ sâu thật sự → cần trám, kem chống ê không chữa được sâu răng.']],
+ pq:["Will the filling hurt?","The filling will hurt?"]},
+
+{dept:'dent',cc:'Chảy máu chân răng khi đánh răng, hôi miệng, răng hơi lung lay',who:'Mr. Thinh, 47',vit:{hr:80,bp:'130/82',sp:98,t:36.7},
+ v:[['gums','lợi, nướu'],['bleeding','chảy máu'],['loose teeth','răng lung lay'],['scaling','cạo vôi răng'],['floss','chỉ nha khoa']],
+ o:["My gums bleed every time I brush, and my wife says I have bad breath. Some of my bottom teeth feel a bit loose.","My gum bleed every time brush, my wife say I have bad breath. Some bottom teeth feel little loose."],
+ h:[["How long have your gums been bleeding?","For more than a year.","More than one year.",1],
+  ["Do you smoke?","Yes, about a pack a day for twenty years.","Yes, one pack a day twenty year.",1],
+  ["Do you have diabetes?","My last check said my sugar was a bit high.","Last check say my sugar little high.",1],
+  ["Do you have any pain?","Not really, just the bleeding.","Not really, just bleeding.",0]],
+ x:[['🔦 Khám lợi',"Open wide. I'm going to look at your gums.",'Há miệng thật to','Lợi đỏ, sưng, nhiều vôi răng; tụt lợi răng cửa dưới.',1],
+  ['📏 Đo túi lợi',"I'm going to measure around each tooth. You may feel a little pressure.",'Giữ miệng mở','Túi lợi sâu 5–6 mm ở nhiều răng, chảy máu khi thăm dò.',1],
+  ['🦷 Kiểm tra độ lung lay',"I'm going to gently move this tooth.",'Giữ yên đầu','Răng cửa dưới lung lay độ 1.',1]],
+ t:{xr:'X-quang toàn cảnh: tiêu xương ổ răng ngang ở nhiều vùng.'},
+ d:[["You have gum disease that has damaged the bone around your teeth. This is called periodontitis.",1,'Viêm nha chu'],["It's only mild gum inflammation.",0,'Viêm lợi đơn thuần','Có túi lợi sâu, tiêu xương, răng lung lay → đã là viêm nha chu.'],["You have a dental abscess.",0,'Áp xe răng','Không sưng, không đau, không có ổ mủ khu trú.']],
+ r:[["We'll do a deep clean under the gums, and I'll show you how to brush and floss properly. Stopping smoking and checking your blood sugar will really help your gums.",2,''],["We need to take out all the loose teeth today.",0,'Răng lung lay độ 1 vẫn giữ được sau điều trị nha chu.'],["Use a mouthwash and come back in a year.",0,'Nước súc miệng không thay được cạo vôi và làm sạch dưới lợi.']],
+ pq:["Can my loose teeth become firm again?","My loose teeth can become firm again?"]}
+);
+
 // ===================== HỘI THOẠI MỞ RỘNG CHO TỪNG CA =====================
 // ice = nỗi lo của người bệnh: [câu đúng, câu sai ngữ pháp, bác sĩ đáp tốt, bác sĩ đáp kém, nhận xét]
 // fu  = câu hỏi sau khi nghe điều trị: [câu hỏi đúng, câu hỏi sai, bác sĩ trả lời tốt, trả lời kém, nhận xét]
