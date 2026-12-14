@@ -11,56 +11,58 @@
       "platform": "youtube",
       "format": "case",
       "hook_variant": "case",
-      "hook": "Mr. Phuc, 45 · Chấn thương chỉnh hình",
+      "hook": "Ms. Thuy, 24 · Nội",
       "slot": 0,
       "time": "10:50",
       "voice": 6,
       "terms": [],
       "case": {
-        "id": 7,
-        "dept": "ortho",
+        "id": 18,
+        "dept": "im",
         "er": false,
-        "cc": "Đau lưng lan xuống chân phải",
-        "who": "Mr. Phuc, 45",
+        "cc": "Sốt 5 ngày, nay hết sốt nhưng đau bụng, nôn nhiều, chảy máu chân răng",
+        "who": "Ms. Thuy, 24",
         "vit": {
-          "hr": 78,
-          "bp": "130/85",
-          "sp": 99,
-          "t": 36.6
+          "hr": 108,
+          "bp": "100/80",
+          "sp": 97,
+          "t": 37.2
         },
-        "says": "I hurt my back lifting a heavy box. Now the pain shoots down my right leg.",
+        "says": "I had a high fever for four days. It's gone now, but my stomach hurts and I keep vomiting.",
         "options": [
           {
-            "en": "You have a broken spine.",
+            "en": "You've recovered from dengue, so you can go home.",
             "ok": false,
-            "vi": "Gãy cột sống",
-            "why": "Không có chấn thương mạnh."
+            "vi": "Dengue đã khỏi",
+            "why": "Lúc hết sốt chính là giai đoạn nguy hiểm — dễ thoát dịch, sốc."
           },
           {
-            "en": "A disc in your lower back is pressing on a nerve. It's a slipped disc.",
+            "en": "You have dengue fever with warning signs. You're in the critical phase, when fluid can leak out of the blood vessels.",
             "ok": true,
-            "vi": "Thoát vị đĩa đệm",
+            "vi": "Sốt xuất huyết Dengue có dấu hiệu cảnh báo (giai đoạn nguy hiểm)",
             "why": ""
           },
           {
-            "en": "It's kidney stones.",
+            "en": "It's food poisoning.",
             "ok": false,
-            "vi": "Sỏi thận",
-            "why": "Đau lan theo rễ thần kinh, nâng chân thẳng dương tính."
+            "vi": "Ngộ độc thực phẩm",
+            "why": "Hết sốt kèm đau bụng, nôn, chảy máu, Hct tăng và tiểu cầu giảm là dấu hiệu cảnh báo của Dengue."
           }
         ],
-        "src": null,
+        "src": [
+          "https://www.cdc.gov/dengue/hcp/clinical-care/index.html"
+        ],
         "answer": "B",
-        "dept_vi": "Chấn thương chỉnh hình"
+        "dept_vi": "Nội"
       },
-      "title": "Đau lưng lan xuống chân phải: bạn chẩn đoán gì? (Medical English) #Shorts",
+      "title": "Sốt 5 ngày, nay hết sốt nhưng đau bụng, nôn nhiều, chảy máu chân răng: bạn chẩn đoán gì? (Medical En",
       "cta": true,
       "primary_metric": "average watch time, comments with A/B/C, game trial starts",
-      "caption": "🚑 Mr. Phuc, 45 vào khoa Chấn thương chỉnh hình: \"I hurt my back lifting a heavy box. Now the pain shoots down my right leg.\"\n(Đau lưng lan xuống chân phải)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Gãy cột sống\nB) Thoát vị đĩa đệm\nC) Sỏi thận\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#MedicalEnglish #TiengAnhYKhoa #hoctienganh #Shorts #GE4u",
+      "caption": "🚑 Ms. Thuy, 24 vào khoa Nội: \"I had a high fever for four days. It's gone now, but my stomach hurts and I keep vomiting.\"\n(Sốt 5 ngày, nay hết sốt nhưng đau bụng, nôn nhiều, chảy máu chân răng)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Dengue đã khỏi\nB) Sốt xuất huyết Dengue có dấu hiệu cảnh báo (giai đoạn nguy hiểm)\nC) Ngộ độc thực phẩm\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#MedicalEnglish #TiengAnhYKhoa #hoctienganh #Shorts #GE4u",
       "id": "2026-12-26-youtube-00-medical",
       "date": "2026-12-26",
       "file": "2026-12-26-youtube-00-medical.mp4",
-      "duration_s": 26.7
+      "duration_s": 29.67
     },
     {
       "discipline": "public-health",
