@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-19",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "phase": "quality: 12 videos, half clinical cases",
+  "rotation_day": 46,
+  "items": [
+    {
+      "discipline": "pharmaceutical-chemistry",
+      "discipline_vi": "Hóa dược",
+      "discipline_en": "Pharma Chemistry English",
+      "platform": "youtube",
+      "format": "three_terms",
+      "hook_variant": "list",
+      "hook": "3 từ bạn sẽ gặp khi học Hóa dược",
+      "slot": 0,
+      "time": "10:50",
+      "voice": 6,
+      "terms": [
+        {
+          "term": "reagent",
+          "ipa": "/riˈeɪdʒənt/",
+          "meaning": "thuốc thử",
+          "definition": "A substance used to cause a chemical reaction.",
+          "example": "Add the reagent slowly."
+        },
+        {
+          "term": "catalyst",
+          "ipa": "/ˈkætəlɪst/",
+          "meaning": "chất xúc tác",
+          "definition": "A substance that speeds up a reaction without being used up.",
+          "example": "The catalyst lowered the reaction time."
+        },
+        {
+          "term": "yield",
+          "ipa": "/jiːld/",
+          "meaning": "hiệu suất",
+          "definition": "The amount of product obtained from a reaction.",
+          "example": "The yield was eighty percent."
+        }
+      ],
+      "title": "3 Pharma Chemistry English words in 30 seconds: reagent, catalyst, yield #Shorts",
+      "caption": "• reagent /riˈeɪdʒənt/ = thuốc thử\n• catalyst /ˈkætəlɪst/ = chất xúc tác\n• yield /jiːld/ = hiệu suất\n\nBạn đã biết mấy từ? Comment số 0–3 👇 Subscribe GE4u để học Pharma Chemistry English miễn phí mỗi ngày.\n\n#PharmaChemistry #hoctienganh #Shorts #GE4u",
+      "primary_metric": "views, average view duration",
+      "id": "2026-12-19-youtube-00-pharmaceutical-chemistry",
+      "date": "2026-12-19",
+      "file": "2026-12-19-youtube-00-pharmaceutical-chemistry.mp4",
+      "duration_s": 21.13
+    },
+    {
+      "discipline": "pharmacy",
+      "discipline_vi": "Dược học",
+      "discipline_en": "Pharmacy English",
+      "platform": "instagram",
+      "format": "quiz",
+      "hook_variant": "timer",
+      "hook": "3 giây. Chọn nhanh!",
+      "slot": 0,
+      "time": "19:30",
+      "voice": 3,
+      "terms": [
+        {
+          "term": "contraindication",
+          "ipa": "/ˌkɒntrəˌɪndɪˈkeɪʃən/",
+          "meaning": "chống chỉ định",
+          "definition": "A factor that makes a treatment inadvisable.",
+          "example": "An allergy may be a contraindication."
+        }
+      ],
+      "quiz": {
+        "question": "A factor that makes a treatment inadvisable.",
+        "options": [
+          "dosage",
+          "drug interaction",
+          "contraindication"
+        ],
+        "answer": "C"
+      },
+      "caption": "💊 Pharmacy English quiz: \"A factor that makes a treatment inadvisable.\"\nA) dosage  B) drug interaction  C) contraindication\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#PharmacyEnglish #hoctienganh #sinhvien #Reels #GE4u",
+      "title": "Pharmacy English quiz: C…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-19-instagram-00-pharmacy",
+      "date": "2026-12-19",
+      "file": "2026-12-19-instagram-00-pharmacy.mp4",
+      "duration_s": 13.83
+    },
+    {
+      "discipline": "psychology",
+      "discipline_vi": "Tâm lý học",
+      "discipline_en": "Psychology English",
+      "platform": "tiktok",
+      "format": "quiz",
+      "hook_variant": "timer",
+      "hook": "3 giây. Chọn nhanh!",
+      "slot": 0,
+      "time": "20:10",
+      "voice": 1,
+      "terms": [
+        {
+          "term": "coping strategy",
+          "ipa": "/ˈkəʊpɪŋ ˌstrætədʒi/",
+          "meaning": "chiến lược ứng phó",
+          "definition": "A method used to manage stress or difficult situations.",
+          "example": "The counsellor discussed coping strategies."
+        }
+      ],
+      "quiz": {
+        "question": "A method used to manage stress or difficult situations.",
+        "options": [
+          "burnout",
+          "mindfulness",
+          "coping strategy"
+        ],
+        "answer": "C"
+      },
+      "caption": "🧠 Psychology English quiz: \"A method used to manage stress or difficult situations.\"\nA) burnout  B) mindfulness  C) coping strategy\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#PsychologyEnglish #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
+      "title": "Psychology English quiz: C…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-19-tiktok-00-psychology",
+      "date": "2026-12-19",
+      "file": "2026-12-19-tiktok-00-psychology.mp4",
+      "duration_s": 14.0
+    }
+  ],
+  "threads": [
+    {
+      "id": "2026-12-19-threads-00-pharmacy",
+      "time": "10:45",
+      "discipline": "pharmacy",
+      "format": "quiz",
+      "topic": "tienganh",
+      "text": "💊 Pharmacy English quiz: \"A factor that makes a treatment inadvisable.\"\nA) dosage  B) drug interaction  C) contraindication\n\nComment A, B hoặc C trước khi xem đáp án 👇\n\n#tienganh"
+    }
+  ]
+}
