@@ -1,7 +1,7 @@
 date,time,platform,kind,title,status,detail,post_id,views
-2026-12-14,11:45,Threads,Bài viết,"🤝 Social Work English quiz: ""Contact after an action to check progress.""",pending,,,
+2026-12-14,11:45,Threads,Bài viết,"🤝 Social Work English quiz: ""Contact after an action to check progress.""",retry,"POST https://graph.threads.net/v1.0/29429158326773454/threads_publish -> 500: {""error"":{""message"":""An unknown error has occurred."",""type"":""O",,
 2026-12-14,12:50,YouTube,Short,Medical English,pending,,,
 2026-12-14,18:30,Facebook,Reel,burden of disease — Public Health English,pending,,,
 2026-12-14,18:30,Instagram,Reel,burden of disease — Public Health English,pending,,,
 2026-12-14,20:10,TikTok,Video,follow-up — Social Work English,pending,đã hẹn giờ trên TikTok Studio,,
-_updated,2026-12-14 11:39,,,,,,,
+_updated,2026-12-14 11:50,,,,,,,
