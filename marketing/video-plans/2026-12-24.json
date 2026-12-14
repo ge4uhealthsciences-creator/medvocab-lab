@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-24",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "phase": "quality: 12 videos, half clinical cases",
+  "rotation_day": 51,
+  "items": [
+    {
+      "discipline": "pharmaceutical-technology",
+      "discipline_vi": "Bào chế",
+      "discipline_en": "Pharma Technology English",
+      "platform": "instagram",
+      "format": "quiz",
+      "hook_variant": "question",
+      "hook": "Chỉ 1 đáp án đúng. Bạn chọn gì?",
+      "slot": 0,
+      "time": "09:30",
+      "voice": 3,
+      "terms": [
+        {
+          "term": "quality control",
+          "ipa": "/ˈkwɒləti kənˈtrəʊl/",
+          "meaning": "kiểm soát chất lượng",
+          "definition": "Activities that verify product quality.",
+          "example": "Quality control results were reviewed."
+        }
+      ],
+      "quiz": {
+        "question": "Activities that verify product quality.",
+        "options": [
+          "quality control",
+          "emulsion",
+          "shelf life"
+        ],
+        "answer": "A"
+      },
+      "caption": "🏭 Pharma Technology English quiz: \"Activities that verify product quality.\"\nA) quality control  B) emulsion  C) shelf life\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#PharmaTech #hoctienganh #sinhvien #Reels #GE4u",
+      "title": "Pharma Technology English quiz: Q…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-24-instagram-00-pharmaceutical-technology",
+      "date": "2026-12-24",
+      "file": "2026-12-24-instagram-00-pharmaceutical-technology.mp4",
+      "duration_s": 13.23
+    },
+    {
+      "discipline": "nutrition",
+      "discipline_vi": "Dinh dưỡng",
+      "discipline_en": "Nutrition English",
+      "platform": "youtube",
+      "format": "three_terms",
+      "hook_variant": "speed",
+      "hook": "3 từ Nutrition English trong 30 giây",
+      "slot": 0,
+      "time": "17:50",
+      "voice": 6,
+      "terms": [
+        {
+          "term": "diet therapy",
+          "ipa": "/ˈdaɪət ˌθerəpi/",
+          "meaning": "liệu pháp dinh dưỡng",
+          "definition": "Dietary changes used to help manage a condition.",
+          "example": "Diet therapy was tailored to the patient."
+        },
+        {
+          "term": "protein",
+          "ipa": "/ˈprəʊtiːn/",
+          "meaning": "chất đạm",
+          "definition": "A nutrient made of amino acids for growth and repair.",
+          "example": "Eggs are a good source of protein."
+        },
+        {
+          "term": "carbohydrate",
+          "ipa": "/ˌkɑːbəʊˈhaɪdreɪt/",
+          "meaning": "chất bột đường",
+          "definition": "A nutrient that provides energy.",
+          "example": "Rice is rich in carbohydrate."
+        }
+      ],
+      "title": "3 Nutrition English words in 30 seconds: diet therapy, protein, carbohydrate #Shorts",
+      "caption": "• diet therapy /ˈdaɪət ˌθerəpi/ = liệu pháp dinh dưỡng\n• protein /ˈprəʊtiːn/ = chất đạm\n• carbohydrate /ˌkɑːbəʊˈhaɪdreɪt/ = chất bột đường\n\nBạn đã biết mấy từ? Comment số 0–3 👇 Subscribe GE4u để học Nutrition English miễn phí mỗi ngày.\n\n#NutritionEnglish #hoctienganh #Shorts #GE4u",
+      "primary_metric": "views, average view duration",
+      "id": "2026-12-24-youtube-00-nutrition",
+      "date": "2026-12-24",
+      "file": "2026-12-24-youtube-00-nutrition.mp4",
+      "duration_s": 21.8
+    },
+    {
+      "discipline": "nursing",
+      "discipline_vi": "Điều dưỡng",
+      "discipline_en": "Nursing English",
+      "platform": "tiktok",
+      "format": "quiz",
+      "hook_variant": "question",
+      "hook": "Chỉ 1 đáp án đúng. Bạn chọn gì?",
+      "slot": 0,
+      "time": "19:10",
+      "voice": 1,
+      "terms": [
+        {
+          "term": "sterile",
+          "ipa": "/ˈsteraɪl/",
+          "meaning": "vô khuẩn",
+          "definition": "Free from living microorganisms.",
+          "example": "Use sterile gloves for this procedure."
+        }
+      ],
+      "quiz": {
+        "question": "Free from living microorganisms.",
+        "options": [
+          "sterile",
+          "bedsore",
+          "dressing"
+        ],
+        "answer": "A"
+      },
+      "caption": "🩹 Nursing English quiz: \"Free from living microorganisms.\"\nA) sterile  B) bedsore  C) dressing\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#NursingEnglish #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
+      "title": "Nursing English quiz: S…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-24-tiktok-00-nursing",
+      "date": "2026-12-24",
+      "file": "2026-12-24-tiktok-00-nursing.mp4",
+      "duration_s": 12.67
+    }
+  ],
+  "threads": [
+    {
+      "id": "2026-12-24-threads-00-nursing",
+      "time": "08:45",
+      "discipline": "nursing",
+      "format": "quiz",
+      "topic": "tienganh",
+      "text": "🩹 Nursing English quiz: \"Free from living microorganisms.\"\nA) sterile  B) bedsore  C) dressing\n\nComment A, B hoặc C trước khi xem đáp án 👇\n\n#tienganh"
+    }
+  ]
+}
