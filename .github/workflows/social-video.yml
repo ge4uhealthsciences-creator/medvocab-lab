@@ -62,6 +62,7 @@ jobs:
         run: |
           D="${{ steps.pick.outputs.date }}"
           echo "date=$D" >> "$GITHUB_OUTPUT"
+          node scripts/export_game_cases.js  # refresh data/game/cases.json from the game so new cases reach the videos
           python social-video/ge4u_video.py plan --date "$D" --out "out/$D"
       - name: Render videos
         if: steps.pick.outputs.skip != 'true'
