@@ -91,6 +91,8 @@ GOLDEN = {0: {"threads": "11:45", "youtube": "12:50", "instagram": "18:30", "tik
           6: {"threads": "10:15", "youtube": "16:50", "instagram": "19:30", "tiktok": "09:10"}}
 ROTATE_FMT = {"tiktok": "quiz", "instagram": "quiz", "youtube": "three_terms"}  # for disciplines without game cases
 CASE_DISC = {"dent": "dentistry", "ob": "midwifery"}  # every other department is shown as Medical English
+# Where each discipline's case cycle starts (14 Dec 2026): first the cases not yet posted, then the rest.
+CASE_OFFSET = {"dentistry": 3, "midwifery": 6, "medical": 3}
 DEPT_VI = {"er": "Cấp cứu", "card": "Tim mạch", "ped": "Nhi", "dent": "Răng Hàm Mặt", "eye": "Mắt", "derm": "Da liễu",
            "ortho": "Chấn thương chỉnh hình", "ent": "Tai Mũi Họng", "im": "Nội", "ob": "Sản", "neuro": "Thần kinh",
            "gi": "Tiêu hoá", "resp": "Hô hấp", "endo": "Nội tiết", "surg": "Ngoại"}
@@ -150,7 +152,12 @@ def build_case(day, k, platform, slot, time, cases, cid_want=None):
     """A clinical case quiz from the game: the patient's own words, vitals, three diagnoses, the answer and why."""
     if cid_want:
         cases = [x for x in cases if CASE_DISC.get(x["dept"], "medical") == cid_want] or cases
-    c = cases[(day * 6 + k) % len(cases)]
+        # A discipline comes round once every 4 days (12 disciplines, 3 rotating platforms 4 apart), so day // 4
+        # walks through its whole case list before any case repeats (the old (day * 6 + k) index kept picking
+        # the same case: 72 % 3 == 0 for a 3-case department every 12 days).
+        c = cases[(day // 4 + CASE_OFFSET.get(cid_want, 3)) % len(cases)]
+    else:
+        c = cases[(day * 6 + k) % len(cases)]
     cid = CASE_DISC.get(c["dept"], "medical")
     vi, en, emoji, tag = LABEL[cid]
     opts = list(c["options"])
