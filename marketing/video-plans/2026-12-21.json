@@ -53,56 +53,60 @@
       "platform": "instagram",
       "format": "case",
       "hook_variant": "case",
-      "hook": "Ms. Thao, 27 · Sản",
+      "hook": "Ms. Hoa, 41 · Sản",
       "slot": 0,
       "time": "18:30",
       "voice": 3,
       "terms": [],
       "case": {
-        "id": 38,
+        "id": 35,
         "dept": "ob",
         "er": false,
-        "cc": "Trễ kinh 7 tuần, đau bụng dưới phải, ra máu",
-        "who": "Ms. Thao, 27",
+        "cc": "Hành kinh ra rất nhiều, phải thay băng mỗi giờ, mệt, hoa mắt 6 tháng nay",
+        "who": "Ms. Hoa, 41",
         "vit": {
-          "hr": 110,
-          "bp": "95/60",
+          "hr": 96,
+          "bp": "110/70",
           "sp": 99,
-          "t": 36.8
+          "t": 36.7
         },
-        "says": "My period is seven weeks late. I've had a sharp pain low on the right since this morning, and some spotting.",
+        "says": "My periods have become really heavy over the last six months. I have to change my pad every hour, and I feel tired all the time.",
         "options": [
           {
-            "en": "It's a normal early pregnancy.",
+            "en": "Your thyroid gland is underactive.",
             "ok": false,
-            "vi": "Thai trong tử cung bình thường",
-            "why": "Tử cung trống, khối phần phụ, dịch ổ bụng."
+            "vi": "Suy giáp",
+            "why": "NICE: không xét nghiệm tuyến giáp ở người cường kinh nếu không có dấu hiệu bệnh tuyến giáp."
           },
           {
-            "en": "It's appendicitis.",
+            "en": "You have a bleeding disorder.",
             "ok": false,
-            "vi": "Viêm ruột thừa",
-            "why": "βhCG dương tính, siêu âm thấy khối phần phụ."
+            "vi": "Rối loạn đông máu bẩm sinh",
+            "why": "Không có tiền sử dễ bầm tím hay chảy máu kéo dài; chỉ xét nghiệm đông máu khi tiền sử gợi ý."
           },
           {
-            "en": "The pregnancy is growing outside the womb, in your right tube. This is an ectopic pregnancy, and it may be bleeding.",
+            "en": "You have heavy menstrual bleeding, and it has made you anaemic. I can't find a structural cause.",
             "ok": true,
-            "vi": "Thai ngoài tử cung (nghi vỡ)",
+            "vi": "Cường kinh (chảy máu kinh nhiều) không thấy bệnh lý thực thể, kèm thiếu máu",
             "why": ""
           }
         ],
-        "src": null,
+        "src": [
+          "https://nice.org.uk/guidance/ng88/resources/heavy-menstrual-bleedingassessment-and-management-pdf-1837701412549",
+          "https://tudu.com.vn/attachment.aspx?id=16238",
+          "https://tamanhhospital.vn/benh/rong-kinh/"
+        ],
         "answer": "C",
         "dept_vi": "Sản"
       },
-      "title": "Trễ kinh 7 tuần, đau bụng dưới phải, ra máu: bạn chẩn đoán gì? (Midwifery English)",
+      "title": "Hành kinh ra rất nhiều, phải thay băng mỗi giờ, mệt, hoa mắt 6 tháng nay: bạn chẩn đoán gì? (Midwife",
       "cta": true,
       "primary_metric": "average watch time, comments with A/B/C, game trial starts",
-      "caption": "🚑 Ms. Thao, 27 vào khoa Sản: \"My period is seven weeks late. I've had a sharp pain low on the right since this morning, and some spotting.\"\n(Trễ kinh 7 tuần, đau bụng dưới phải, ra máu)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Thai trong tử cung bình thường\nB) Viêm ruột thừa\nC) Thai ngoài tử cung (nghi vỡ)\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#MidwiferyEnglish #TiengAnhYKhoa #hoctienganh #sinhvien #Reels #GE4u",
+      "caption": "🚑 Ms. Hoa, 41 vào khoa Sản: \"My periods have become really heavy over the last six months. I have to change my pad every hour, and I feel tired all the time.\"\n(Hành kinh ra rất nhiều, phải thay băng mỗi giờ, mệt, hoa mắt 6 tháng nay)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Suy giáp\nB) Rối loạn đông máu bẩm sinh\nC) Cường kinh (chảy máu kinh nhiều) không thấy bệnh lý thực thể, kèm thiếu máu\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#MidwiferyEnglish #TiengAnhYKhoa #hoctienganh #sinhvien #Reels #GE4u",
       "id": "2026-12-21-instagram-00-midwifery",
       "date": "2026-12-21",
       "file": "2026-12-21-instagram-00-midwifery.mp4",
-      "duration_s": 29.97
+      "duration_s": 30.43
     },
     {
       "discipline": "dentistry",
@@ -111,56 +115,56 @@
       "platform": "tiktok",
       "format": "case",
       "hook_variant": "case",
-      "hook": "Ms. Thu, 35 · Răng Hàm Mặt",
+      "hook": "Mr. Duy, 26 · Răng Hàm Mặt",
       "slot": 0,
       "time": "20:10",
       "voice": 1,
       "terms": [],
       "case": {
-        "id": 4,
+        "id": 68,
         "dept": "dent",
         "er": false,
-        "cc": "Sưng má trái, đau răng hàm dưới",
-        "who": "Ms. Thu, 35",
+        "cc": "Nhổ răng khôn 3 ngày, đau dữ dội lan lên tai, miệng hôi",
+        "who": "Mr. Duy, 26",
         "vit": {
-          "hr": 92,
-          "bp": "120/75",
+          "hr": 88,
+          "bp": "122/78",
           "sp": 99,
-          "t": 38
+          "t": 37.1
         },
-        "says": "My left cheek is swollen and my back tooth is throbbing. I couldn't sleep last night.",
+        "says": "I had my wisdom tooth taken out three days ago. Now the pain is terrible and it goes up to my ear. There's a bad taste in my mouth.",
         "options": [
           {
-            "en": "You have an infection at the root of this tooth. It's a dental abscess.",
+            "en": "The blood clot has come out of the socket, so the bone is exposed. This is called a dry socket.",
             "ok": true,
-            "vi": "Áp xe răng",
+            "vi": "Viêm ổ răng khô (dry socket)",
             "why": ""
           },
           {
-            "en": "It's just a sensitive tooth.",
+            "en": "You have a serious infection in the socket.",
             "ok": false,
-            "vi": "Răng ê buốt",
-            "why": "Sưng má, sốt, có mủ là áp xe."
+            "vi": "Nhiễm trùng ổ răng",
+            "why": "Không sốt, không sưng mặt, không có mủ."
           },
           {
-            "en": "It's only gum disease.",
+            "en": "This is normal healing pain.",
             "ok": false,
-            "vi": "Viêm nướu",
-            "why": "Nhiễm trùng xuất phát từ chóp răng."
+            "vi": "Đau sau nhổ răng bình thường",
+            "why": "Đau tăng dữ dội ngày 2–4, ổ răng trống là viêm ổ răng khô."
           }
         ],
         "src": null,
         "answer": "A",
         "dept_vi": "Răng Hàm Mặt"
       },
-      "title": "Sưng má trái, đau răng hàm dưới: bạn chẩn đoán gì? (Dental English)",
+      "title": "Nhổ răng khôn 3 ngày, đau dữ dội lan lên tai, miệng hôi: bạn chẩn đoán gì? (Dental English)",
       "cta": true,
       "primary_metric": "average watch time, comments with A/B/C, game trial starts",
-      "caption": "🚑 Ms. Thu, 35 vào khoa Răng Hàm Mặt: \"My left cheek is swollen and my back tooth is throbbing. I couldn't sleep last night.\"\n(Sưng má trái, đau răng hàm dưới)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Áp xe răng\nB) Răng ê buốt\nC) Viêm nướu\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#DentalEnglish #TiengAnhYKhoa #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
+      "caption": "🚑 Mr. Duy, 26 vào khoa Răng Hàm Mặt: \"I had my wisdom tooth taken out three days ago. Now the pain is terrible and it goes up to my ear. There's a bad taste in my mouth.\"\n(Nhổ răng khôn 3 ngày, đau dữ dội lan lên tai, miệng hôi)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Viêm ổ răng khô (dry socket)\nB) Nhiễm trùng ổ răng\nC) Đau sau nhổ răng bình thường\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#DentalEnglish #TiengAnhYKhoa #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
       "id": "2026-12-21-tiktok-00-dentistry",
       "date": "2026-12-21",
       "file": "2026-12-21-tiktok-00-dentistry.mp4",
-      "duration_s": 26.2
+      "duration_s": 31.27
     }
   ],
   "threads": [
