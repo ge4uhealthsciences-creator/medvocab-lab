@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-23",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "phase": "quality: 12 videos, half clinical cases",
+  "rotation_day": 50,
+  "items": [
+    {
+      "discipline": "pharmaceutical-chemistry",
+      "discipline_vi": "Hóa dược",
+      "discipline_en": "Pharma Chemistry English",
+      "platform": "instagram",
+      "format": "quiz",
+      "hook_variant": "dare",
+      "hook": "Sinh viên Hóa dược có trả lời được không?",
+      "slot": 0,
+      "time": "12:30",
+      "voice": 3,
+      "terms": [
+        {
+          "term": "impurity",
+          "ipa": "/ɪmˈpjʊərəti/",
+          "meaning": "tạp chất",
+          "definition": "An unwanted substance in a material.",
+          "example": "The impurity level is within limits."
+        }
+      ],
+      "quiz": {
+        "question": "An unwanted substance in a material.",
+        "options": [
+          "polarity",
+          "impurity",
+          "assay"
+        ],
+        "answer": "B"
+      },
+      "caption": "⚗️ Pharma Chemistry English quiz: \"An unwanted substance in a material.\"\nA) polarity  B) impurity  C) assay\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#PharmaChemistry #hoctienganh #sinhvien #Reels #GE4u",
+      "title": "Pharma Chemistry English quiz: I…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-23-instagram-00-pharmaceutical-chemistry",
+      "date": "2026-12-23",
+      "file": "2026-12-23-instagram-00-pharmaceutical-chemistry.mp4",
+      "duration_s": 12.83
+    },
+    {
+      "discipline": "psychology",
+      "discipline_vi": "Tâm lý học",
+      "discipline_en": "Psychology English",
+      "platform": "youtube",
+      "format": "three_terms",
+      "hook_variant": "test",
+      "hook": "Bạn biết mấy từ trong 3 từ này?",
+      "slot": 0,
+      "time": "16:50",
+      "voice": 6,
+      "terms": [
+        {
+          "term": "coping strategy",
+          "ipa": "/ˈkəʊpɪŋ ˌstrætədʒi/",
+          "meaning": "chiến lược ứng phó",
+          "definition": "A method used to manage stress or difficult situations.",
+          "example": "The counsellor discussed coping strategies."
+        },
+        {
+          "term": "assessment",
+          "ipa": "/əˈsesmənt/",
+          "meaning": "đánh giá",
+          "definition": "A systematic process of gathering information.",
+          "example": "The assessment considered several sources."
+        },
+        {
+          "term": "well-being",
+          "ipa": "/ˌwel ˈbiːɪŋ/",
+          "meaning": "sức khỏe và trạng thái an lạc",
+          "definition": "A state involving health and positive functioning.",
+          "example": "Social connection can support well-being."
+        }
+      ],
+      "title": "3 Psychology English words in 30 seconds: coping strategy, assessment, well-being #Shorts",
+      "caption": "• coping strategy /ˈkəʊpɪŋ ˌstrætədʒi/ = chiến lược ứng phó\n• assessment /əˈsesmənt/ = đánh giá\n• well-being /ˌwel ˈbiːɪŋ/ = sức khỏe và trạng thái an lạc\n\nBạn đã biết mấy từ? Comment số 0–3 👇 Subscribe GE4u để học Psychology English miễn phí mỗi ngày.\n\n#PsychologyEnglish #hoctienganh #Shorts #GE4u",
+      "primary_metric": "views, average view duration",
+      "id": "2026-12-23-youtube-00-psychology",
+      "date": "2026-12-23",
+      "file": "2026-12-23-youtube-00-psychology.mp4",
+      "duration_s": 22.57
+    },
+    {
+      "discipline": "pharmacy",
+      "discipline_vi": "Dược học",
+      "discipline_en": "Pharmacy English",
+      "platform": "tiktok",
+      "format": "quiz",
+      "hook_variant": "dare",
+      "hook": "Sinh viên Dược học có trả lời được không?",
+      "slot": 0,
+      "time": "20:40",
+      "voice": 1,
+      "terms": [
+        {
+          "term": "formulary",
+          "ipa": "/ˈfɔːmjələri/",
+          "meaning": "danh mục thuốc",
+          "definition": "An approved list of medicines for use.",
+          "example": "The drug is on the hospital formulary."
+        }
+      ],
+      "quiz": {
+        "question": "An approved list of medicines for use.",
+        "options": [
+          "placebo",
+          "formulary",
+          "analgesic"
+        ],
+        "answer": "B"
+      },
+      "caption": "💊 Pharmacy English quiz: \"An approved list of medicines for use.\"\nA) placebo  B) formulary  C) analgesic\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#PharmacyEnglish #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
+      "title": "Pharmacy English quiz: F…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-23-tiktok-00-pharmacy",
+      "date": "2026-12-23",
+      "file": "2026-12-23-tiktok-00-pharmacy.mp4",
+      "duration_s": 12.87
+    }
+  ],
+  "threads": [
+    {
+      "id": "2026-12-23-threads-00-pharmaceutical-chemistry",
+      "time": "09:15",
+      "discipline": "pharmaceutical-chemistry",
+      "format": "quiz",
+      "topic": "tienganh",
+      "text": "⚗️ Pharma Chemistry English quiz: \"An unwanted substance in a material.\"\nA) polarity  B) impurity  C) assay\n\nComment A, B hoặc C trước khi xem đáp án 👇\n\n#tienganh"
+    }
+  ]
+}
