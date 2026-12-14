@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-28",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "phase": "quality: 12 videos, half clinical cases",
+  "rotation_day": 55,
+  "items": [
+    {
+      "discipline": "nursing",
+      "discipline_vi": "Điều dưỡng",
+      "discipline_en": "Nursing English",
+      "platform": "youtube",
+      "format": "three_terms",
+      "hook_variant": "list",
+      "hook": "3 từ bạn sẽ gặp khi học Điều dưỡng",
+      "slot": 0,
+      "time": "12:50",
+      "voice": 6,
+      "terms": [
+        {
+          "term": "bedsore",
+          "ipa": "/ˈbedsɔː/",
+          "meaning": "loét do nằm lâu",
+          "definition": "An everyday term for a pressure ulcer.",
+          "example": "Bedsores can develop quickly in immobile patients."
+        },
+        {
+          "term": "dressing",
+          "ipa": "/ˈdresɪŋ/",
+          "meaning": "băng gạc",
+          "definition": "A covering applied to a wound.",
+          "example": "Change the dressing every two days."
+        },
+        {
+          "term": "fluid balance",
+          "ipa": "/ˈfluːɪd ˌbæləns/",
+          "meaning": "cân bằng dịch",
+          "definition": "The difference between fluid intake and output.",
+          "example": "Record fluid balance every shift."
+        }
+      ],
+      "title": "3 Nursing English words in 30 seconds: bedsore, dressing, fluid balance #Shorts",
+      "caption": "• bedsore /ˈbedsɔː/ = loét do nằm lâu\n• dressing /ˈdresɪŋ/ = băng gạc\n• fluid balance /ˈfluːɪd ˌbæləns/ = cân bằng dịch\n\nBạn đã biết mấy từ? Comment số 0–3 👇 Subscribe GE4u để học Nursing English miễn phí mỗi ngày.\n\n#NursingEnglish #hoctienganh #Shorts #GE4u",
+      "primary_metric": "views, average view duration",
+      "id": "2026-12-28-youtube-00-nursing",
+      "date": "2026-12-28",
+      "file": "2026-12-28-youtube-00-nursing.mp4",
+      "duration_s": 19.33
+    },
+    {
+      "discipline": "nutrition",
+      "discipline_vi": "Dinh dưỡng",
+      "discipline_en": "Nutrition English",
+      "platform": "instagram",
+      "format": "quiz",
+      "hook_variant": "timer",
+      "hook": "3 giây. Chọn nhanh!",
+      "slot": 0,
+      "time": "18:30",
+      "voice": 3,
+      "terms": [
+        {
+          "term": "macronutrient",
+          "ipa": "/ˌmækrəʊˈnjuːtriənt/",
+          "meaning": "chất dinh dưỡng đa lượng",
+          "definition": "A nutrient needed in relatively large amounts.",
+          "example": "Protein is a macronutrient."
+        }
+      ],
+      "quiz": {
+        "question": "A nutrient needed in relatively large amounts.",
+        "options": [
+          "hydration",
+          "obesity",
+          "macronutrient"
+        ],
+        "answer": "C"
+      },
+      "caption": "🥗 Nutrition English quiz: \"A nutrient needed in relatively large amounts.\"\nA) hydration  B) obesity  C) macronutrient\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#NutritionEnglish #hoctienganh #sinhvien #Reels #GE4u",
+      "title": "Nutrition English quiz: M…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-28-instagram-00-nutrition",
+      "date": "2026-12-28",
+      "file": "2026-12-28-instagram-00-nutrition.mp4",
+      "duration_s": 13.07
+    },
+    {
+      "discipline": "pharmaceutical-technology",
+      "discipline_vi": "Bào chế",
+      "discipline_en": "Pharma Technology English",
+      "platform": "tiktok",
+      "format": "quiz",
+      "hook_variant": "timer",
+      "hook": "3 giây. Chọn nhanh!",
+      "slot": 0,
+      "time": "20:10",
+      "voice": 1,
+      "terms": [
+        {
+          "term": "batch",
+          "ipa": "/bætʃ/",
+          "meaning": "lô sản xuất",
+          "definition": "A defined quantity made in one manufacturing cycle.",
+          "example": "Each batch was documented."
+        }
+      ],
+      "quiz": {
+        "question": "A defined quantity made in one manufacturing cycle.",
+        "options": [
+          "dosage form",
+          "excipient",
+          "batch"
+        ],
+        "answer": "C"
+      },
+      "caption": "🏭 Pharma Technology English quiz: \"A defined quantity made in one manufacturing cycle.\"\nA) dosage form  B) excipient  C) batch\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#PharmaTech #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
+      "title": "Pharma Technology English quiz: B…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-28-tiktok-00-pharmaceutical-technology",
+      "date": "2026-12-28",
+      "file": "2026-12-28-tiktok-00-pharmaceutical-technology.mp4",
+      "duration_s": 13.33
+    }
+  ],
+  "threads": [
+    {
+      "id": "2026-12-28-threads-00-pharmaceutical-technology",
+      "time": "11:45",
+      "discipline": "pharmaceutical-technology",
+      "format": "quiz",
+      "topic": "tienganh",
+      "text": "🏭 Pharma Technology English quiz: \"A defined quantity made in one manufacturing cycle.\"\nA) dosage form  B) excipient  C) batch\n\nComment A, B hoặc C trước khi xem đáp án 👇\n\n#tienganh"
+    }
+  ]
+}
