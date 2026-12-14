@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-26",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "phase": "quality: 12 videos, half clinical cases",
+  "rotation_day": 53,
+  "items": [
+    {
+      "discipline": "medical",
+      "discipline_vi": "Y khoa",
+      "discipline_en": "Medical English",
+      "platform": "youtube",
+      "format": "case",
+      "hook_variant": "case",
+      "hook": "Mr. Phuc, 45 · Chấn thương chỉnh hình",
+      "slot": 0,
+      "time": "10:50",
+      "voice": 6,
+      "terms": [],
+      "case": {
+        "id": 7,
+        "dept": "ortho",
+        "er": false,
+        "cc": "Đau lưng lan xuống chân phải",
+        "who": "Mr. Phuc, 45",
+        "vit": {
+          "hr": 78,
+          "bp": "130/85",
+          "sp": 99,
+          "t": 36.6
+        },
+        "says": "I hurt my back lifting a heavy box. Now the pain shoots down my right leg.",
+        "options": [
+          {
+            "en": "You have a broken spine.",
+            "ok": false,
+            "vi": "Gãy cột sống",
+            "why": "Không có chấn thương mạnh."
+          },
+          {
+            "en": "A disc in your lower back is pressing on a nerve. It's a slipped disc.",
+            "ok": true,
+            "vi": "Thoát vị đĩa đệm",
+            "why": ""
+          },
+          {
+            "en": "It's kidney stones.",
+            "ok": false,
+            "vi": "Sỏi thận",
+            "why": "Đau lan theo rễ thần kinh, nâng chân thẳng dương tính."
+          }
+        ],
+        "src": null,
+        "answer": "B",
+        "dept_vi": "Chấn thương chỉnh hình"
+      },
+      "title": "Đau lưng lan xuống chân phải: bạn chẩn đoán gì? (Medical English) #Shorts",
+      "cta": true,
+      "primary_metric": "average watch time, comments with A/B/C, game trial starts",
+      "caption": "🚑 Mr. Phuc, 45 vào khoa Chấn thương chỉnh hình: \"I hurt my back lifting a heavy box. Now the pain shoots down my right leg.\"\n(Đau lưng lan xuống chân phải)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Gãy cột sống\nB) Thoát vị đĩa đệm\nC) Sỏi thận\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#MedicalEnglish #TiengAnhYKhoa #hoctienganh #Shorts #GE4u",
+      "id": "2026-12-26-youtube-00-medical",
+      "date": "2026-12-26",
+      "file": "2026-12-26-youtube-00-medical.mp4",
+      "duration_s": 26.7
+    },
+    {
+      "discipline": "public-health",
+      "discipline_vi": "Y tế công cộng",
+      "discipline_en": "Public Health English",
+      "platform": "instagram",
+      "format": "quiz",
+      "hook_variant": "dare",
+      "hook": "Sinh viên Y tế công cộng có trả lời được không?",
+      "slot": 0,
+      "time": "19:30",
+      "voice": 3,
+      "terms": [
+        {
+          "term": "screening",
+          "ipa": "/ˈskriːnɪŋ/",
+          "meaning": "sàng lọc",
+          "definition": "Testing people without symptoms for a disease.",
+          "example": "Screening for breast cancer saves lives."
+        }
+      ],
+      "quiz": {
+        "question": "Testing people without symptoms for a disease.",
+        "options": [
+          "prevalence",
+          "screening",
+          "incidence"
+        ],
+        "answer": "B"
+      },
+      "caption": "🌍 Public Health English quiz: \"Testing people without symptoms for a disease.\"\nA) prevalence  B) screening  C) incidence\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#PublicHealthEnglish #hoctienganh #sinhvien #Reels #GE4u",
+      "title": "Public Health English quiz: S…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-26-instagram-00-public-health",
+      "date": "2026-12-26",
+      "file": "2026-12-26-instagram-00-public-health.mp4",
+      "duration_s": 13.5
+    },
+    {
+      "discipline": "social-work",
+      "discipline_vi": "Công tác xã hội",
+      "discipline_en": "Social Work English",
+      "platform": "tiktok",
+      "format": "quiz",
+      "hook_variant": "dare",
+      "hook": "Sinh viên Công tác xã hội có trả lời được không?",
+      "slot": 0,
+      "time": "20:10",
+      "voice": 1,
+      "terms": [
+        {
+          "term": "intervention",
+          "ipa": "/ˌɪntəˈvenʃən/",
+          "meaning": "can thiệp",
+          "definition": "Action taken to improve a situation.",
+          "example": "Early intervention reduces risk."
+        }
+      ],
+      "quiz": {
+        "question": "Action taken to improve a situation.",
+        "options": [
+          "vulnerable",
+          "intervention",
+          "empowerment"
+        ],
+        "answer": "B"
+      },
+      "caption": "🤝 Social Work English quiz: \"Action taken to improve a situation.\"\nA) vulnerable  B) intervention  C) empowerment\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#SocialWorkEnglish #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
+      "title": "Social Work English quiz: I…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-26-tiktok-00-social-work",
+      "date": "2026-12-26",
+      "file": "2026-12-26-tiktok-00-social-work.mp4",
+      "duration_s": 12.7
+    }
+  ],
+  "threads": [
+    {
+      "id": "2026-12-26-threads-00-social-work",
+      "time": "10:45",
+      "discipline": "social-work",
+      "format": "quiz",
+      "topic": "tienganh",
+      "text": "🤝 Social Work English quiz: \"Action taken to improve a situation.\"\nA) vulnerable  B) intervention  C) empowerment\n\nComment A, B hoặc C trước khi xem đáp án 👇\n\n#tienganh"
+    }
+  ]
+}
