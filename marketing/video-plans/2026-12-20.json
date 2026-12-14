@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-20",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "phase": "quality: 12 videos, half clinical cases",
+  "rotation_day": 47,
+  "items": [
+    {
+      "discipline": "nutrition",
+      "discipline_vi": "Dinh dưỡng",
+      "discipline_en": "Nutrition English",
+      "platform": "tiktok",
+      "format": "quiz",
+      "hook_variant": "dare",
+      "hook": "Sinh viên Dinh dưỡng có trả lời được không?",
+      "slot": 0,
+      "time": "09:10",
+      "voice": 1,
+      "terms": [
+        {
+          "term": "carbohydrate",
+          "ipa": "/ˌkɑːbəʊˈhaɪdreɪt/",
+          "meaning": "chất bột đường",
+          "definition": "A nutrient that provides energy.",
+          "example": "Rice is rich in carbohydrate."
+        }
+      ],
+      "quiz": {
+        "question": "A nutrient that provides energy.",
+        "options": [
+          "macronutrient",
+          "carbohydrate",
+          "balanced diet"
+        ],
+        "answer": "B"
+      },
+      "caption": "🥗 Nutrition English quiz: \"A nutrient that provides energy.\"\nA) macronutrient  B) carbohydrate  C) balanced diet\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#NutritionEnglish #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
+      "title": "Nutrition English quiz: C…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-20-tiktok-00-nutrition",
+      "date": "2026-12-20",
+      "file": "2026-12-20-tiktok-00-nutrition.mp4",
+      "duration_s": 12.63
+    },
+    {
+      "discipline": "pharmaceutical-technology",
+      "discipline_vi": "Bào chế",
+      "discipline_en": "Pharma Technology English",
+      "platform": "youtube",
+      "format": "three_terms",
+      "hook_variant": "test",
+      "hook": "Bạn biết mấy từ trong 3 từ này?",
+      "slot": 0,
+      "time": "16:50",
+      "voice": 6,
+      "terms": [
+        {
+          "term": "compression",
+          "ipa": "/kəmˈpreʃən/",
+          "meaning": "dập viên",
+          "definition": "Pressing powder into tablets.",
+          "example": "Compression force affects hardness."
+        },
+        {
+          "term": "coating",
+          "ipa": "/ˈkəʊtɪŋ/",
+          "meaning": "bao phim / bao viên",
+          "definition": "A layer applied to the surface of a tablet.",
+          "example": "The coating masks a bitter taste."
+        },
+        {
+          "term": "suspension",
+          "ipa": "/səˈspenʃən/",
+          "meaning": "hỗn dịch",
+          "definition": "Solid particles dispersed in a liquid.",
+          "example": "Shake the suspension before use."
+        }
+      ],
+      "title": "3 Pharma Technology English words in 30 seconds: compression, coating, suspension #Shorts",
+      "caption": "• compression /kəmˈpreʃən/ = dập viên\n• coating /ˈkəʊtɪŋ/ = bao phim / bao viên\n• suspension /səˈspenʃən/ = hỗn dịch\n\nBạn đã biết mấy từ? Comment số 0–3 👇 Subscribe GE4u để học Pharma Technology English miễn phí mỗi ngày.\n\n#PharmaTech #hoctienganh #Shorts #GE4u",
+      "primary_metric": "views, average view duration",
+      "id": "2026-12-20-youtube-00-pharmaceutical-technology",
+      "date": "2026-12-20",
+      "file": "2026-12-20-youtube-00-pharmaceutical-technology.mp4",
+      "duration_s": 18.97
+    },
+    {
+      "discipline": "nursing",
+      "discipline_vi": "Điều dưỡng",
+      "discipline_en": "Nursing English",
+      "platform": "instagram",
+      "format": "quiz",
+      "hook_variant": "dare",
+      "hook": "Sinh viên Điều dưỡng có trả lời được không?",
+      "slot": 0,
+      "time": "19:30",
+      "voice": 3,
+      "terms": [
+        {
+          "term": "isolation",
+          "ipa": "/ˌaɪsəˈleɪʃən/",
+          "meaning": "cách ly",
+          "definition": "Separating a patient to prevent spread of infection.",
+          "example": "He is in isolation for a respiratory infection."
+        }
+      ],
+      "quiz": {
+        "question": "Separating a patient to prevent spread of infection.",
+        "options": [
+          "wound dressing",
+          "isolation",
+          "vital signs"
+        ],
+        "answer": "B"
+      },
+      "caption": "🩹 Nursing English quiz: \"Separating a patient to prevent spread of infection.\"\nA) wound dressing  B) isolation  C) vital signs\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#NursingEnglish #hoctienganh #sinhvien #Reels #GE4u",
+      "title": "Nursing English quiz: I…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-20-instagram-00-nursing",
+      "date": "2026-12-20",
+      "file": "2026-12-20-instagram-00-nursing.mp4",
+      "duration_s": 14.23
+    }
+  ],
+  "threads": [
+    {
+      "id": "2026-12-20-threads-00-nutrition",
+      "time": "10:15",
+      "discipline": "nutrition",
+      "format": "quiz",
+      "topic": "tienganh",
+      "text": "🥗 Nutrition English quiz: \"A nutrient that provides energy.\"\nA) macronutrient  B) carbohydrate  C) balanced diet\n\nComment A, B hoặc C trước khi xem đáp án 👇\n\n#tienganh"
+    }
+  ]
+}
