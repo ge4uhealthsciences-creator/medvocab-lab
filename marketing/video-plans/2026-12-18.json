@@ -53,56 +53,58 @@
       "platform": "instagram",
       "format": "case",
       "hook_variant": "case",
-      "hook": "Mr. Quang, 55 · Tiêu hoá",
+      "hook": "Mr. Dung, 58 · Cấp cứu",
       "slot": 0,
       "time": "18:00",
       "voice": 3,
       "terms": [],
       "case": {
-        "id": 12,
-        "dept": "gi",
-        "er": false,
-        "cc": "Đau thượng vị, đi ngoài phân đen",
-        "who": "Mr. Quang, 55",
+        "id": 16,
+        "dept": "er",
+        "er": true,
+        "cc": "Đau thắt ngực trái lan tay trái, vã mồ hôi 1 giờ",
+        "who": "Mr. Dung, 58",
         "vit": {
-          "hr": 112,
-          "bp": "100/65",
-          "sp": 98,
-          "t": 36.7
+          "hr": 98,
+          "bp": "150/90",
+          "sp": 95,
+          "t": 36.8
         },
-        "says": "I've had stomach pain for weeks, and since yesterday my stools are black.",
+        "says": "I've had a crushing pain in my chest for about an hour. It goes down my left arm.",
         "options": [
           {
-            "en": "You have a bleeding stomach ulcer, probably caused by the painkillers.",
+            "en": "You're having a heart attack. One of the arteries supplying your heart is blocked.",
             "ok": true,
-            "vi": "Loét dạ dày chảy máu",
+            "vi": "Nhồi máu cơ tim cấp ST chênh lên (STEMI) thành trước",
             "why": ""
           },
           {
-            "en": "It's food poisoning.",
+            "en": "This is probably reflux from your stomach.",
             "ok": false,
-            "vi": "Ngộ độc thực phẩm",
-            "why": "Phân đen + Hb 7,8 là xuất huyết tiêu hóa."
+            "vi": "Trào ngược dạ dày – thực quản",
+            "why": "ST chênh lên vùng V1–V4 + đau kiểu đè ép lan tay trái → STEMI, không được bỏ sót."
           },
           {
-            "en": "You have hemorrhoids.",
+            "en": "It's a pulled muscle in your chest.",
             "ok": false,
-            "vi": "Trĩ",
-            "why": "Trĩ chảy máu đỏ tươi, không làm phân đen."
+            "vi": "Đau cơ thành ngực",
+            "why": "Đau cơ không gây ST chênh lên và troponin tăng."
           }
         ],
-        "src": null,
+        "src": [
+          "https://www.emrsscotland.org/s/CG008-Acute-Coronary-Syndromes-v2.pdf"
+        ],
         "answer": "A",
-        "dept_vi": "Tiêu hoá"
+        "dept_vi": "Cấp cứu"
       },
-      "title": "Đau thượng vị, đi ngoài phân đen: bạn chẩn đoán gì? (Medical English)",
+      "title": "Đau thắt ngực trái lan tay trái, vã mồ hôi 1 giờ: bạn chẩn đoán gì? (Medical English)",
       "cta": true,
       "primary_metric": "average watch time, comments with A/B/C, game trial starts",
-      "caption": "🚑 Mr. Quang, 55 vào khoa Tiêu hoá: \"I've had stomach pain for weeks, and since yesterday my stools are black.\"\n(Đau thượng vị, đi ngoài phân đen)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Loét dạ dày chảy máu\nB) Ngộ độc thực phẩm\nC) Trĩ\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#MedicalEnglish #TiengAnhYKhoa #hoctienganh #sinhvien #Reels #GE4u",
+      "caption": "🚑 Mr. Dung, 58 vào khoa Cấp cứu: \"I've had a crushing pain in my chest for about an hour. It goes down my left arm.\"\n(Đau thắt ngực trái lan tay trái, vã mồ hôi 1 giờ)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Nhồi máu cơ tim cấp ST chênh lên (STEMI) thành trước\nB) Trào ngược dạ dày – thực quản\nC) Đau cơ thành ngực\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#MedicalEnglish #TiengAnhYKhoa #hoctienganh #sinhvien #Reels #GE4u",
       "id": "2026-12-18-instagram-00-medical",
       "date": "2026-12-18",
       "file": "2026-12-18-instagram-00-medical.mp4",
-      "duration_s": 25.73
+      "duration_s": 26.67
     },
     {
       "discipline": "public-health",
