@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-14",
-  "channel_id": "pharmaceutical-technology",
-  "discipline": "Pharmaceutical Technology",
-  "topic": "Công nghệ dược phẩm · Pharmaceutical Technology",
-  "title": "GE4u Daily Practice: Pharmaceutical Technology",
-  "objective": "Review three core terms and practise one knowledge check in Pharmaceutical Technology.",
+  "date": "2026-12-15",
+  "channel_id": "traditional-medicine",
+  "discipline": "Traditional Medicine English",
+  "topic": "Y học cổ truyền · Traditional Medicine English",
+  "title": "GE4u Daily Practice: Traditional Medicine English",
+  "objective": "Review three core terms and practise one knowledge check in Traditional Medicine English.",
   "vocabulary": [
     {
-      "term": "batch",
-      "ipa": "/bætʃ/",
-      "meaning": "lô sản xuất",
-      "definition": "A defined quantity made in one manufacturing cycle.",
-      "example": "Each batch was documented."
+      "term": "decoction",
+      "ipa": "/dɪˈkɒkʃən/",
+      "meaning": "thuốc sắc",
+      "definition": "A preparation made by boiling plant material in liquid.",
+      "example": "The decoction was prepared as directed."
     },
     {
-      "term": "quality control",
-      "ipa": "/ˈkwɒləti kənˈtrəʊl/",
-      "meaning": "kiểm soát chất lượng",
-      "definition": "Activities that verify product quality.",
-      "example": "Quality control results were reviewed."
+      "term": "evidence base",
+      "ipa": "/ˈevɪdəns beɪs/",
+      "meaning": "cơ sở bằng chứng",
+      "definition": "Evidence supporting a claim or practice.",
+      "example": "The review discussed the evidence base."
     },
     {
-      "term": "dosage form",
-      "ipa": "/ˈdəʊsɪdʒ fɔːm/",
-      "meaning": "dạng bào chế",
-      "definition": "The physical form in which a medicine is produced.",
-      "example": "A tablet is a solid dosage form."
+      "term": "medicinal herb",
+      "ipa": "/məˈdɪsɪnəl hɜːb/",
+      "meaning": "dược liệu / thảo dược",
+      "definition": "A plant used in a medicinal context.",
+      "example": "The medicinal herb was identified."
     }
   ],
   "quiz": {
-    "question": "Which term is defined as: A defined quantity made in one manufacturing cycle.",
+    "question": "Which term is defined as: A preparation made by boiling plant material in liquid.",
     "options": [
-      "batch",
-      "quality control",
-      "dosage form"
+      "decoction",
+      "evidence base",
+      "medicinal herb"
     ],
-    "answer": "batch",
-    "explanation": "batch means A defined quantity made in one manufacturing cycle."
+    "answer": "decoction",
+    "explanation": "decoction means A preparation made by boiling plant material in liquid."
   },
   "source_mode": "curated-channel-data"
 }
