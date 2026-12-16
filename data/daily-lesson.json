@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-15",
-  "channel_id": "traditional-medicine",
-  "discipline": "Traditional Medicine English",
-  "topic": "Y học cổ truyền · Traditional Medicine English",
-  "title": "GE4u Daily Practice: Traditional Medicine English",
-  "objective": "Review three core terms and practise one knowledge check in Traditional Medicine English.",
+  "date": "2026-12-16",
+  "channel_id": "public-health",
+  "discipline": "Public Health English",
+  "topic": "Y tế công cộng · Public Health English",
+  "title": "GE4u Daily Practice: Public Health English",
+  "objective": "Review three core terms and practise one knowledge check in Public Health English.",
   "vocabulary": [
     {
-      "term": "decoction",
-      "ipa": "/dɪˈkɒkʃən/",
-      "meaning": "thuốc sắc",
-      "definition": "A preparation made by boiling plant material in liquid.",
-      "example": "The decoction was prepared as directed."
+      "term": "health promotion",
+      "ipa": "/helθ prəˈməʊʃən/",
+      "meaning": "nâng cao sức khỏe",
+      "definition": "Enabling people to improve control over their health.",
+      "example": "Health promotion may include community education."
     },
     {
-      "term": "evidence base",
-      "ipa": "/ˈevɪdəns beɪs/",
-      "meaning": "cơ sở bằng chứng",
-      "definition": "Evidence supporting a claim or practice.",
-      "example": "The review discussed the evidence base."
+      "term": "surveillance",
+      "ipa": "/sɜːˈveɪləns/",
+      "meaning": "giám sát dịch tễ",
+      "definition": "Ongoing collection and interpretation of health data.",
+      "example": "Surveillance can identify trends."
     },
     {
-      "term": "medicinal herb",
-      "ipa": "/məˈdɪsɪnəl hɜːb/",
-      "meaning": "dược liệu / thảo dược",
-      "definition": "A plant used in a medicinal context.",
-      "example": "The medicinal herb was identified."
+      "term": "incidence",
+      "ipa": "/ˈɪnsɪdəns/",
+      "meaning": "tỷ lệ mới mắc",
+      "definition": "Occurrence of new cases in a population over time.",
+      "example": "The study measured incidence."
     }
   ],
   "quiz": {
-    "question": "Which term is defined as: A preparation made by boiling plant material in liquid.",
+    "question": "Which term is defined as: Enabling people to improve control over their health.",
     "options": [
-      "decoction",
-      "evidence base",
-      "medicinal herb"
+      "health promotion",
+      "surveillance",
+      "incidence"
     ],
-    "answer": "decoction",
-    "explanation": "decoction means A preparation made by boiling plant material in liquid."
+    "answer": "health promotion",
+    "explanation": "health promotion means Enabling people to improve control over their health."
   },
   "source_mode": "curated-channel-data"
 }
