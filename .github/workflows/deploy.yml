@@ -45,6 +45,7 @@ jobs:
           cp tiktok*.txt _site/ 2>/dev/null || true
           cp admin/*.html _site/admin/
           cp data/*.json _site/data/
+          cp -r phong-thi _site/
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:

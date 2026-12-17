@@ -1,0 +1,135 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Phòng thi Tiếng Anh 9</title><link rel="stylesheet" href="style.css">
+<style>
+body.exam{user-select:none;-webkit-user-select:none}.exam input,.exam textarea{user-select:text;-webkit-user-select:text}
+#bar{position:sticky;top:0;z-index:5;background:var(--ink);color:#fff}#bar>div{max-width:800px;margin:0 auto;padding:10px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+#time{font-size:24px;font-weight:700;font-variant-numeric:tabular-nums}#time.low{color:#ffc9a3}#bar>#prog{height:4px;background:#7fb0ee;width:0;max-width:none;margin:0;padding:0}
+.q{padding:16px 0;border-top:1px solid var(--line)}.q:first-child{border:0}.qt{font-weight:600;margin-bottom:8px}.opt{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border:1px solid var(--line);border-radius:6px;margin:6px 0;cursor:pointer}.opt:has(:checked){border-color:var(--pri);background:#e9f1fc}.opt input{width:20px;height:20px;margin:3px 0 0;flex:none}
+.pass{background:#f8f9fc;border:1px solid var(--line);border-radius:6px;padding:14px 16px;margin:0 0 12px}.box{border:2px solid var(--ink);border-radius:4px;padding:12px;text-align:center;margin:0 0 10px;max-width:520px}textarea{min-height:240px}ul{margin:0 0 12px;padding-left:22px}
+</style></head><body>
+<div id="home" class="wrap"><h1>Phòng thi Tiếng Anh 9</h1><p class="mut">Ôn tập cuối kỳ I, Unit 1–6</p>
+<form id="form" class="card"><label class="f">Họ và tên<input type="text" id="name" maxlength="60" autocomplete="off" placeholder="Ví dụ: Nguyễn Văn An" required></label><label class="f">Lớp<input type="text" id="cls" maxlength="20" autocomplete="off" placeholder="Ví dụ: 9A1" required></label>
+<label class="f">Chọn đề<select id="exam"><option value="">Đang tải danh sách đề…</option></select></label>
+<h2>Trước khi bắt đầu</h2><ul><li>Bài làm khoảng 58 phút. Mỗi trang có giờ riêng, hết giờ tự sang trang sau và <b>không quay lại được</b>.</li><li>Phần nghe chỉ bấm nghe được 1 lần. Hãy chuẩn bị tai nghe hoặc loa.</li><li>Không rời khỏi màn hình bài thi, không dán nội dung từ nơi khác. Mỗi lần vi phạm đều được ghi lại cho giáo viên.</li><li>Vi phạm đến <b>lần thứ 5</b>, bài sẽ tự nộp.</li></ul>
+<p id="msg" class="err" role="alert"></p><div class="row"><button id="go" disabled>Bắt đầu làm bài</button><button type="button" class="s" id="reload">Tải lại danh sách đề</button></div></form></div>
+<div id="work" hidden><div id="bar"><div><div><b id="who"></b><div class="sm" id="pos"></div></div><div style="text-align:right"><div id="time" role="timer"></div><div class="sm" id="vio"></div></div></div><div id="prog"></div></div>
+<div class="wrap"><div id="page" class="card"></div><button id="next"></button></div></div>
+<div id="done" class="wrap" hidden></div><div id="over" class="over" hidden><div role="dialog" aria-modal="true" id="dlg"></div></div>
+<script src="common.js"></script><script>
+const MAX = 5, AWAY = 2, KEY = 'phongthi9';
+let S, X, pages = [], audio = null, tick, finishing = false, live = false;
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const read = () => { try { return JSON.parse(localStorage.getItem(KEY)); } catch (e) { return null; } };
+const who = () => ({ attemptId: S.id, name: S.name, cls: S.cls, examId: S.exam });
+const qid = q => String(q.id || q.no);
+
+async function list() {
+  $('#msg').textContent = ''; $('#go').disabled = true;
+  try {
+    const r = await (await fetch(API + '?action=exams')).json();
+    $('#exam').innerHTML = r.exams.length ? r.exams.map(x => `<option value="${esc(x.id)}">${esc(x.title)}</option>`).join('') : '<option value="">Chưa có đề nào được mở</option>';
+    $('#go').disabled = !r.exams.length;
+    if (!r.exams.length) $('#msg').textContent = 'Giáo viên chưa mở đề. Chờ thầy cô mở rồi bấm "Tải lại danh sách đề".';
+  } catch (e) { $('#msg').textContent = 'Không tải được danh sách đề. Kiểm tra mạng rồi bấm tải lại.'; }
+}
+const full = () => { const e = document.documentElement; if (e.requestFullscreen) return e.requestFullscreen().catch(() => {}); };
+const canFull = () => !!document.fullscreenEnabled;
+
+$('#form').onsubmit = async ev => {
+  ev.preventDefault(); const name = $('#name').value.trim(), cls = $('#cls').value.trim().toUpperCase(), exam = $('#exam').value;
+  if (!name || !cls || !exam) return;
+  if (name.split(/\s+/).length < 2) { $('#msg').textContent = 'Em ghi đầy đủ họ và tên, ví dụ: Nguyễn Văn An.'; $('#name').focus(); return; }
+  full(); $('#go').disabled = true; $('#go').textContent = 'Đang tải đề…'; $('#msg').textContent = '';
+  S = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 8), name, cls, exam, p: 0, ans: {}, vio: [], n: 0, away: 0, play: 0, queue: [], start: 0 };
+  try {
+    const r = await call({ ...who(), action: 'start', ua: navigator.userAgent }, 6);
+    if (!r.ok) throw new Error(r.error);
+    S.key = r.key; await prepare(); S.start = Date.now(); S.end = S.start + pages[0].sec * 1000; save(); begin();
+  } catch (e) { $('#msg').textContent = e.message; if (document.fullscreenElement) document.exitFullscreen(); }
+  $('#go').disabled = false; $('#go').textContent = 'Bắt đầu làm bài';
+};
+async function prepare() {
+  X = await loadExam(S.exam, S.key); pages = [];
+  X.parts.forEach((pt, i) => { for (let k = 0; k < pt.questions.length; k += pt.pageSize) pages.push({ pt, qs: pt.questions.slice(k, k + pt.pageSize), sec: pt.secondsPerPage, listen: i === 0 }); });
+  if (S.p === 0) { audio = new Audio(URL.createObjectURL(new Blob([await openBin(`audio/${S.exam}.bin`, S.key)], { type: 'audio/mpeg' }))); audio.preload = 'auto'; }
+}
+function begin() {
+  $('#home').hidden = true; $('#over').hidden = true; $('#work').hidden = false; document.body.className = 'exam'; live = true;
+  $('#who').textContent = S.name + ' · ' + S.cls; show(); clearInterval(tick); tick = setInterval(clock, 500); clock(); flush();
+}
+function clock() {
+  if (!live) return; S.seen = Date.now(); let moved = false;
+  while (Date.now() >= S.end) { if (S.p >= pages.length - 1) return finish('het_gio'); S.p++; S.end += pages[S.p].sec * 1000; moved = true; }
+  if (moved) show();
+  const t = Math.max(0, Math.ceil((S.end - Date.now()) / 1000)); $('#time').textContent = Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0'); $('#time').classList.toggle('low', t <= 30);
+  if (audio && S.play === 1 && !audio.paused) S.at = audio.currentTime; save();
+}
+function control(q) {
+  const id = qid(q), v = S.ans[id] || '';
+  if (q.type === 'tf') return ['True', 'False'].map(o => `<label class="opt"><input type="radio" name="q${id}" value="${o}" ${v === o ? 'checked' : ''}><span>${o}</span></label>`).join('');
+  if (q.type === 'mc') return q.options.map((o, i) => { const L = String.fromCharCode(65 + i); return `<label class="opt"><input type="radio" name="q${id}" value="${L}" ${v === L ? 'checked' : ''}><span><b>${L}.</b> ${o}</span></label>`; }).join('');
+  const at = 'spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"';
+  if (q.type === 'essay') return `<textarea name="q${id}" ${at} aria-label="Đoạn văn">${esc(v)}</textarea><p class="sm mut" id="wc"></p>`;
+  return `${q.prefix ? `<b>${esc(q.prefix)} …</b>` : ''}<input type="text" name="q${id}" ${at} aria-label="Câu ${q.no}" value="${esc(q.prefix && v.startsWith(q.prefix + ' ') ? v.slice(q.prefix.length + 1) : v)}">`;
+}
+function show() {
+  const P = pages[S.p]; if (!P.listen && audio) { audio.pause(); audio = null; }
+  $('#over').hidden = true; $('#pos').textContent = `Trang ${S.p + 1}/${pages.length}`; $('#prog').style.width = (S.p + 1) / pages.length * 100 + '%'; $('#vio').textContent = `Vi phạm: ${S.n}/${MAX}`;
+  $('#page').innerHTML = `<h2>${P.pt.title}</h2><p class="mut">${nl(P.pt.instructions.replace(' Write your answers in the table below.', '').replace(' Write your answers on the lines.', ''))}</p>` +
+    (P.listen ? `<div class="pass row"><button type="button" id="play"></button><span id="pst" class="sm"></span></div>` : '') + (P.pt.passage ? `<div class="pass">${nl(P.pt.passage)}</div>` : '') +
+    P.qs.map(q => `<div class="q">${q.heading ? `<p><b>${q.heading}</b></p>` : ''}${q.box ? `<div class="box">${nl(q.box)}</div>` : ''}<div class="qt">${q.type === 'essay' ? '' : 'Câu ' + q.no + '. '}${nl(q.text)}</div>${control(q)}</div>`).join('');
+  $('#next').textContent = S.p === pages.length - 1 ? 'Nộp bài' : 'Trang tiếp theo'; count(); if (P.listen) player(); scrollTo(0, 0);
+}
+function player() {
+  const b = $('#play'), s = $('#pst'); if (!audio) { b.hidden = true; return; }
+  const ui = () => { if (!b.isConnected) return; b.disabled = S.play === 2 || !audio.paused; b.textContent = S.play === 2 ? 'Đã nghe xong' : !audio.paused ? 'Đang phát…' : S.play ? 'Nghe tiếp' : '▶ Nghe';
+    s.textContent = S.play === 2 ? '' : audio.duration ? `${Math.floor(audio.currentTime / 60)}:${String(Math.floor(audio.currentTime % 60)).padStart(2, '0')} / ${Math.floor(audio.duration / 60)}:${String(Math.floor(audio.duration % 60)).padStart(2, '0')}` : ''; };
+  b.onclick = () => { if (S.play === 2) return; if (S.play === 1 && S.at && audio.currentTime < S.at - 1) audio.currentTime = S.at; audio.play().then(() => { S.play = 1; save(); ui(); }).catch(() => { s.textContent = 'Chưa phát được, bấm lại giúp em.'; }); };
+  audio.ontimeupdate = audio.onpause = audio.onplay = audio.onloadedmetadata = ui; audio.onended = () => { S.play = 2; save(); ui(); }; ui();
+}
+function count() { const w = $('#wc'); if (!w) return; const q = pages[S.p].qs[0], n = (S.ans[qid(q)] || '').trim().split(/\s+/).filter(Boolean).length; w.textContent = `${n} từ (yêu cầu ${q.minWords}–${q.maxWords} từ)`; }
+$('#page').addEventListener('input', e => {
+  const q = pages[S.p].qs.find(q => 'q' + qid(q) === e.target.name); if (!q) return; let v = e.target.value;
+  if (q.prefix) { const t = v.trim(); v = !t ? '' : t.toLowerCase().startsWith(q.prefix.toLowerCase() + ' ') ? t : q.prefix + ' ' + v; }
+  S.ans[qid(q)] = v; save(); count();
+});
+function ask(html, btns) { $('#dlg').innerHTML = html + '<div class="row"></div>'; btns.forEach(([t, f, c]) => { const b = document.createElement('button'); b.textContent = t; b.className = c || ''; b.onclick = f; $('#dlg .row').append(b); }); $('#over').hidden = false; $('#dlg button').focus(); }
+$('#next').onclick = () => {
+  const last = S.p === pages.length - 1, miss = pages[S.p].qs.filter(q => !(S.ans[qid(q)] || '').trim()).length, p = S.p;
+  ask(`<h2>${last ? 'Nộp bài?' : 'Sang trang tiếp theo?'}</h2><p>${miss ? `<b class="err">Còn ${miss} câu chưa làm ở trang này.</b> ` : ''}${last ? 'Sau khi nộp không sửa được nữa.' : 'Em sẽ không quay lại trang này được.'}</p>`,
+    [['Ở lại', () => $('#over').hidden = true, 's'], [last ? 'Nộp bài' : 'Sang trang', () => { if (S.p !== p) return; if (last) return finish('tu_nop'); S.p++; S.end = Date.now() + pages[S.p].sec * 1000; save(); show(); clock(); }]]);
+};
+/* ---- ghi nhận vi phạm ---- */
+function log(type, label, detail, counted) {
+  if (counted) S.n++; const e = { t: Date.now(), type, label, detail: detail || '', page: S.p + 1 }; S.vio.push(e); S.queue.push({ ...who(), action: 'event', event: e, count: S.n }); save(); flush(); $('#vio').textContent = `Vi phạm: ${S.n}/${MAX}`;
+  if (counted) { if (S.n >= MAX) return finish('vi_pham'); if ($('#over').hidden || !live) warn(label); }
+}
+function warn(label) { ask(`<h2>Vi phạm lần ${S.n}/${MAX}</h2><p>${esc(label)}. Giáo viên đã nhận được ghi nhận này. Đến lần ${MAX}, bài sẽ tự nộp. Đồng hồ vẫn đang chạy.</p>`, [['Tiếp tục làm bài', () => { $('#over').hidden = true; if (canFull() && !document.fullscreenElement) full(); }]]); }
+let sending = false;
+async function flush() { if (sending) return; sending = true; while (S && S.queue.length) { try { const r = await call(S.queue[0], 3); if (!r.ok && r.error === 'Không rõ yêu cầu') {} S.queue.shift(); save(); } catch (e) { break; } } sending = false; }
+let outAt = 0, outT, hit = false;
+function leave() { if (!live || outAt) return; outAt = Date.now(); hit = false; outT = setTimeout(left, AWAY * 1000); }
+function left() { if (!live || !outAt || hit) return; hit = true; log('ROI_MAN_HINH', 'Rời khỏi màn hình bài thi', '', true); }
+function back() { if (!outAt) return; clearTimeout(outT); const s = Math.round((Date.now() - outAt) / 1000); if (!live) { outAt = 0; return; } if (s >= AWAY) { left(); S.away += s; if (live) log('QUAY_LAI', `Quay lại sau ${s} giây`); } outAt = 0; if (live) clock(); }
+document.addEventListener('visibilitychange', () => document.hidden ? leave() : document.hasFocus() && back());
+addEventListener('blur', leave); addEventListener('focus', back);
+document.addEventListener('fullscreenchange', () => { if (live && !document.fullscreenElement && !outAt) log('THOAT_TOAN_MAN_HINH', 'Thoát chế độ toàn màn hình', '', true); });
+for (const t of ['copy', 'cut', 'contextmenu', 'dragstart']) document.addEventListener(t, e => { if (!live) return; e.preventDefault(); if (t === 'copy' || t === 'cut') log('SAO_CHEP', 'Cố sao chép nội dung đề'); });
+for (const t of ['paste', 'drop']) document.addEventListener(t, e => { if (!live) return; e.preventDefault(); log('DAN', 'Cố dán nội dung từ nơi khác', String((e.clipboardData || e.dataTransfer)?.getData('text') || '').slice(0, 80), true); });
+addEventListener('online', () => S && flush()); addEventListener('beforeunload', e => { if (live) e.preventDefault(); });
+/* ---- nộp bài ---- */
+async function finish(reason) {
+  if (finishing) return; finishing = true; live = false; clearInterval(tick); if (outAt) { S.away += Math.round((Date.now() - outAt) / 1000); outAt = 0; } if (audio) audio.pause();
+  S.reason = S.reason || reason; S.sub = S.sub || Date.now(); save(); if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); send();
+}
+async function send() {
+  document.body.className = ''; $('#home').hidden = $('#work').hidden = $('#over').hidden = true; const D = $('#done'); D.hidden = false; D.innerHTML = '<div class="card"><h1>Đang nộp bài…</h1><p>Đừng đóng trang này.</p></div>';
+  try {
+    const r = await call({ ...who(), action: 'submit', examTitle: S.title || X?.title || S.exam, answers: S.ans, violations: S.vio, violationCount: S.n, awayTotal: S.away, reason: S.reason, startedAt: S.start, submittedAt: S.sub, ua: navigator.userAgent }, 6);
+    if (!r.ok) throw new Error(r.error); await flush(); localStorage.removeItem(KEY);
+    D.innerHTML = `<div class="card"><h1>Đã nộp bài</h1><p>${esc(S.name)} · ${esc(S.cls)}</p>${S.reason === 'vi_pham' ? `<p class="err">Bài tự nộp vì đủ ${MAX} lần vi phạm.</p>` : S.reason === 'het_gio' ? '<p>Đã hết giờ làm bài.</p>' : ''}<p style="font-size:30px;font-weight:700;margin:0">${String(r.score).replace('.', ',')} / ${String(r.max).replace('.', ',')} điểm</p><p>Đúng ${r.correct}/${r.total} câu. Đoạn văn (${r.manual} điểm) do giáo viên chấm sau.</p></div>`;
+  } catch (e) { D.innerHTML = `<div class="card"><h1>Chưa nộp được bài</h1><p>Bài làm vẫn được lưu trên máy này. Kiểm tra mạng rồi bấm gửi lại, đừng xoá trang.</p><p class="err">${esc(e.message)}</p><button onclick="send()">Gửi lại</button></div>`; }
+}
+$('#reload').onclick = list; const old = read();
+if (old && old.start) { S = old; if (S.reason) { finishing = true; send(); } else { $('#home').hidden = true;
+  ask(`<h2>Em đang làm dở bài thi</h2><p>${esc(S.name)} · ${esc(S.cls)}. Đồng hồ vẫn đang chạy.</p><p id="rm" class="err"></p>`, [['Tiếp tục làm bài', async e => { e.target.disabled = true; full(); try { await prepare(); const s = Math.round((Date.now() - (S.seen || Date.now())) / 1000); S.away += s; begin(); if (live) log('TAI_LAI_TRANG', `Đóng hoặc tải lại trang, vắng ${s} giây`, '', true); } catch (x) { $('#rm').textContent = x.message; e.target.disabled = false; } }]]); } } else list();
+</script></body></html>

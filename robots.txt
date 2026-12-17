@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /admin/
+Disallow: /phong-thi/
 Disallow: /firebase/
 Disallow: /google-apps-script/
 Disallow: /google-apps-script-admin/
