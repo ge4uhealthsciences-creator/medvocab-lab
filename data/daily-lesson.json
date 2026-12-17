@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-16",
-  "channel_id": "public-health",
-  "discipline": "Public Health English",
-  "topic": "Y tế công cộng · Public Health English",
-  "title": "GE4u Daily Practice: Public Health English",
-  "objective": "Review three core terms and practise one knowledge check in Public Health English.",
+  "date": "2026-12-17",
+  "channel_id": "psychology",
+  "discipline": "Psychology English",
+  "topic": "Tâm lý học · Psychology English",
+  "title": "GE4u Daily Practice: Psychology English",
+  "objective": "Review three core terms and practise one knowledge check in Psychology English.",
   "vocabulary": [
     {
-      "term": "health promotion",
-      "ipa": "/helθ prəˈməʊʃən/",
-      "meaning": "nâng cao sức khỏe",
-      "definition": "Enabling people to improve control over their health.",
-      "example": "Health promotion may include community education."
+      "term": "assessment",
+      "ipa": "/əˈsesmənt/",
+      "meaning": "đánh giá",
+      "definition": "A systematic process of gathering information.",
+      "example": "The assessment considered several sources."
     },
     {
-      "term": "surveillance",
-      "ipa": "/sɜːˈveɪləns/",
-      "meaning": "giám sát dịch tễ",
-      "definition": "Ongoing collection and interpretation of health data.",
-      "example": "Surveillance can identify trends."
+      "term": "well-being",
+      "ipa": "/ˌwel ˈbiːɪŋ/",
+      "meaning": "sức khỏe và trạng thái an lạc",
+      "definition": "A state involving health and positive functioning.",
+      "example": "Social connection can support well-being."
     },
     {
-      "term": "incidence",
-      "ipa": "/ˈɪnsɪdəns/",
-      "meaning": "tỷ lệ mới mắc",
-      "definition": "Occurrence of new cases in a population over time.",
-      "example": "The study measured incidence."
+      "term": "cognition",
+      "ipa": "/kɒɡˈnɪʃən/",
+      "meaning": "nhận thức",
+      "definition": "Mental processes involved in acquiring and using knowledge.",
+      "example": "Attention and memory are aspects of cognition."
     }
   ],
   "quiz": {
-    "question": "Which term is defined as: Enabling people to improve control over their health.",
+    "question": "Which term is defined as: A systematic process of gathering information.",
     "options": [
-      "health promotion",
-      "surveillance",
-      "incidence"
+      "assessment",
+      "well-being",
+      "cognition"
     ],
-    "answer": "health promotion",
-    "explanation": "health promotion means Enabling people to improve control over their health."
+    "answer": "assessment",
+    "explanation": "assessment means A systematic process of gathering information."
   },
   "source_mode": "curated-channel-data"
 }
