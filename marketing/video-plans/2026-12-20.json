@@ -38,8 +38,14 @@
       "primary_metric": "non-follower reach, shares",
       "id": "2026-12-20-tiktok-00-nutrition",
       "date": "2026-12-20",
+      "series_n": 47,
+      "series": "THỬ THÁCH #47",
+      "next": {
+        "time": "20:10",
+        "topic": "Ca trực #48 · khoa Răng Hàm Mặt"
+      },
       "file": "2026-12-20-tiktok-00-nutrition.mp4",
-      "duration_s": 12.63
+      "duration_s": 17.37
     },
     {
       "discipline": "pharmaceutical-technology",
@@ -80,8 +86,14 @@
       "primary_metric": "views, average view duration",
       "id": "2026-12-20-youtube-00-pharmaceutical-technology",
       "date": "2026-12-20",
+      "series_n": 47,
+      "series": "3 TỪ/NGÀY #47",
+      "next": {
+        "time": "12:50",
+        "topic": "Thử thách #48 · Y học cổ truyền"
+      },
       "file": "2026-12-20-youtube-00-pharmaceutical-technology.mp4",
-      "duration_s": 18.97
+      "duration_s": 20.23
     },
     {
       "discipline": "nursing",
@@ -117,8 +129,14 @@
       "primary_metric": "non-follower reach, shares",
       "id": "2026-12-20-instagram-00-nursing",
       "date": "2026-12-20",
+      "series_n": 47,
+      "series": "THỬ THÁCH #47",
+      "next": {
+        "time": "18:30",
+        "topic": "Ca trực #48 · khoa Sản"
+      },
       "file": "2026-12-20-instagram-00-nursing.mp4",
-      "duration_s": 14.23
+      "duration_s": 19.67
     }
   ],
   "threads": [
