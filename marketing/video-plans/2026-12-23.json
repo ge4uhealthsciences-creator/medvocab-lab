@@ -38,8 +38,14 @@
       "primary_metric": "non-follower reach, shares",
       "id": "2026-12-23-instagram-00-pharmaceutical-chemistry",
       "date": "2026-12-23",
+      "series_n": 50,
+      "series": "THỬ THÁCH #50",
+      "next": {
+        "time": "09:30",
+        "topic": "Thử thách #51 · Bào chế"
+      },
       "file": "2026-12-23-instagram-00-pharmaceutical-chemistry.mp4",
-      "duration_s": 12.83
+      "duration_s": 18.47
     },
     {
       "discipline": "psychology",
@@ -80,8 +86,14 @@
       "primary_metric": "views, average view duration",
       "id": "2026-12-23-youtube-00-psychology",
       "date": "2026-12-23",
+      "series_n": 50,
+      "series": "3 TỪ/NGÀY #50",
+      "next": {
+        "time": "17:50",
+        "topic": "Thử thách #51 · Dinh dưỡng"
+      },
       "file": "2026-12-23-youtube-00-psychology.mp4",
-      "duration_s": 22.57
+      "duration_s": 23.8
     },
     {
       "discipline": "pharmacy",
@@ -117,8 +129,14 @@
       "primary_metric": "non-follower reach, shares",
       "id": "2026-12-23-tiktok-00-pharmacy",
       "date": "2026-12-23",
+      "series_n": 50,
+      "series": "THỬ THÁCH #50",
+      "next": {
+        "time": "19:10",
+        "topic": "Thử thách #51 · Điều dưỡng"
+      },
       "file": "2026-12-23-tiktok-00-pharmacy.mp4",
-      "duration_s": 12.87
+      "duration_s": 18.13
     }
   ],
   "threads": [
