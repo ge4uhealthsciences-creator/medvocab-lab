@@ -43,8 +43,14 @@
       "primary_metric": "views, average view duration",
       "id": "2026-12-28-youtube-00-nursing",
       "date": "2026-12-28",
+      "series_n": 55,
+      "series": "3 TỪ/NGÀY #55",
+      "next": {
+        "time": "14:50",
+        "topic": "Ca trực #56 · khoa Sản"
+      },
       "file": "2026-12-28-youtube-00-nursing.mp4",
-      "duration_s": 19.33
+      "duration_s": 19.13
     },
     {
       "discipline": "nutrition",
@@ -80,8 +86,14 @@
       "primary_metric": "non-follower reach, shares",
       "id": "2026-12-28-instagram-00-nutrition",
       "date": "2026-12-28",
+      "series_n": 55,
+      "series": "THỬ THÁCH #55",
+      "next": {
+        "time": "17:30",
+        "topic": "Ca trực #56 · khoa Răng Hàm Mặt"
+      },
       "file": "2026-12-28-instagram-00-nutrition.mp4",
-      "duration_s": 13.07
+      "duration_s": 18.33
     },
     {
       "discipline": "pharmaceutical-technology",
@@ -117,8 +129,14 @@
       "primary_metric": "non-follower reach, shares",
       "id": "2026-12-28-tiktok-00-pharmaceutical-technology",
       "date": "2026-12-28",
+      "series_n": 55,
+      "series": "THỬ THÁCH #55",
+      "next": {
+        "time": "18:10",
+        "topic": "Thử thách #56 · Y học cổ truyền"
+      },
       "file": "2026-12-28-tiktok-00-pharmaceutical-technology.mp4",
-      "duration_s": 13.33
+      "duration_s": 18.5
     }
   ],
   "threads": [
@@ -127,8 +145,11 @@
       "time": "11:45",
       "discipline": "pharmaceutical-technology",
       "format": "quiz",
-      "topic": "tienganh",
-      "text": "🏭 Pharma Technology English quiz: \"A defined quantity made in one manufacturing cycle.\"\nA) dosage form  B) excipient  C) batch\n\nComment A, B hoặc C trước khi xem đáp án 👇\n\n#tienganh"
+      "topic": "pharmacy",
+      "text": "Thử nhanh cho dân Bào chế 👀\n\"A defined quantity made in one manufacturing cycle.\" là từ nào?\nA) dosage form\nB) excipient\nC) batch\n\nComment đáp án trước khi xem reply nhé. Đáp án + cách đọc mình để ở reply sau 3 tiếng ⏳\n\n#pharmacy",
+      "file": "2026-12-28-tiktok-00-pharmaceutical-technology.mp4",
+      "reply": "✅ Đáp án: C) batch /bætʃ/ = lô sản xuất\nVí dụ: Each batch was documented.\n\nBạn đúng không? Follow GE4u để mỗi ngày có 1 câu Pharma Technology English như này.",
+      "reply_after_min": 180
     }
   ]
 }
