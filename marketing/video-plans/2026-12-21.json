@@ -43,8 +43,14 @@
       "primary_metric": "views, average view duration",
       "id": "2026-12-21-youtube-00-traditional-medicine",
       "date": "2026-12-21",
+      "series_n": 48,
+      "series": "3 TỪ/NGÀY #48",
+      "next": {
+        "time": "14:50",
+        "topic": "Thử thách #49 · Y tế công cộng"
+      },
       "file": "2026-12-21-youtube-00-traditional-medicine.mp4",
-      "duration_s": 21.73
+      "duration_s": 22.77
     },
     {
       "discipline": "midwifery",
@@ -105,8 +111,14 @@
       "caption": "🚑 Ms. Hoa, 41 vào khoa Sản: \"My periods have become really heavy over the last six months. I have to change my pad every hour, and I feel tired all the time.\"\n(Hành kinh ra rất nhiều, phải thay băng mỗi giờ, mệt, hoa mắt 6 tháng nay)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Suy giáp\nB) Rối loạn đông máu bẩm sinh\nC) Cường kinh (chảy máu kinh nhiều) không thấy bệnh lý thực thể, kèm thiếu máu\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#MidwiferyEnglish #TiengAnhYKhoa #hoctienganh #sinhvien #Reels #GE4u",
       "id": "2026-12-21-instagram-00-midwifery",
       "date": "2026-12-21",
+      "series_n": 48,
+      "series": "CA TRỰC #48",
+      "next": {
+        "time": "17:30",
+        "topic": "Thử thách #49 · Công tác xã hội"
+      },
       "file": "2026-12-21-instagram-00-midwifery.mp4",
-      "duration_s": 30.43
+      "duration_s": 29.73
     },
     {
       "discipline": "dentistry",
@@ -163,8 +175,14 @@
       "caption": "🚑 Mr. Duy, 26 vào khoa Răng Hàm Mặt: \"I had my wisdom tooth taken out three days ago. Now the pain is terrible and it goes up to my ear. There's a bad taste in my mouth.\"\n(Nhổ răng khôn 3 ngày, đau dữ dội lan lên tai, miệng hôi)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Viêm ổ răng khô (dry socket)\nB) Nhiễm trùng ổ răng\nC) Đau sau nhổ răng bình thường\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#DentalEnglish #TiengAnhYKhoa #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
       "id": "2026-12-21-tiktok-00-dentistry",
       "date": "2026-12-21",
+      "series_n": 48,
+      "series": "CA TRỰC #48",
+      "next": {
+        "time": "18:10",
+        "topic": "Ca trực #49 · khoa Cấp cứu"
+      },
       "file": "2026-12-21-tiktok-00-dentistry.mp4",
-      "duration_s": 31.27
+      "duration_s": 30.57
     }
   ],
   "threads": [
