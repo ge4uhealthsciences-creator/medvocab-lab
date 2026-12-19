@@ -43,8 +43,14 @@
       "primary_metric": "views, average view duration",
       "id": "2026-12-22-youtube-00-public-health",
       "date": "2026-12-22",
+      "series_n": 49,
+      "series": "3 TỪ/NGÀY #49",
+      "next": {
+        "time": "16:50",
+        "topic": "Thử thách #50 · Tâm lý học"
+      },
       "file": "2026-12-22-youtube-00-public-health.mp4",
-      "duration_s": 24.13
+      "duration_s": 24.1
     },
     {
       "discipline": "social-work",
@@ -80,8 +86,14 @@
       "primary_metric": "non-follower reach, shares",
       "id": "2026-12-22-instagram-00-social-work",
       "date": "2026-12-22",
+      "series_n": 49,
+      "series": "THỬ THÁCH #49",
+      "next": {
+        "time": "12:30",
+        "topic": "Thử thách #50 · Hóa dược"
+      },
       "file": "2026-12-22-instagram-00-social-work.mp4",
-      "duration_s": 12.97
+      "duration_s": 19.7
     },
     {
       "discipline": "medical",
@@ -140,8 +152,14 @@
       "caption": "🚑 Ms. Hang, 46 vào khoa Cấp cứu: \"I suddenly got the worst headache of my life. It felt like someone hit me on the head.\"\n(Đau đầu dữ dội đột ngột \"như bị đánh vào đầu\", nôn)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Đau nửa đầu (migraine)\nB) Đau đầu do căng thẳng\nC) Xuất huyết dưới nhện\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#MedicalEnglish #TiengAnhYKhoa #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
       "id": "2026-12-22-tiktok-00-medical",
       "date": "2026-12-22",
+      "series_n": 49,
+      "series": "CA TRỰC #49",
+      "next": {
+        "time": "20:40",
+        "topic": "Thử thách #50 · Dược học"
+      },
       "file": "2026-12-22-tiktok-00-medical.mp4",
-      "duration_s": 29.47
+      "duration_s": 28.77
     }
   ],
   "threads": [
