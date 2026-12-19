@@ -277,12 +277,22 @@ def make_plan(date):
     """12 items a day (see SLOTS); every discipline still comes round every few days."""
     bank, cases = load_bank(), load_cases()
     day = (date - EPOCH).days
+    nd = date + dt.timedelta(days=1)
+    tomorrow = {}  # the next episode on the same platform, named on today's last card (an open loop to come back for)
+    for nt in _items(day + 1, bank, cases):
+        topic = (f"Ca trực #{day + 1} · khoa {nt['case']['dept_vi']}" if nt["format"] == "case"
+                 else f"Thử thách #{day + 1} · {nt['discipline_vi']}")
+        tomorrow[nt["platform"]] = {"time": GOLDEN[nd.weekday()][nt["platform"]], "topic": topic}
     items = []
     for it in _items(day, bank, cases):
         it["caption"] = dedupe_tags(it["caption"])
         it["id"] = f"{date.isoformat()}-{it['platform']}-{it['slot']:02d}-{it['discipline']}"
         it["date"] = date.isoformat()
         it["time"] = GOLDEN[date.weekday()][it["platform"]]
+        it["series_n"] = day
+        it["series"] = (f"CA TRỰC #{day}" if it["format"] == "case" else f"THỬ THÁCH #{day}" if it["format"] in ("quiz", "pronounce")
+                        else f"3 TỪ/NGÀY #{day}")
+        it["next"] = tomorrow.get(it["platform"])
         items.append(it)
     items.sort(key=lambda x: (x["time"], x["platform"]))
     return {"date": date.isoformat(), "timezone": "Asia/Ho_Chi_Minh", "phase": "quality: 12 videos, half clinical cases",
@@ -404,38 +414,81 @@ def wrap(draw, text, fnt, maxw):
     return lines
 
 
+THEMES = ("gradient", "night", "monitor", "bokeh")  # rotated daily so the feed never shows the same look twice in a row
+HOOK_LINES = {  # (on-screen Vietnamese, spoken English) — rotated by day; no invented statistics
+    "case": [("Bạn là bác sĩ trực.\nChẩn đoán trong 5 giây?", "You're the doctor on call. Five seconds. What's your diagnosis?"),
+             ("Nghe bệnh nhân nói.\nĐoán bệnh trong 5 giây!", "Listen to the patient. Can you name it in five seconds?"),
+             ("Ca này bạn có\nbắt được không?", "Would you catch this one?"),
+             ("Có 1 đáp án bẫy.\nĐừng vội chọn!", "One of these answers is a trap. Choose carefully.")],
+    "quiz": [("Chỉ 1 từ đúng.\nBạn có 5 giây.", "Only one word is right. You have five seconds."),
+             ("Câu này dễ nhầm.\nThử đi!", "This one is easy to mix up. Try it."),
+             ("Đừng chọn theo\ncảm giác 👀", "Don't trust your first guess."),
+             ("Sinh viên {vi}\nchọn câu nào?", "Which one would you choose?")],
+    "three_terms": [("3 từ {en}\nbạn sẽ gặp ở bệnh viện", "Three words you will hear on the ward."),
+                    ("Biết cả 3 từ này?\nThử xem!", "Do you know all three?"),
+                    ("Thử đọc to\ncả 3 từ này", "Say these three words out loud with me.")],
+}
+
+
 class Canvas:
-    def __init__(self, cid):
+    def __init__(self, cid, theme="gradient", series=""):
         from PIL import Image, ImageDraw
         top, bot, acc = COLOR[cid]
         a, b = hexrgb(top), hexrgb(bot)
-        self.img = Image.new("RGB", (W, H))
-        px = self.img.load()
-        for y in range(H):
-            f = y / (H - 1)
-            c = tuple(int(a[i] * (1 - f) + b[i] * f) for i in range(3))
-            for x in range(W):
-                px[x, y] = c
-        self.d = ImageDraw.Draw(self.img)
         self.acc = hexrgb(acc)
-        self.cid = cid
+        self.cid, self.series = cid, series
+        if theme == "gradient":
+            self.img = Image.linear_gradient("L").resize((W, H))
+            self.img = Image.merge("RGB", [self.img.point(lambda f, i=i: int(a[i] + (b[i] - a[i]) * f / 255)) for i in range(3)])
+        else:
+            base = {"night": (11, 14, 24), "monitor": (6, 18, 14), "bokeh": tuple(int(x * 0.55) for x in b)}[theme]
+            self.img = Image.new("RGB", (W, H), base)
+        self.d = ImageDraw.Draw(self.img)
+        if theme == "night":  # accent bars in two corners
+            for k in range(4):
+                o = 60 * k
+                self.d.polygon([(W - 380 + o, 0), (W - 320 + o, 0), (W + 60 + o, 380), (W + o, 380)], fill=tuple(int(x * 0.35) for x in self.acc))
+                self.d.polygon([(-60 + o, H - 380), (o, H - 380), (380 + o, H), (320 + o, H)], fill=tuple(int(x * 0.25) for x in self.acc))
+        elif theme == "monitor":  # ICU monitor grid and an ECG trace near the bottom
+            g = (14, 40, 30)
+            for x in range(0, W, 60):
+                self.d.line([(x, 0), (x, H)], fill=g, width=1)
+            for y in range(0, H, 60):
+                self.d.line([(0, y), (W, y)], fill=g, width=1)
+            pts, x, y0 = [], 0, 1560
+            while x < W:
+                pts += [(x, y0), (x + 40, y0), (x + 55, y0 - 25), (x + 70, y0), (x + 90, y0), (x + 100, y0 + 30),
+                        (x + 112, y0 - 140), (x + 124, y0 + 50), (x + 136, y0), (x + 180, y0), (x + 205, y0 - 40), (x + 240, y0)]
+                x += 240
+            self.d.line(pts, fill=(60, 255, 140), width=5)
+        elif theme == "bokeh":  # soft accent circles
+            import random
+            rnd = random.Random(cid)
+            for _ in range(7):
+                r = rnd.randint(40, 120); x = rnd.randint(-30, W + 30); y = rnd.choice([rnd.randint(320, 420), rnd.randint(1620, H - 60)])
+                col = tuple(int(c * 0.16 + bb * 0.84) for c, bb in zip(self.acc, base))
+                self.d.ellipse((x - r, y - r, x + r, y + r), fill=col)
 
     def header(self):
-        vi, en, _, _ = LABEL[self.cid]
-        f = font("black", 52)
-        gw = self.d.textlength("GE4u", font=f)
-        self.d.rounded_rectangle((70, 150, 70 + gw + 52, 234), 20, fill=self.acc)
-        self.d.text((96, 160), "GE4u", font=f, fill=(10, 10, 20))
-        sub = font("semi", 42)
-        self.d.text((70 + gw + 84, 168), clean(f"{vi} · {en}"), font=sub, fill=(235, 235, 245))
+        """Series badge (episode number) on the left, GE4u on the right: viewers see a numbered series, not a one-off."""
+        f = font("black", 46)
+        txt = clean(self.series or LABEL[self.cid][1])
+        tw = self.d.textlength(txt, font=f)
+        self.d.rounded_rectangle((70, 150, 70 + tw + 48, 228), 18, fill=self.acc)
+        self.d.text((94, 162), txt, font=f, fill=(10, 10, 20))
+        g = font("black", 44)
+        gw = self.d.textlength("GE4u", font=g)
+        self.d.text((W - 80 - gw, 164), "GE4u", font=g, fill=(255, 255, 255))
 
     def block(self, text, y, size, weight="black", color=(255, 255, 255), maxw=920, spacing=1.18, center=True):
         f = font(weight, size)
-        for line in wrap(self.d, text, f, maxw):
-            w = self.d.textlength(line, font=f)
-            x = (W - w) / 2 if center else 80
-            self.d.text((x, y), line, font=f, fill=color)
-            y += int(size * spacing)
+        for para in str(text).split("\n"):
+            for line in wrap(self.d, para, f, maxw):
+                w = self.d.textlength(line, font=f)
+                x = (W - w) / 2 if center else 80
+                self.d.text((x + 3, y + 4), line, font=f, fill=(0, 0, 0))  # drop shadow keeps text readable on any theme
+                self.d.text((x, y), line, font=f, fill=color)
+                y += int(size * spacing)
         return y
 
     def pill(self, text, y, size=60, fill=None, fg=(10, 10, 20)):
@@ -449,88 +502,123 @@ class Canvas:
         self.d.text((x, y), text, font=f, fill=fg)
         return y + size + 60
 
+    def timer(self, frac, y=1380):
+        """A draining bar under the options during the countdown."""
+        self.d.rounded_rectangle((140, y, W - 140, y + 26), 13, fill=(60, 60, 75))
+        if frac > 0:
+            self.d.rounded_rectangle((140, y, 140 + int((W - 280) * frac), y + 26), 13, fill=self.acc)
+
     def save(self, path):
         self.img.save(path)
 
 
+def _options(c, opts, reveal=None, shown=3, y=760, size0=60):
+    """Answer boxes; `shown` lets them pop in one by one, `reveal` is the correct letter."""
+    for i, o in enumerate(opts[:shown]):
+        L = "ABC"[i]
+        hit = reveal == L
+        fill = c.acc if hit else ((55, 55, 70) if reveal else (255, 255, 255))
+        fg = (10, 10, 20) if not reveal or hit else (170, 170, 185)
+        size = size0
+        f = font("bold", size)
+        lines = wrap(c.d, f"{L}   {o}", f, W - 300)
+        while len(lines) > 2 and size > 40:
+            size -= 6; f = font("bold", size); lines = wrap(c.d, f"{L}   {o}", f, W - 300)
+        lead = int(size * 1.18)
+        hgt = 70 + lead * len(lines)
+        c.d.rounded_rectangle((90, y, W - 90, y + hgt), 36, fill=fill)
+        if hit:
+            c.d.rounded_rectangle((84, y - 6, W - 84, y + hgt + 6), 40, outline=(255, 255, 255), width=6)
+        yy = y + 35
+        for ln in lines:
+            c.d.text((140, yy), ln, font=f, fill=fg); yy += lead
+        y += hgt + 28
+    return y
+
+
+def _countdown(sc, draw_base, n=5):
+    for k in range(n, 0, -1):
+        sc.append(dict(min=0.75, sfx=f"tick:{520 + (n - k) * 90}", motion="in", draw=lambda c, k=k: (
+            draw_base(c), c.block(str(k), 1440, 150, color=c.acc), c.timer(k / n, 1660))))
+
+
+def _ending(sc, item, extra=None):
+    """Open loop for tomorrow: the next episode is named, with its time, so people come back."""
+    nx = item.get("next") or {}
+
+    def draw(c):
+        c.header()
+        y = c.block("Bạn chọn đúng không?", 400, 80)
+        y = c.block("Comment đáp án của bạn 👇", y + 20, 54, "semi", color=c.acc)
+        if nx:
+            y = c.block("NGÀY MAI " + nx["time"], y + 140, 64, "bold", color=c.acc)
+            y = c.block(nx["topic"], y + 10, 74)
+            c.block("Follow để không lỡ tập sau", y + 40, 54, "semi")
+        else:
+            c.block("Follow GE4u · mỗi ngày 1 tập", y + 140, 64, "bold")
+        if extra:
+            extra(c)
+    sc.append(dict(min=3.0, sfx="whoosh", motion="in", draw=draw))
+
+
 def scenes_for(item):
-    """Return scenes: dict(draw=callable(canvas), say=str|None, min=seconds, beep=bool).
-    Text stays inside y 300-1450 (clear of platform UI at top and bottom)."""
-    sc = []
-    t = item["terms"]
-    fmt = item["format"]
-    if fmt == "pronounce":
-        x = t[0]
-        sc.append(dict(min=2.2, say=None, draw=lambda c: (c.header(), c.block(item["hook"], 520, 116),
-                                                          c.pill(x["term"], 1060, 120))))
-        for n in ["3", "2", "1"]:
-            sc.append(dict(min=0.8, say=None, beep=True, draw=lambda c, n=n: (
-                c.header(), c.block("Thử đọc trước...", 440, 64, "semi"), c.pill(x["term"], 600, 120),
-                c.block(n, 880, 380, color=c.acc))))
-        sc.append(dict(min=2.0, say=f"{x['term']}. ... {x['term']}.", draw=lambda c: (
-            c.header(), c.block("Nghe và đọc theo", 480, 64, "semi"), c.pill(x["term"], 640, 120),
-            c.block(x["ipa"], 900, 84, "ipa", color=c.acc))))
-        sc.append(dict(min=2.5, say=x["definition"], draw=lambda c: (
-            c.header(), c.block(x["term"], 420, 96), c.block(x["ipa"], 560, 64, "ipa", color=c.acc),
-            c.block("= " + x["meaning"], 740, 96, "bold", color=c.acc), c.block(x["definition"], 1000, 66, "semi"))))
-        sc.append(dict(min=2.5, say=x["example"], draw=lambda c: (
-            c.header(), c.block("Ví dụ · Example", 560, 60, "semi", color=c.acc),
-            c.block(f"“{x['example']}”", 700, 84, "bold"))))
-        sc.append(dict(min=2.0, say=x["term"], draw=lambda c: (
-            c.header(), c.block("Đến lượt bạn đọc!", 560, 80, "bold"), c.pill(x["term"], 780, 120),
-            c.block("Follow GE4u", 1130, 64, "bold", color=c.acc), c.block("1 từ chuyên ngành mỗi ngày", 1220, 52, "semi"))))
-    elif fmt == "quiz":
-        q = item["quiz"]
-        def opts(c, reveal=False, y=820):
-            for i, o in enumerate(q["options"]):
-                L = "ABC"[i]
-                good = reveal and L == q["answer"]
-                fill = c.acc if good else ((70, 70, 85) if reveal else (255, 255, 255))
-                fg = (10, 10, 20) if not reveal or good else (190, 190, 200)
-                c.d.rounded_rectangle((90, y, W - 90, y + 170), 36, fill=fill)
-                size = 70
-                f = font("bold", size)
-                txt = f"{L}   {o}"
-                while c.d.textlength(txt, font=f) > W - 280 and size > 40:
-                    size -= 4; f = font("bold", size)
-                c.d.text((150, y + (170 - size) / 2 - 6), txt, font=f, fill=fg)
-                y += 205
-        sc.append(dict(min=2.0, say=None, draw=lambda c: (c.header(), c.block(item["hook"], 640, 120))))
-        sc.append(dict(min=3.0, say=q["question"], draw=lambda c: (
-            c.header(), c.block("Thuật ngữ nào có nghĩa là:", 330, 54, "semi", color=c.acc),
-            c.block(q["question"], 420, 70, "bold"), opts(c))))
-        for n in ["3", "2", "1"]:
-            sc.append(dict(min=0.8, say=None, beep=True, draw=lambda c, n=n: (
-                c.header(), c.block(n, 300, 200, color=c.acc), c.block(q["question"], 540, 56, "bold"), opts(c))))
-        x = item["terms"][0]
-        sc.append(dict(min=2.5, say=f"The answer is {q['answer']}. {x['term']}.", draw=lambda c: (
-            c.header(), c.block(f"Đáp án: {q['answer']}", 360, 110, color=c.acc), c.block(q["question"], 530, 56, "semi"),
-            opts(c, True))))
-        sc.append(dict(min=2.5, say=x["example"], draw=lambda c: (
-            c.header(), c.pill(x["term"], 420, 110), c.block(x["ipa"], 620, 70, "ipa", color=c.acc),
-            c.block("= " + x["meaning"], 760, 90, "bold"), c.block(f"“{x['example']}”", 1000, 64, "semi"),
-            c.block("Bạn chọn đúng không? Comment A/B/C", 1330, 50, "semi", color=c.acc))))
-    else:
-        sc.append(dict(min=2.0, say=None, draw=lambda c: (c.header(), c.block(item["hook"], 560, 120),
-                                                          c.block("1 · 2 · 3", 1100, 110, color=c.acc))))
-        for i, x in enumerate(t):
-            sc.append(dict(min=2.0, say=f"{x['term']}. {x['term']}.", draw=lambda c, i=i, x=x: (
-                c.header(), c.block(f"{i + 1}/3", 420, 80, "bold", color=c.acc), c.pill(x["term"], 600, 116),
-                c.block(x["ipa"], 860, 80, "ipa", color=c.acc), c.block("= " + x["meaning"], 1020, 92, "bold"))))
-            sc.append(dict(min=2.0, say=x["definition"], draw=lambda c, i=i, x=x: (
-                c.header(), c.block(f"{i + 1}/3 · {x['term']}", 440, 72, "bold", color=c.acc),
-                c.block("= " + x["meaning"], 580, 84, "bold"), c.block(x["definition"], 820, 72, "semi"))))
-        sc.append(dict(min=2.0, say=None, draw=lambda c: (
-            c.header(), c.block("Bạn biết mấy từ?", 600, 116), c.block("Comment 0 – 3", 900, 90, "bold", color=c.acc),
-            c.block("Subscribe để học miễn phí mỗi ngày", 1120, 56, "semi"))))
+    """Scenes: dict(draw, say, voice, min, sfx, motion). The first second shows the content itself (not a title card),
+    options pop in, a 5-second countdown with a draining bar builds tension, the answer lands with a sound and a punch-in,
+    and the last card names tomorrow's episode. Text stays inside y 300-1700."""
+    fmt, t = item["format"], item["terms"]
+    day = item.get("series_n", 0)
     if fmt == "case":
         return case_scenes(item)
-    if item.get("cta"):
-        sc[-1] = dict(min=2.6, say=None, draw=lambda c: (
-            c.header(), c.block("Muốn học trọn bộ?", 560, 96),
-            c.block(f"{item['discipline_en']} Learning Pack", 740, 70, "bold", color=c.acc),
-            c.block("PDF in được · bài tập · đáp án", 960, 56, "semi"),
-            c.pill("Link ở bio GE4u", 1140, 80)))
+    vi, en = item["discipline_vi"], item["discipline_en"]
+    sc = []
+    if fmt == "quiz":
+        q = item["quiz"]
+        hv, he = HOOK_LINES["quiz"][day % len(HOOK_LINES["quiz"])]
+        hv = hv.format(vi=vi, en=en)
+        sc.append(dict(min=1.6, say=he, motion="punch", sfx="whoosh", draw=lambda c: (
+            c.header(), c.block(f"“{q['question']}”", c.block(hv, 380, 92, color=c.acc) + 80, 76, "bold"))))
+        base = lambda c, shown=3: (c.header(), c.block("Từ nào có nghĩa là:", 330, 50, "semi", color=c.acc),
+                                   c.block(q["question"], 410, 62, "bold"), _options(c, q["options"], shown=shown, y=740))
+        for k in (1, 2, 3):
+            sc.append(dict(min=0.45 if k < 3 else 0.9, sfx="pop", say=None if k < 3 else q["question"], draw=lambda c, k=k: base(c, k)))
+        _countdown(sc, base)
+        sc.append(dict(min=0.8, sfx="riser", motion="in", draw=lambda c: (c.header(), c.block("Đáp án là...", 820, 120, color=c.acc))))
+        x = t[0]
+        sc.append(dict(min=2.2, sfx="ding", motion="punch", say=f"{x['term']}.", draw=lambda c: (
+            c.header(), c.block(f"Đáp án: {q['answer']}", 330, 100, color=c.acc), _options(c, q["options"], q["answer"], y=600))))
+        sc.append(dict(min=2.4, motion="in", say=x["example"], draw=lambda c: (
+            c.header(), c.pill(x["term"], 420, 110), c.block(x["ipa"], 620, 70, "ipa", color=c.acc),
+            c.block("= " + x["meaning"], 760, 90, "bold"), c.block(f"“{x['example']}”", 1000, 62, "semi"))))
+        _ending(sc, item)
+    elif fmt == "pronounce":
+        x = t[0]
+        hv = "Nhiều người đọc sai từ này 👀"
+        sc.append(dict(min=1.6, say="How do you say this word?", motion="punch", sfx="whoosh", draw=lambda c: (
+            c.header(), c.block(hv, 420, 84, color=c.acc), c.pill(x["term"], 760, 120))))
+        _countdown(sc, lambda c: (c.header(), c.block("Thử đọc trước...", 440, 64, "semi"), c.pill(x["term"], 620, 120)), n=3)
+        sc.append(dict(min=2.0, sfx="ding", motion="punch", say=f"{x['term']}. ... {x['term']}.", draw=lambda c: (
+            c.header(), c.block("Nghe và đọc theo", 480, 64, "semi"), c.pill(x["term"], 640, 120),
+            c.block(x["ipa"], 900, 84, "ipa", color=c.acc))))
+        sc.append(dict(min=2.4, motion="in", say=x["definition"], draw=lambda c: (
+            c.header(), c.block(x["term"], 420, 96), c.block(x["ipa"], 560, 64, "ipa", color=c.acc),
+            c.block("= " + x["meaning"], 740, 96, "bold", color=c.acc), c.block(x["definition"], 1000, 64, "semi"))))
+        _ending(sc, item)
+    else:  # three_terms: start on the first word right away
+        hv, he = HOOK_LINES["three_terms"][day % len(HOOK_LINES["three_terms"])]
+        hv = hv.format(vi=vi, en=en)
+        sc.append(dict(min=1.5, say=he, motion="punch", sfx="whoosh", draw=lambda c: (
+            c.header(), c.block("  ·  ".join(x["term"] for x in t), c.block(hv, 420, 88, color=c.acc) + 100, 60, "bold"))))
+        for i, x in enumerate(t):
+            sc.append(dict(min=1.8, sfx="pop", motion="in", say=f"{x['term']}. {x['term']}.", draw=lambda c, i=i, x=x: (
+                c.header(), c.block(f"{i + 1}/3", 420, 80, "bold", color=c.acc), c.pill(x["term"], 600, 116),
+                c.block(x["ipa"], 860, 80, "ipa", color=c.acc), c.block("= " + x["meaning"], 1020, 92, "bold"))))
+            sc.append(dict(min=1.8, motion="out", say=x["definition"], draw=lambda c, i=i, x=x: (
+                c.header(), c.block(f"{i + 1}/3 · {x['term']}", 440, 72, "bold", color=c.acc),
+                c.block("= " + x["meaning"], 580, 84, "bold"), c.block(x["definition"], 820, 70, "semi"))))
+        _ending(sc, item)
+    if item.get("cta"):  # soft product CTA rides on the last card instead of replacing it
+        last = sc[-1]["draw"]
+        sc[-1] = dict(sc[-1], min=3.2, draw=lambda c: (last(c), c.pill("Bộ học liệu " + en + ": link ở bio", 1400, 52)))
     return sc
 
 
@@ -544,57 +632,38 @@ def _sex(who):
 
 def case_scenes(item):
     c = item["case"]
+    day = item.get("series_n", 0)
     opts, ans = c["options"], c["answer"]
     good = next(o for o in opts if o["ok"])
     pv = PATIENT_VOICE[_sex(c["who"])]
-    def boxes(cv, reveal=False, y=760):
-        from PIL import ImageFont  # noqa: F401  (fonts come from font())
-        for i, o in enumerate(opts):
-            L = "ABC"[i]
-            hit = reveal and o["ok"]
-            fill = cv.acc if hit else ((70, 70, 85) if reveal else (255, 255, 255))
-            fg = (10, 10, 20) if not reveal or hit else (190, 190, 200)
-            size = 56
-            f = font("bold", size)
-            lines = wrap(cv.d, f"{L}  {o['vi']}", f, W - 300)
-            while len(lines) > 2 and size > 42:
-                size -= 6; f = font("bold", size); lines = wrap(cv.d, f"{L}  {o['vi']}", f, W - 300)
-            lead = int(size * 1.18)
-            hgt = 70 + lead * len(lines)
-            cv.d.rounded_rectangle((90, y, W - 90, y + hgt), 36, fill=fill)
-            yy = y + 35
-            for ln in lines:
-                cv.d.text((140, yy), ln, font=f, fill=fg); yy += lead
-            y += hgt + 30
-        return y
+    hv, he = HOOK_LINES["case"][day % len(HOOK_LINES["case"])]
     vit = c.get("vit") or {}
     vtxt = " · ".join(x for x in [f"Mạch {vit['hr']}" if vit.get("hr") else "", f"HA {vit['bp']}" if vit.get("bp") else "",
                                   f"SpO₂ {vit['sp']}%" if vit.get("sp") else "", f"{vit['t']}°C" if vit.get("t") else ""] if x)
-    sc = [dict(min=2.2, say=None, draw=lambda cv: (cv.header(), cv.block("Bạn là bác sĩ trực", 430, 70, "semi", color=cv.acc),
-                                                     cv.block(f"{c['who']} vào khoa {c['dept_vi']}", 560, 84),
-                                                     cv.block(c["cc"], 820, 62, "semi"))),
-          dict(min=2.5, say=c["says"], voice=pv, draw=lambda cv: (
-              cv.header(), cv.block("Bệnh nhân nói:", 400, 60, "semi", color=cv.acc),
-              cv.block(f"“{c['says']}”", 520, 74, "bold"),
-              cv.block(vtxt, 1250, 52, "semi", color=cv.acc) if vtxt else None)),
-          dict(min=3.2, say=None, draw=lambda cv: (
-              cv.header(), cv.block("Hỏi bệnh, khám, xét nghiệm xong.", 380, 54, "semi"),
-              cv.block("Chẩn đoán đúng là gì?", 470, 76), boxes(cv)))]
-    for n in ["3", "2", "1"]:
-        sc.append(dict(min=0.8, say=None, beep=True, draw=lambda cv, n=n: (
-            cv.header(), cv.block(n, 330, 200, color=cv.acc), boxes(cv))))
-    sc.append(dict(min=2.6, say=None, draw=lambda cv: (cv.header(), cv.block(f"Đáp án: {ans}", 360, 110, color=cv.acc),
-                                                       boxes(cv, True))))
+    labels = [o["vi"] for o in opts]
+    # 1) the patient speaks in the very first frame: the hook is the case itself
+    sc = [dict(min=2.0, say=c["says"], voice=pv, motion="punch", sfx="whoosh", draw=lambda cv: (
+              cv.header(), cv.block(hv, 330, 64, "black", color=cv.acc),
+              cv.block(f"“{c['says']}”", 560, 70, "bold"),
+              cv.block(f"{c['who']} · {c['dept_vi']}", 1300, 50, "semi", color=cv.acc))),
+          dict(min=1.8, motion="in", draw=lambda cv: (
+              cv.header(), cv.block(c["cc"], 420, 70), cv.block(vtxt, 760, 56, "bold", color=cv.acc) if vtxt else None,
+              cv.block("Hỏi bệnh, khám, xét nghiệm xong.\nChẩn đoán của bạn?", 960, 56, "semi")))]
+    base = lambda cv, shown=3: (cv.header(), cv.block("Chẩn đoán đúng là gì?", 400, 74), _options(cv, labels, shown=shown, y=620, size0=56))
+    for k in (1, 2, 3):
+        sc.append(dict(min=0.45 if k < 3 else 0.7, sfx="pop", draw=lambda cv, k=k: base(cv, k)))
+    _countdown(sc, base)
+    sc.append(dict(min=0.8, sfx="riser", motion="in", draw=lambda cv: (cv.header(), cv.block("Đáp án là...", 820, 120, color=cv.acc))))
+    sc.append(dict(min=2.2, sfx="ding", motion="punch", draw=lambda cv: (
+        cv.header(), cv.block(f"Đáp án: {ans}", 330, 100, color=cv.acc), _options(cv, labels, ans, y=560, size0=56))))
     whys = [o for o in opts if not o["ok"] and o["why"]]
     if whys:
-        sc.append(dict(min=3.2, say=None, draw=lambda cv: (cv.header(), cv.block("Vì sao không phải:", 380, 62, "bold", color=cv.acc),
+        sc.append(dict(min=2.6, motion="out", draw=lambda cv: (cv.header(), cv.block("Vì sao không phải:", 380, 62, "bold", color=cv.acc),
                        [cv.block(f"{o['vi']}: {o['why']}", 520 + 330 * i, 50, "semi") for i, o in enumerate(whys[:2])])))
-    sc.append(dict(min=2.5, say=good["en"], draw=lambda cv: (
+    sc.append(dict(min=2.4, motion="in", say=good["en"], draw=lambda cv: (
         cv.header(), cv.block("Bác sĩ nói với bệnh nhân:", 420, 60, "semi", color=cv.acc),
-        cv.block(f"“{good['en']}”", 560, 74, "bold"))))
-    sc.append(dict(min=2.6, say=None, draw=lambda cv: (
-        cv.header(), cv.block("Chơi trọn ca này", 560, 96), cv.block("GE4u English Ward", 720, 80, "bold", color=cv.acc),
-        cv.block("Game tiếng Anh y khoa · chơi thử miễn phí", 900, 52, "semi"), cv.pill("Link ở bio GE4u", 1100, 80))))
+        cv.block(f"“{good['en']}”", 560, 72, "bold"))))
+    _ending(sc, item, extra=lambda cv: cv.pill("Chơi trọn ca: link ở bio", 1400, 56))
     return sc
 
 
@@ -616,13 +685,37 @@ def tts(text, sid, out):
         return w.getnframes() / w.getframerate()
 
 
+def sfx_wav(kind, out):
+    """Short sound effects made with ffmpeg only (no downloaded or licensed audio)."""
+    if kind.startswith("tick"):
+        f = int(kind.split(":")[1]) if ":" in kind else 880
+        src, af = f"sine=frequency={f}:duration=0.08", "volume=0.35,afade=t=out:st=0.04:d=0.04"
+    elif kind == "pop":
+        src, af = "sine=frequency=1250:duration=0.06", "volume=0.3,afade=t=out:st=0.02:d=0.04"
+    elif kind == "whoosh":
+        src, af = "anoisesrc=color=pink:duration=0.4:amplitude=0.5", "bandpass=f=1800:width_type=o:w=2,afade=t=in:d=0.15,afade=t=out:st=0.2:d=0.2,volume=0.5"
+    elif kind == "riser":
+        src, af = "sine=frequency=300:duration=0.75", "vibrato=f=12:d=0.3,afade=t=in:d=0.6,volume=0.25"
+    else:  # ding: two bright partials
+        run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "sine=frequency=1318:duration=0.6", "-f", "lavfi", "-i",
+             "sine=frequency=1976:duration=0.6", "-filter_complex", "amix=inputs=2,afade=t=out:st=0.1:d=0.5,volume=0.6",
+             "-ar", "24000", "-ac", "1", str(out)])
+        return
+    run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", src, "-af", af, "-ar", "24000", "-ac", "1", str(out)])
+
+
+ZOOM = {  # zoompan expressions per motion style; `on` = output frame, N = frames in the scene
+    "in": "1+0.06*on/{N}", "out": "1.06-0.06*on/{N}", "punch": "if(lt(on,7),1.14-0.02*on,1)", None: "1+0.03*on/{N}"}
+
+
 def render_item(item, outdir, work):
     outdir, work = Path(outdir).resolve(), Path(work).resolve()
     work.mkdir(parents=True, exist_ok=True)
     scenes = scenes_for(item)
+    theme = item.get("theme") or THEMES[item.get("series_n", 0) % len(THEMES)]
     parts, audio_parts, total = [], [], 0.0
     for i, s in enumerate(scenes):
-        c = Canvas(item["discipline"])
+        c = Canvas(item["discipline"], theme, item.get("series", ""))
         s["draw"](c)
         png = work / f"s{i}.png"
         c.save(png)
@@ -630,26 +723,29 @@ def render_item(item, outdir, work):
         wav = None
         if s.get("say"):
             wav = work / f"s{i}.wav"
-            dur = max(dur, tts(s["say"], s.get("voice", item["voice"]), wav) + 0.45)
+            dur = max(dur, tts(s["say"], s.get("voice", item["voice"]), wav) + 0.35)
         dur = round(dur * FPS) / FPS
+        nfr = int(round(dur * FPS))
+        z = ZOOM.get(s.get("motion"), ZOOM[None]).format(N=max(nfr, 1))
         seg = work / f"s{i}.mp4"
-        tmp = work / f"s{i}.tmp.mp4"
-        run(["ffmpeg", "-y", "-v", "error", "-framerate", str(FPS), "-i", str(png), "-vf",
-             f"format=yuv420p,loop=-1:1,trim=duration={dur:.3f}", "-c:v", "libx264", "-preset", "veryfast",
-             "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS), str(tmp)])
-        tmp.rename(seg)
+        run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-framerate", str(FPS), "-t", f"{dur:.3f}", "-i", str(png), "-vf",
+             f"scale={W * 3 // 2}:{H * 3 // 2},zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},format=yuv420p",
+             "-frames:v", str(nfr), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", str(seg)])
         parts.append(seg)
-        # audio for this scene: speech (if any) padded with silence, or a tick for countdown
+        # scene audio: speech (if any) over a short sound effect, padded to the scene length
         aseg = work / f"a{i}.wav"
-        if wav:
-            run(["ffmpeg", "-y", "-v", "error", "-i", str(wav), "-af", f"adelay=150|150,apad=whole_dur={dur:.3f}",
-                 "-ar", "24000", "-ac", "1", str(aseg)])
-        elif s.get("beep"):
-            run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "sine=frequency=880:duration=0.12",
-                 "-af", f"volume=0.25,apad=whole_dur={dur:.3f}", "-ar", "24000", "-ac", "1", str(aseg)])
+        ins, labels = [], []
+        if s.get("sfx"):
+            fx = work / f"fx{i}.wav"; sfx_wav(s["sfx"], fx); ins += ["-i", str(fx)]; labels.append("fx")
+        if wav:  # speech always comes last so it can be delayed a little after the sound effect
+            ins += ["-i", str(wav)]; labels.append("speech")
+        if not ins:
+            run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", f"{dur:.3f}", str(aseg)])
         else:
-            run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", f"anullsrc=r=24000:cl=mono",
-                 "-t", f"{dur:.3f}", str(aseg)])
+            n = len(labels)
+            chain = "".join(f"[{k}:a]aresample=24000{',adelay=150|150' if (wav and k == n - 1) else ''}[x{k}];" for k in range(n))
+            mix = "".join(f"[x{k}]" for k in range(n)) + (f"amix=inputs={n}:normalize=0," if n > 1 else "") + f"apad=whole_dur={dur:.3f},atrim=0:{dur:.3f}"
+            run(["ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", chain + mix, "-ar", "24000", "-ac", "1", str(aseg)])
         audio_parts.append(aseg)
         total += dur
     lst = work / "v.txt"
@@ -662,7 +758,7 @@ def render_item(item, outdir, work):
     run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(alst), "-c", "copy", str(voice)])
     final = outdir / f"{item['id']}.mp4"
     tmp = outdir / f"{item['id']}.tmp.mp4"
-    # progress bar across the bottom keeps motion on screen; placed above platform UI safe zone
+    # progress bar across the top keeps motion on screen; placed below the platform UI safe zone
     acc = COLOR[item["discipline"]][2].lstrip("#")
     run(["ffmpeg", "-y", "-v", "error", "-i", str(silent), "-i", str(voice), "-f", "lavfi", "-i",
          f"color=c=0x{acc}:s={W}x12:r={FPS}",
@@ -675,6 +771,7 @@ def render_item(item, outdir, work):
     item["duration_s"] = round(total, 2)
     shutil.rmtree(work, ignore_errors=True)
     return final
+
 
 
 def main():
