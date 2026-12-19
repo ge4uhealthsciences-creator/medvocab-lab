@@ -44,7 +44,7 @@
       "id": "2026-12-22-youtube-00-public-health",
       "date": "2026-12-22",
       "file": "2026-12-22-youtube-00-public-health.mp4",
-      "duration_s": 24.1
+      "duration_s": 24.13
     },
     {
       "discipline": "social-work",
@@ -146,12 +146,15 @@
   ],
   "threads": [
     {
-      "id": "2026-12-22-threads-00-social-work",
+      "id": "2026-12-22-threads-00-medical",
       "time": "09:45",
-      "discipline": "social-work",
-      "format": "quiz",
-      "topic": "tienganh",
-      "text": "🤝 Social Work English quiz: \"A structured review of possible harm.\"\nA) advocacy  B) safeguarding  C) risk assessment\n\nComment A, B hoặc C trước khi xem đáp án 👇\n\n#tienganh"
+      "discipline": "medical",
+      "format": "case",
+      "topic": "medstudent",
+      "text": "Ca trực hôm nay 🚑 Ms. Hang, 46 vào khoa Cấp cứu:\n\"I suddenly got the worst headache of my life. It felt like someone hit me on the head.\"\n(Đau đầu dữ dội đột ngột \"như bị đánh vào đầu\", nôn)\n\nNếu bạn là bác sĩ trực, bạn nghĩ đến gì đầu tiên?\nA) Đau nửa đầu (migraine)\nB) Đau đầu do căng thẳng\nC) Xuất huyết dưới nhện\n\nTrả lời A, B hay C ở dưới nhé. 3 tiếng nữa mình đăng đáp án + giải thích trong reply ⏳\n\n#medstudent",
+      "file": "2026-12-22-tiktok-00-medical.mp4",
+      "reply": "✅ Đáp án: C) Xuất huyết dưới nhện\nBác sĩ nói với bệnh nhân: \"The scan shows bleeding around the brain, called a subarachnoid haemorrhage. It's often caused by a weak, bulging blood vessel.\"\n• Không phải Đau nửa đầu (migraine): Đau đỉnh điểm trong vài giây, lần đầu, cứng gáy và CT có máu → không phải migraine.\n• Không phải Đau đầu do căng thẳng: Đau đầu căng thẳng không khởi phát kiểu sét đánh và không có máu trên CT.\n\n🎮 Tự hỏi bệnh, khám và chẩn đoán ca này bằng tiếng Anh (mi",
+      "reply_after_min": 180
     }
   ]
 }
