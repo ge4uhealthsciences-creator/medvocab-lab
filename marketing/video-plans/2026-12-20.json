@@ -123,12 +123,15 @@
   ],
   "threads": [
     {
-      "id": "2026-12-20-threads-00-nutrition",
+      "id": "2026-12-20-threads-00-nursing",
       "time": "10:15",
-      "discipline": "nutrition",
+      "discipline": "nursing",
       "format": "quiz",
-      "topic": "tienganh",
-      "text": "🥗 Nutrition English quiz: \"A nutrient that provides energy.\"\nA) macronutrient  B) carbohydrate  C) balanced diet\n\nComment A, B hoặc C trước khi xem đáp án 👇\n\n#tienganh"
+      "topic": "nursing",
+      "text": "Thử nhanh cho dân Điều dưỡng 👀\n\"Separating a patient to prevent spread of infection.\" là từ nào?\nA) wound dressing\nB) isolation\nC) vital signs\n\nComment đáp án trước khi xem reply nhé. Đáp án + cách đọc mình để ở reply sau 3 tiếng ⏳\n\n#nursing",
+      "file": "2026-12-20-instagram-00-nursing.mp4",
+      "reply": "✅ Đáp án: B) isolation /ˌaɪsəˈleɪʃən/ = cách ly\nVí dụ: He is in isolation for a respiratory infection.\n\nBạn đúng không? Follow GE4u để mỗi ngày có 1 câu Nursing English như này.",
+      "reply_after_min": 180
     }
   ]
 }
