@@ -106,7 +106,7 @@
       "id": "2026-12-21-instagram-00-midwifery",
       "date": "2026-12-21",
       "file": "2026-12-21-instagram-00-midwifery.mp4",
-      "duration_s": 30.4
+      "duration_s": 30.43
     },
     {
       "discipline": "dentistry",
@@ -169,12 +169,15 @@
   ],
   "threads": [
     {
-      "id": "2026-12-21-threads-00-traditional-medicine",
+      "id": "2026-12-21-threads-00-midwifery",
       "time": "11:45",
-      "discipline": "traditional-medicine",
-      "format": "three_terms",
-      "topic": "tienganh",
-      "text": "• tongue diagnosis /ˈtʌŋ daɪəɡˌnəʊsɪs/ = xem lưỡi\n• yin and yang /ˌjɪn ən ˈjæŋ/ = âm dương\n• qi /tʃiː/ = khí\n\nBạn đã biết mấy từ? Comment số 0–3 👇 Follow GE4u để học Traditional Medicine English miễn phí mỗi ngày.\n\n#tienganh"
+      "discipline": "midwifery",
+      "format": "case",
+      "topic": "midwifery",
+      "text": "Ca trực hôm nay 🚑 Ms. Hoa, 41 vào khoa Sản:\n\"My periods have become really heavy over the last six months. I have to change my pad every hour, and I feel tired all the time.\"\n\nNếu bạn là bác sĩ trực, bạn nghĩ đến gì đầu tiên?\nA) Suy giáp\nB) Rối loạn đông máu bẩm sinh\nC) Cường kinh (chảy máu kinh nhiều) không thấy bệnh lý thực thể, kèm thiếu máu\n\nTrả lời A, B hay C ở dưới nhé. 3 tiếng nữa mình đăng đáp án + giải thích trong reply ⏳\n\n#midwifery",
+      "file": "2026-12-21-instagram-00-midwifery.mp4",
+      "reply": "✅ Đáp án: C) Cường kinh (chảy máu kinh nhiều) không thấy bệnh lý thực thể, kèm thiếu máu\nBác sĩ nói với bệnh nhân: \"You have heavy menstrual bleeding, and it has made you anaemic. I can't find a structural cause.\"\n• Không phải Suy giáp: NICE: không xét nghiệm tuyến giáp ở người cường kinh nếu không có dấu hiệu bệnh tuyến giáp.\n• Không phải Rối loạn đông máu bẩm sinh: Không có tiền sử dễ bầm tím hay chảy máu kéo dài; chỉ xét nghiệm đông máu khi tiền sử gợi ý.\n\n🎮 Tự hỏi bệnh, k",
+      "reply_after_min": 180
     }
   ]
 }
