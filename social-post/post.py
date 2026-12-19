@@ -189,6 +189,43 @@ def post_instagram_image(caption, image_url, tok, ig_id):
     return http("POST", f"{GRAPH}/{ig_id}/media_publish", {"creation_id": c["id"], "access_token": tok})["id"]
 
 
+class Defer(Exception):
+    """A job that is not ready yet (e.g. a reply whose parent post is not out); try again next run, no error."""
+
+
+def post_threads_video(text, video_url, topic, tok, uid):
+    """The day's video with a conversational question (16 Dec 2026: text-only quiz copies got ~3 views).
+    Falls back to a text post if Threads cannot take the video."""
+    if len(text) > THREADS_LIMIT:
+        raise ApiError(f"Threads text too long ({len(text)} > {THREADS_LIMIT})")
+    data = {"media_type": "VIDEO", "video_url": video_url, "text": text, "access_token": tok}
+    if topic:
+        data["topic_tag"] = topic
+    try:
+        c = http("POST", f"{THREADS}/{uid}/threads", data)
+        time.sleep(20)
+        for _ in range(30):
+            st = http("GET", f"{THREADS}/{c['id']}?fields=status,error_message&access_token={urllib.parse.quote(tok)}")
+            if st.get("status") == "FINISHED":
+                break
+            if st.get("status") in ("ERROR", "EXPIRED"):
+                raise ApiError(f"Threads video {st.get('status')}: {st.get('error_message', '')}")
+            time.sleep(10)
+        else:
+            raise ApiError("Threads video processing timed out")
+        return http("POST", f"{THREADS}/{uid}/threads_publish", {"creation_id": c["id"], "access_token": tok})["id"]
+    except ApiError as e:
+        print("Threads video failed, posting text only:", str(e)[:200])
+        return post_threads(text, topic, tok, uid)
+
+
+def post_threads_reply(text, parent_id, tok, uid):
+    c = http("POST", f"{THREADS}/{uid}/threads",
+             {"media_type": "TEXT", "text": text[:THREADS_LIMIT], "reply_to_id": parent_id, "access_token": tok})
+    time.sleep(30)
+    return http("POST", f"{THREADS}/{uid}/threads_publish", {"creation_id": c["id"], "access_token": tok})["id"]
+
+
 def post_threads_image(text, image_url, topic, tok, uid):
     if len(text) > THREADS_LIMIT:
         raise ApiError(f"Threads text too long ({len(text)} > {THREADS_LIMIT})")
@@ -459,7 +496,21 @@ def main():
     for t in plan.get("threads", []):
         if th and want("threads"):
             body = re.sub(r"\n*#\w+\s*$", "", t["text"]).rstrip()  # topic goes in topic_tag, keep text clean
-            jobs.append((f"threads:{t['id']}", t["time"], "threads", lambda body=body, t=t: post_threads(body, t["topic"], *th)))
+            if t.get("file"):
+                jobs.append((f"threads:{t['id']}", t["time"], "threads", lambda body=body, t=t:
+                             post_threads_video(body, release_url(date.isoformat(), t["file"]), t["topic"], *th)))
+            else:
+                jobs.append((f"threads:{t['id']}", t["time"], "threads", lambda body=body, t=t: post_threads(body, t["topic"], *th)))
+            if t.get("reply"):  # the answer, as our own reply some hours later, brings people back to the thread
+                h, m = map(int, t["time"].split(":")); m += h * 60 + int(t.get("reply_after_min", 180))
+                rtime = f"{min(m // 60, 22):02d}:{m % 60 if m // 60 <= 22 else 0:02d}"
+
+                def reply(t=t):
+                    parent = done.get(f"threads:{t['id']}") or {}
+                    if not parent.get("ok"):
+                        raise Defer("question not posted yet")
+                    return post_threads_reply(t["reply"], parent["id"], *th)
+                jobs.append((f"threads-reply:{t['id']}", rtime, "threads", reply))
     pr = promo_for(date)
     if pr and want("promo"):
         if fb:
@@ -513,6 +564,8 @@ def main():
             pid = fn()
             done[key] = {"ok": True, "id": str(pid), "at": dt.datetime.now(VN).isoformat(timespec="seconds")}
             posted += 1; print("OK", pid)
+        except Defer as e:
+            print("later:", e); continue
         except Exception as e:  # record and continue with the next post
             prev = done.get(key) or {}
             done[key] = {"ok": False, "error": str(e)[:500], "tries": prev.get("tries", 0) + 1}
@@ -630,7 +683,7 @@ def status_rows(date, now, plan, jobs, done, pr):
         title = titles.get(ident) or (one_titles.get(ident)) or ("Bài quảng bá có ảnh" if kind == "facebook-promo" else "Bài quảng bá" if kind == "threads-promo" else ident)
         kind_vi = {"facebook-post": "Bài ảnh", "instagram-post": "Bài ảnh", "threads-post": "Bài ảnh",
                    "facebook": "Reel", "facebook-promo": "Ảnh quảng bá", "threads-promo": "Quảng bá", "instagram": "Reel",
-                   "youtube": "Short", "threads": "Bài viết", "tiktok": "Video"}.get(kind, kind)
+                   "youtube": "Short", "threads": "Bài viết", "threads-reply": "Trả lời (đáp án)", "tiktok": "Video"}.get(kind, kind)
         rows.append([date.isoformat(), tm, NET_VI.get(net, net), kind_vi, title, st, detail, rec.get("id", ""), views.get(key, "")])
     # YouTube Shorts left out by the daily API quota still show, so the Hub can count all 12 disciplines.
     keys = {j[0] for j in jobs}
