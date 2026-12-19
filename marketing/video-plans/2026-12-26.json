@@ -141,12 +141,15 @@
   ],
   "threads": [
     {
-      "id": "2026-12-26-threads-00-social-work",
+      "id": "2026-12-26-threads-00-medical",
       "time": "10:45",
-      "discipline": "social-work",
-      "format": "quiz",
-      "topic": "tienganh",
-      "text": "🤝 Social Work English quiz: \"Action taken to improve a situation.\"\nA) vulnerable  B) intervention  C) empowerment\n\nComment A, B hoặc C trước khi xem đáp án 👇\n\n#tienganh"
+      "discipline": "medical",
+      "format": "case",
+      "topic": "medstudent",
+      "text": "Ca trực hôm nay 🚑 Ms. Thuy, 24 vào khoa Nội:\n\"I had a high fever for four days. It's gone now, but my stomach hurts and I keep vomiting.\"\n(Sốt 5 ngày, nay hết sốt nhưng đau bụng, nôn nhiều, chảy máu chân răng)\n\nNếu bạn là bác sĩ trực, bạn nghĩ đến gì đầu tiên?\nA) Dengue đã khỏi\nB) Sốt xuất huyết Dengue có dấu hiệu cảnh báo (giai đoạn nguy hiểm)\nC) Ngộ độc thực phẩm\n\nTrả lời A, B hay C ở dưới nhé. 3 tiếng nữa mình đăng đáp án + giải thích trong reply ⏳\n\n#medstudent",
+      "file": "2026-12-26-youtube-00-medical.mp4",
+      "reply": "✅ Đáp án: B) Sốt xuất huyết Dengue có dấu hiệu cảnh báo (giai đoạn nguy hiểm)\nBác sĩ nói với bệnh nhân: \"You have dengue fever with warning signs. You're in the critical phase, when fluid can leak out of the blood vessels.\"\n• Không phải Dengue đã khỏi: Lúc hết sốt chính là giai đoạn nguy hiểm — dễ thoát dịch, sốc.\n• Không phải Ngộ độc thực phẩm: Hết sốt kèm đau bụng, nôn, chảy máu, Hct tăng và tiểu cầu giảm là dấu hiệu cảnh báo của Dengue.\n\n🎮 Tự hỏi bệnh, khám và chẩn đoán ca",
+      "reply_after_min": 180
     }
   ]
 }
