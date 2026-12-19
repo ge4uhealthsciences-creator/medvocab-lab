@@ -164,12 +164,15 @@
   ],
   "threads": [
     {
-      "id": "2026-12-25-threads-00-traditional-medicine",
+      "id": "2026-12-25-threads-00-dentistry",
       "time": "10:45",
-      "discipline": "traditional-medicine",
-      "format": "quiz",
-      "topic": "tienganh",
-      "text": "🌿 Traditional Medicine English quiz: \"Burning dried mugwort near the skin.\"\nA) pulse diagnosis  B) tongue diagnosis  C) moxibustion\n\nComment A, B hoặc C trước khi xem đáp án 👇\n\n#tienganh"
+      "discipline": "dentistry",
+      "format": "case",
+      "topic": "dentalstudent",
+      "text": "Ca trực hôm nay 🚑 Ms. Ha, 19 vào khoa Răng Hàm Mặt:\n\"My back tooth hurts when I drink something cold. It's a sharp pain, but it goes away after a few seconds.\"\n(Ê buốt răng hàm khi uống nước đá, hết sau vài giây)\n\nNếu bạn là bác sĩ trực, bạn nghĩ đến gì đầu tiên?\nA) Áp xe răng\nB) Sâu ngà – viêm tủy có hồi phục\nC) Viêm tủy không hồi phục\n\nTrả lời A, B hay C ở dưới nhé. 3 tiếng nữa mình đăng đáp án + giải thích trong reply ⏳\n\n#dentalstudent",
+      "file": "2026-12-25-youtube-00-dentistry.mp4",
+      "reply": "✅ Đáp án: B) Sâu ngà – viêm tủy có hồi phục\nBác sĩ nói với bệnh nhân: \"You have tooth decay that is irritating the nerve, but the nerve is still healthy. A filling should fix it.\"\n• Không phải Áp xe răng: Gõ không đau, chóp răng bình thường, không sưng.\n• Không phải Viêm tủy không hồi phục: Đau không kéo dài, không đau tự phát, không đau đêm.\n\n🎮 Tự hỏi bệnh, khám và chẩn đoán ca này bằng tiếng Anh (miễn phí, không cần tài khoản): https://ge4u.trungminhle.com/ge4u-hospital-3d.",
+      "reply_after_min": 180
     }
   ]
 }
