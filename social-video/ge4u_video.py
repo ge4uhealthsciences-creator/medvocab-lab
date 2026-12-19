@@ -293,35 +293,69 @@ def _day_items(day, bank):
     return _items(day, bank, load_cases())
 
 
-def _threads_pick(items, day, avoid=frozenset()):
-    picks, used = [], set()
-    for want in ("quiz", "three_terms"):
-        cands = [i for i in items if i["format"] == want and not i.get("cta") and i["discipline"] not in used]
-        if not cands:
-            continue
-        order = cands[day % len(cands):] + cands[:day % len(cands)]
-        it = next((c for c in order if tuple(t["term"] for t in c["terms"]) not in avoid), order[0])
-        used.add(it["discipline"])
-        picks.append(it)
-    return picks
+GAME_URL = "https://ge4u.trungminhle.com/ge4u-hospital-3d.html"
+THREADS_REPLY_AFTER_MIN = 180  # the answer is posted as a reply this long after the question
+
+
+def _threads_source(items, day):
+    """The day's best item for Threads: a clinical case (a story people want to answer) before a quiz, then a word list."""
+    for fmt in ("case", "quiz", "three_terms"):
+        cands = [i for i in items if i["format"] == fmt]
+        if cands:
+            return cands[day % len(cands)]
+    return items[0]
+
+
+def _threads_case(it):
+    c = it["case"]
+    q = (f"Ca trực hôm nay 🚑 {c['who']} vào khoa {c['dept_vi']}:\n\"{c['says']}\"\n({c['cc']})\n\n"
+         "Nếu bạn là bác sĩ trực, bạn nghĩ đến gì đầu tiên?\n"
+         + "\n".join(f"{'ABC'[k]}) {o['vi']}" for k, o in enumerate(c["options"]))
+         + "\n\nTrả lời A, B hay C ở dưới nhé. 3 tiếng nữa mình đăng đáp án + giải thích trong reply ⏳")
+    ok = c["options"]["ABC".index(c["answer"])]
+    why = [f"• Không phải {o['vi']}: {o['why']}" for o in c["options"] if not o["ok"] and o.get("why")]
+    r = (f"✅ Đáp án: {c['answer']}) {ok['vi']}\nBác sĩ nói với bệnh nhân: \"{ok['en']}\"\n" + "\n".join(why)
+         + f"\n\n🎮 Tự hỏi bệnh, khám và chẩn đoán ca này bằng tiếng Anh (miễn phí, không cần tài khoản): {GAME_URL}")
+    return q, r
+
+
+def _threads_quiz(it):
+    qz, vi = it["quiz"], it["discipline_vi"]
+    q = (f"Thử nhanh cho dân {vi} 👀\n\"{qz['question']}\" là từ nào?\n"
+         + "\n".join(f"{'ABC'[k]}) {o}" for k, o in enumerate(qz["options"]))
+         + "\n\nComment đáp án trước khi xem reply nhé. Đáp án + cách đọc mình để ở reply sau 3 tiếng ⏳")
+    t = it["terms"][0]
+    r = (f"✅ Đáp án: {qz['answer']}) {t['term']} {t['ipa']} = {t['meaning']}\nVí dụ: {t['example']}\n\n"
+         f"Bạn đúng không? Follow GE4u để mỗi ngày có 1 câu {it['discipline_en']} như này.")
+    return q, r
+
+
+def _threads_terms(it):
+    q = (f"3 từ {it['discipline_en']} bạn sẽ gặp khi học {it['discipline_vi']} 👇\n"
+         + "\n".join(f"{k + 1}. {t['term']} {t['ipa']}" for k, t in enumerate(it["terms"]))
+         + "\n\nBạn biết nghĩa mấy từ? Comment số 0–3. Nghĩa + ví dụ mình để ở reply sau 3 tiếng ⏳")
+    r = "✅ Nghĩa:\n" + "\n".join(f"{k + 1}. {t['term']} = {t['meaning']}. {t['example']}" for k, t in enumerate(it["terms"]))
+    return q, r
 
 
 def make_threads(items, day):
-    """Two native Threads text posts a day (a quiz and a 3-word list) from today's videos, one topic tag each.
-    Terms used on Threads in the previous 30 days are skipped so Threads never repeats within a month."""
-    bank = load_bank()
-    avoid = {tuple(t["term"] for t in it["terms"]) for d in range(day - 30, day) for it in _threads_pick(_day_items(d, bank), d)}
-    out = []
-    for it, time, topic in zip(_threads_pick(items, day, avoid), THREADS_TIMES, (None, "discipline")):
-        body = it["caption"].rpartition("\n\n")[0]  # drop the hashtag line
-        body = body.replace("Subscribe GE4u", "Follow GE4u").replace(" Gửi cho bạn học cùng ngành để thử thách!", "")
-        tag = "tienganh" if topic is None else THREADS_TOPIC[it["discipline"]]
-        text = body.strip() + "\n\n#" + tag
-        if len(text) > THREADS_LIMIT:
-            raise ValueError(f"threads post too long ({len(text)}): {it['id']}")
-        out.append({"id": it["id"].replace(it["platform"], "threads", 1), "time": time, "discipline": it["discipline"],
-                    "format": it["format"], "topic": tag, "text": text})
-    return out
+    """One Threads post a day (owner, 12 Nov 2026), rebuilt for Threads on 16 Dec 2026 after text-only copies of the
+    video captions got ~3 views: the post carries the day's video, opens with a conversational hook, asks people to
+    answer in the replies, and the answer follows later as a reply of our own (threads-reply), which brings people
+    back to the thread. One topic tag, no hashtags in the text."""
+    it = _threads_source(items, day)
+    q, r = {"case": _threads_case, "quiz": _threads_quiz}.get(it["format"], _threads_terms)(it)
+    tag = THREADS_TOPIC[it["discipline"]]
+    text = q.strip() + "\n\n#" + tag
+    if len(text) > THREADS_LIMIT:  # long patient quotes: drop the Vietnamese gloss line, then shorten the quote
+        q = q.replace(f"\n({it['case']['cc']})", "") if it["format"] == "case" else q
+        text = q.strip() + "\n\n#" + tag
+    if len(text) > THREADS_LIMIT:
+        raise ValueError(f"threads post too long ({len(text)}): {it['id']}")
+    r = r.replace("#", "")[:THREADS_LIMIT]
+    return [{"id": it["id"].replace(it["platform"], "threads", 1), "time": THREADS_TIMES[0], "discipline": it["discipline"],
+             "format": it["format"], "topic": tag, "text": text, "file": it["id"] + ".mp4", "reply": r,
+             "reply_after_min": THREADS_REPLY_AFTER_MIN}]
 
 
 # ---------------------------------------------------------------- rendering
