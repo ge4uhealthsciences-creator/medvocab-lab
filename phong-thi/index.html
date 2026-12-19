@@ -9,7 +9,7 @@ body.exam{user-select:none;-webkit-user-select:none}.exam input,.exam textarea{u
 <div id="home" class="wrap"><h1>Phòng thi Tiếng Anh 9</h1><p class="mut">Ôn tập cuối kỳ I, Unit 1–6</p>
 <form id="form" class="card"><label class="f">Họ và tên<input type="text" id="name" maxlength="60" autocomplete="off" placeholder="Ví dụ: Nguyễn Văn An" required></label><label class="f">Lớp<input type="text" id="cls" maxlength="20" autocomplete="off" placeholder="Ví dụ: 9A1" required></label>
 <label class="f">Chọn đề<select id="exam"><option value="">Đang tải danh sách đề…</option></select></label>
-<h2>Trước khi bắt đầu</h2><ul><li>Thời gian làm cả đề: <b id="min">45 phút</b>. Hết giờ, bài tự nộp.</li><li>Em có thể quay lại trang trước để sửa bài khi còn giờ.</li><li>Phần nghe chỉ nghe được 1 lần, đã bấm thì không dừng lại. Hãy chuẩn bị tai nghe hoặc loa.</li><li>Không rời khỏi màn hình bài thi, không dán nội dung từ nơi khác. Mỗi lần vi phạm đều được ghi lại cho giáo viên.</li><li>Vi phạm đến <b>lần thứ 5</b>, bài sẽ tự nộp.</li></ul>
+<h2>Trước khi bắt đầu</h2><ul><li>Thời gian làm cả đề: <b id="min">45 phút</b>. Hết giờ, bài tự nộp.</li><li>Em có thể quay lại trang trước để sửa bài khi còn giờ.</li><li>Phần nghe chỉ nghe được 1 lần, đã bấm thì không dừng lại. Hãy chuẩn bị tai nghe hoặc loa.</li><li>Không rời khỏi màn hình bài thi, không dán nội dung từ nơi khác. Mỗi lần vi phạm đều được ghi lại cho giáo viên.</li><li>Mỗi em và mỗi máy chỉ nộp một đề <b>1 lần</b>, trừ khi giáo viên cho làm lại. Khi nộp bài, hệ thống ghi lại mã máy và địa chỉ mạng (IP).</li><li>Vi phạm đến <b>lần thứ 5</b>, bài sẽ tự nộp.</li></ul>
 <p id="msg" class="err" role="alert"></p><div class="row"><button id="go" disabled>Bắt đầu làm bài</button><button type="button" class="s" id="reload">Tải lại danh sách đề</button></div></form></div>
 <div id="work" hidden><div id="bar"><div><div><b id="who"></b><div class="sm" id="pos"></div></div><div style="text-align:right"><div id="time" role="timer"></div><div class="sm" id="vio"></div></div></div><div id="prog"></div></div>
 <div class="wrap"><div id="page" class="card"></div><div class="row"><button id="prev" class="s">Trang trước</button><button id="next"></button></div></div></div>
@@ -20,6 +20,10 @@ let mins = {}, S, X, pages = [], audio = null, tick, finishing = false, live = f
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
 const read = () => { try { return JSON.parse(localStorage.getItem(KEY)); } catch (e) { return null; } };
 const who = () => ({ attemptId: S.id, name: S.name, cls: S.cls, examId: S.exam });
+/* Mã riêng của máy này, để mỗi máy chỉ nộp một lần nếu giáo viên không cho làm lại */
+const may = (() => { let m = ''; try { m = localStorage.getItem('phongthi-may') || ''; } catch (e) {} m = m || (document.cookie.match(/phongthimay=(\w+)/) || [])[1] || 'm' + [...crypto.getRandomValues(new Uint8Array(10))].map(b => b.toString(16).padStart(2, '0')).join('');
+  try { localStorage.setItem('phongthi-may', m); } catch (e) {} document.cookie = `phongthimay=${m};max-age=34560000;path=/phong-thi;SameSite=Lax;Secure`; return m; })();
+let ip = ''; const layIP = () => fetch('https://www.cloudflare.com/cdn-cgi/trace').then(r => r.text()).then(t => { ip = (t.match(/^ip=(.+)$/m) || [])[1] || ''; }).catch(() => {}); layIP();
 const qid = q => String(q.id || q.no);
 
 async function list() {
@@ -41,7 +45,7 @@ $('#form').onsubmit = async ev => {
   full(); $('#go').disabled = true; $('#go').textContent = 'Đang tải đề…'; $('#msg').textContent = '';
   S = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 8), name, cls, exam, p: 0, ans: {}, vio: [], n: 0, away: 0, play: 0, queue: [], start: 0 };
   try {
-    const r = await call({ ...who(), action: 'start', ua: navigator.userAgent }, 6);
+    const r = await call({ ...who(), action: 'start', device: may, ua: navigator.userAgent }, 6);
     if (!r.ok) throw new Error(r.error);
     S.key = r.key; await prepare(); S.start = Date.now(); S.min = r.minutes || 45; S.end = S.start + S.min * 60000; save(); begin();
   } catch (e) { $('#msg').textContent = e.message; if (document.fullscreenElement) document.exitFullscreen(); }
@@ -123,7 +127,7 @@ async function finish(reason) {
 async function send() {
   document.body.className = ''; $('#home').hidden = $('#work').hidden = $('#over').hidden = true; const D = $('#done'); D.hidden = false; D.innerHTML = '<div class="card"><h1>Đang nộp bài…</h1><p>Đừng đóng trang này.</p></div>';
   try {
-    const r = await call({ ...who(), action: 'submit', examTitle: S.title || X?.title || S.exam, answers: S.ans, violations: S.vio, violationCount: S.n, awayTotal: S.away, reason: S.reason, startedAt: S.start, submittedAt: S.sub, ua: navigator.userAgent }, 6);
+    const r = await call({ ...who(), action: 'submit', device: may, ip, examTitle: S.title || X?.title || S.exam, answers: S.ans, violations: S.vio, violationCount: S.n, awayTotal: S.away, reason: S.reason, startedAt: S.start, submittedAt: S.sub, ua: navigator.userAgent }, 6);
     if (!r.ok) throw new Error(r.error); await flush(); localStorage.removeItem(KEY);
     D.innerHTML = `<div class="card"><h1>Đã nộp bài</h1><p>${esc(S.name)} · ${esc(S.cls)}</p>${S.reason === 'vi_pham' ? `<p class="err">Bài tự nộp vì đủ ${MAX} lần vi phạm.</p>` : S.reason === 'het_gio' ? '<p>Đã hết giờ làm bài.</p>' : ''}<p style="font-size:30px;font-weight:700;margin:0">${String(r.score).replace('.', ',')} / ${String(r.max).replace('.', ',')} điểm</p><p>Đúng ${r.correct}/${r.total} câu. Đoạn văn (${r.manual} điểm) do giáo viên chấm sau.</p></div>`;
   } catch (e) { D.innerHTML = `<div class="card"><h1>Chưa nộp được bài</h1><p>Bài làm vẫn được lưu trên máy này. Kiểm tra mạng rồi bấm gửi lại, đừng xoá trang.</p><p class="err">${esc(e.message)}</p><button onclick="send()">Gửi lại</button></div>`; }
