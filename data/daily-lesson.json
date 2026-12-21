@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-20",
-  "channel_id": "medical",
-  "discipline": "Medical English",
-  "topic": "Y khoa · Medical English",
-  "title": "GE4u Daily Practice: Medical English",
-  "objective": "Review three core terms and practise one knowledge check in Medical English.",
+  "date": "2026-12-21",
+  "channel_id": "pharmacy",
+  "discipline": "Pharmacy English",
+  "topic": "Dược học · Pharmacy English",
+  "title": "GE4u Daily Practice: Pharmacy English",
+  "objective": "Review three core terms and practise one knowledge check in Pharmacy English.",
   "vocabulary": [
     {
-      "term": "prognosis",
-      "ipa": "/prɒɡˈnəʊsɪs/",
-      "meaning": "tiên lượng",
-      "definition": "The expected course or outcome of a condition.",
-      "example": "The physician explained the prognosis."
+      "term": "drug interaction",
+      "ipa": "/drʌɡ ˌɪntərˈækʃən/",
+      "meaning": "tương tác thuốc",
+      "definition": "An effect when one substance affects another medicine.",
+      "example": "The pharmacist checked for drug interactions."
     },
     {
-      "term": "symptom",
-      "ipa": "/ˈsɪmptəm/",
-      "meaning": "triệu chứng",
-      "definition": "A change in health noticed by a patient.",
-      "example": "The patient described each symptom."
+      "term": "indication",
+      "ipa": "/ˌɪndɪˈkeɪʃən/",
+      "meaning": "chỉ định",
+      "definition": "A reason for using a medicine or treatment.",
+      "example": "The pharmacist checked the indication."
     },
     {
-      "term": "diagnosis",
-      "ipa": "/ˌdaɪəɡˈnəʊsɪs/",
-      "meaning": "chẩn đoán",
-      "definition": "Identification of a disease or condition.",
-      "example": "The diagnosis followed the examination."
+      "term": "contraindication",
+      "ipa": "/ˌkɒntrəˌɪndɪˈkeɪʃən/",
+      "meaning": "chống chỉ định",
+      "definition": "A factor that makes a treatment inadvisable.",
+      "example": "An allergy may be a contraindication."
     }
   ],
   "quiz": {
-    "question": "Which term is defined as: The expected course or outcome of a condition.",
+    "question": "Which term is defined as: An effect when one substance affects another medicine.",
     "options": [
-      "symptom",
-      "diagnosis",
-      "prognosis"
+      "indication",
+      "contraindication",
+      "drug interaction"
     ],
-    "answer": "prognosis",
-    "explanation": "prognosis means The expected course or outcome of a condition."
+    "answer": "drug interaction",
+    "explanation": "drug interaction means An effect when one substance affects another medicine."
   },
   "source_mode": "curated-channel-data"
 }
