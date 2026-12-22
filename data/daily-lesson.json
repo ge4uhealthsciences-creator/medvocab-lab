@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-21",
-  "channel_id": "pharmacy",
-  "discipline": "Pharmacy English",
-  "topic": "Dược học · Pharmacy English",
-  "title": "GE4u Daily Practice: Pharmacy English",
-  "objective": "Review three core terms and practise one knowledge check in Pharmacy English.",
+  "date": "2026-12-22",
+  "channel_id": "nursing",
+  "discipline": "Nursing English",
+  "topic": "Điều dưỡng · Nursing English",
+  "title": "GE4u Daily Practice: Nursing English",
+  "objective": "Review three core terms and practise one knowledge check in Nursing English.",
   "vocabulary": [
     {
-      "term": "drug interaction",
-      "ipa": "/drʌɡ ˌɪntərˈækʃən/",
-      "meaning": "tương tác thuốc",
-      "definition": "An effect when one substance affects another medicine.",
-      "example": "The pharmacist checked for drug interactions."
+      "term": "patient safety",
+      "ipa": "/ˈpeɪʃənt ˈseɪfti/",
+      "meaning": "an toàn người bệnh",
+      "definition": "Prevention of avoidable harm in healthcare.",
+      "example": "Patient safety is a priority."
     },
     {
-      "term": "indication",
-      "ipa": "/ˌɪndɪˈkeɪʃən/",
-      "meaning": "chỉ định",
-      "definition": "A reason for using a medicine or treatment.",
-      "example": "The pharmacist checked the indication."
+      "term": "vital signs",
+      "ipa": "/ˈvaɪtəl saɪnz/",
+      "meaning": "dấu hiệu sinh tồn",
+      "definition": "Measurements including pulse, respiration and blood pressure.",
+      "example": "The nurse recorded vital signs."
     },
     {
-      "term": "contraindication",
-      "ipa": "/ˌkɒntrəˌɪndɪˈkeɪʃən/",
-      "meaning": "chống chỉ định",
-      "definition": "A factor that makes a treatment inadvisable.",
-      "example": "An allergy may be a contraindication."
+      "term": "wound dressing",
+      "ipa": "/wuːnd ˈdresɪŋ/",
+      "meaning": "băng vết thương",
+      "definition": "Material used to protect a wound.",
+      "example": "The nurse changed the wound dressing."
     }
   ],
   "quiz": {
-    "question": "Which term is defined as: An effect when one substance affects another medicine.",
+    "question": "Which term is defined as: Prevention of avoidable harm in healthcare.",
     "options": [
-      "indication",
-      "contraindication",
-      "drug interaction"
+      "vital signs",
+      "wound dressing",
+      "patient safety"
     ],
-    "answer": "drug interaction",
-    "explanation": "drug interaction means An effect when one substance affects another medicine."
+    "answer": "patient safety",
+    "explanation": "patient safety means Prevention of avoidable harm in healthcare."
   },
   "source_mode": "curated-channel-data"
 }
