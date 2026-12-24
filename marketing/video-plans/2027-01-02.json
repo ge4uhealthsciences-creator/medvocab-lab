@@ -1,0 +1,201 @@
+{
+  "date": "2027-01-02",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "phase": "quality: 12 videos, half clinical cases",
+  "rotation_day": 60,
+  "items": [
+    {
+      "discipline": "traditional-medicine",
+      "discipline_vi": "Y học cổ truyền",
+      "discipline_en": "Traditional Medicine English",
+      "platform": "youtube",
+      "format": "three_terms",
+      "hook_variant": "speed",
+      "hook": "3 từ Traditional Medicine English trong 30 giây",
+      "slot": 0,
+      "time": "10:50",
+      "voice": 6,
+      "terms": [
+        {
+          "term": "decoction",
+          "ipa": "/dɪˈkɒkʃən/",
+          "meaning": "thuốc sắc",
+          "definition": "A preparation made by boiling plant material in liquid.",
+          "example": "The decoction was prepared as directed."
+        },
+        {
+          "term": "evidence base",
+          "ipa": "/ˈevɪdəns beɪs/",
+          "meaning": "cơ sở bằng chứng",
+          "definition": "Evidence supporting a claim or practice.",
+          "example": "The review discussed the evidence base."
+        },
+        {
+          "term": "acupuncture",
+          "ipa": "/ˈækjuˌpʌŋktʃə/",
+          "meaning": "châm cứu",
+          "definition": "Inserting fine needles at specific points on the body.",
+          "example": "She tried acupuncture for back pain."
+        }
+      ],
+      "title": "3 Traditional Medicine English words in 30 seconds: decoction, evidence base, acupuncture #Shorts",
+      "caption": "• decoction /dɪˈkɒkʃən/ = thuốc sắc\n• evidence base /ˈevɪdəns beɪs/ = cơ sở bằng chứng\n• acupuncture /ˈækjuˌpʌŋktʃə/ = châm cứu\n\nBạn đã biết mấy từ? Comment số 0–3 👇 Subscribe GE4u để học Traditional Medicine English miễn phí mỗi ngày.\n\n#TraditionalMedicine #hoctienganh #Shorts #GE4u",
+      "primary_metric": "views, average view duration",
+      "id": "2027-01-02-youtube-00-traditional-medicine",
+      "date": "2027-01-02",
+      "series_n": 60,
+      "series": "3 TỪ/NGÀY #60",
+      "next": {
+        "time": "16:50",
+        "topic": "Thử thách #61 · Y tế công cộng"
+      },
+      "file": "2027-01-02-youtube-00-traditional-medicine.mp4",
+      "duration_s": 23.43
+    },
+    {
+      "discipline": "midwifery",
+      "discipline_vi": "Hộ sinh",
+      "discipline_en": "Midwifery English",
+      "platform": "instagram",
+      "format": "case",
+      "hook_variant": "case",
+      "hook": "Mrs. Hanh, 51 · Sản",
+      "slot": 0,
+      "time": "19:30",
+      "voice": 3,
+      "terms": [],
+      "case": {
+        "id": 38,
+        "dept": "ob",
+        "er": false,
+        "cc": "51 tuổi, mất kinh 14 tháng, bốc hỏa, đổ mồ hôi đêm, mất ngủ",
+        "who": "Mrs. Hanh, 51",
+        "vit": {
+          "hr": 78,
+          "bp": "125/80",
+          "sp": 99,
+          "t": 36.7
+        },
+        "says": "My periods stopped over a year ago. Now I get hot flushes many times a day, and I wake up drenched in sweat.",
+        "options": [
+          {
+            "en": "Your thyroid gland is overactive.",
+            "ok": false,
+            "vi": "Cường giáp",
+            "why": "Không sụt cân, không run tay, tuyến giáp không to; NICE: phụ nữ > 45 tuổi có triệu chứng được chẩn đoán mãn kinh không cần xét nghiệm."
+          },
+          {
+            "en": "You have an infection that's causing fevers.",
+            "ok": false,
+            "vi": "Nhiễm trùng",
+            "why": "Không sốt; đổ mồ hôi đêm đi kèm cơn bốc hỏa và mất kinh 14 tháng."
+          },
+          {
+            "en": "You've reached the menopause. The hot flushes and night sweats are caused by falling hormone levels.",
+            "ok": true,
+            "vi": "Mãn kinh có triệu chứng vận mạch",
+            "why": ""
+          }
+        ],
+        "src": [
+          "https://www.nice.org.uk/guidance/ng23/chapter/recommendations",
+          "https://www.vinmec.com/vie/bai-viet/lieu-phap-hormone-man-kinh-la-gi-vi",
+          "https://www.hosrem.org.vn/uploads/chap_1776395170_YHSS 66 - 3. BS. Trần Ngọc Vân Anh.pdf"
+        ],
+        "answer": "C",
+        "dept_vi": "Sản"
+      },
+      "title": "51 tuổi, mất kinh 14 tháng, bốc hỏa, đổ mồ hôi đêm, mất ngủ: bạn chẩn đoán gì? (Midwifery English)",
+      "cta": true,
+      "primary_metric": "average watch time, comments with A/B/C, game trial starts",
+      "caption": "🚑 Mrs. Hanh, 51 vào khoa Sản: \"My periods stopped over a year ago. Now I get hot flushes many times a day, and I wake up drenched in sweat.\"\n(51 tuổi, mất kinh 14 tháng, bốc hỏa, đổ mồ hôi đêm, mất ngủ)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Cường giáp\nB) Nhiễm trùng\nC) Mãn kinh có triệu chứng vận mạch\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#MidwiferyEnglish #TiengAnhYKhoa #hoctienganh #sinhvien #Reels #GE4u",
+      "id": "2027-01-02-instagram-00-midwifery",
+      "date": "2027-01-02",
+      "series_n": 60,
+      "series": "CA TRỰC #60",
+      "next": {
+        "time": "19:30",
+        "topic": "Thử thách #61 · Công tác xã hội"
+      },
+      "file": "2027-01-02-instagram-00-midwifery.mp4",
+      "duration_s": 29.3
+    },
+    {
+      "discipline": "dentistry",
+      "discipline_vi": "Răng Hàm Mặt",
+      "discipline_en": "Dental English",
+      "platform": "tiktok",
+      "format": "case",
+      "hook_variant": "case",
+      "hook": "Ms. Thu, 35 · Răng Hàm Mặt",
+      "slot": 0,
+      "time": "20:10",
+      "voice": 1,
+      "terms": [],
+      "case": {
+        "id": 4,
+        "dept": "dent",
+        "er": false,
+        "cc": "Sưng má trái, đau răng hàm dưới",
+        "who": "Ms. Thu, 35",
+        "vit": {
+          "hr": 92,
+          "bp": "120/75",
+          "sp": 99,
+          "t": 38
+        },
+        "says": "My left cheek is swollen and my back tooth is throbbing. I couldn't sleep last night.",
+        "options": [
+          {
+            "en": "You have an infection at the root of this tooth. It's a dental abscess.",
+            "ok": true,
+            "vi": "Áp xe răng",
+            "why": ""
+          },
+          {
+            "en": "It's just a sensitive tooth.",
+            "ok": false,
+            "vi": "Răng ê buốt",
+            "why": "Sưng má, sốt, có mủ là áp xe."
+          },
+          {
+            "en": "It's only gum disease.",
+            "ok": false,
+            "vi": "Viêm nướu",
+            "why": "Nhiễm trùng xuất phát từ chóp răng."
+          }
+        ],
+        "src": null,
+        "answer": "A",
+        "dept_vi": "Răng Hàm Mặt"
+      },
+      "title": "Sưng má trái, đau răng hàm dưới: bạn chẩn đoán gì? (Dental English)",
+      "cta": true,
+      "primary_metric": "average watch time, comments with A/B/C, game trial starts",
+      "caption": "🚑 Ms. Thu, 35 vào khoa Răng Hàm Mặt: \"My left cheek is swollen and my back tooth is throbbing. I couldn't sleep last night.\"\n(Sưng má trái, đau răng hàm dưới)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Áp xe răng\nB) Răng ê buốt\nC) Viêm nướu\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#DentalEnglish #TiengAnhYKhoa #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
+      "id": "2027-01-02-tiktok-00-dentistry",
+      "date": "2027-01-02",
+      "series_n": 60,
+      "series": "CA TRỰC #60",
+      "next": {
+        "time": "09:10",
+        "topic": "Ca trực #61 · khoa Nhi"
+      },
+      "file": "2027-01-02-tiktok-00-dentistry.mp4",
+      "duration_s": 25.5
+    }
+  ],
+  "threads": [
+    {
+      "id": "2027-01-02-threads-00-midwifery",
+      "time": "10:45",
+      "discipline": "midwifery",
+      "format": "case",
+      "topic": "midwifery",
+      "text": "Ca trực hôm nay 🚑 Mrs. Hanh, 51 vào khoa Sản:\n\"My periods stopped over a year ago. Now I get hot flushes many times a day, and I wake up drenched in sweat.\"\n(51 tuổi, mất kinh 14 tháng, bốc hỏa, đổ mồ hôi đêm, mất ngủ)\n\nNếu bạn là bác sĩ trực, bạn nghĩ đến gì đầu tiên?\nA) Cường giáp\nB) Nhiễm trùng\nC) Mãn kinh có triệu chứng vận mạch\n\nTrả lời A, B hay C ở dưới nhé. 3 tiếng nữa mình đăng đáp án + giải thích trong reply ⏳\n\n#midwifery",
+      "file": "2027-01-02-instagram-00-midwifery.mp4",
+      "reply": "✅ Đáp án: C) Mãn kinh có triệu chứng vận mạch\nBác sĩ nói với bệnh nhân: \"You've reached the menopause. The hot flushes and night sweats are caused by falling hormone levels.\"\n• Không phải Cường giáp: Không sụt cân, không run tay, tuyến giáp không to; NICE: phụ nữ > 45 tuổi có triệu chứng được chẩn đoán mãn kinh không cần xét nghiệm.\n• Không phải Nhiễm trùng: Không sốt; đổ mồ hôi đêm đi kèm cơn bốc hỏa và mất kinh 14 tháng.\n\n🎮 Tự hỏi bệnh, khám và chẩn đoán ca này bằng tiếng A",
+      "reply_after_min": 180
+    }
+  ]
+}
