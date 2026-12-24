@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-23",
-  "channel_id": "midwifery",
-  "discipline": "Midwifery English",
-  "topic": "Hộ sinh · Midwifery English",
-  "title": "GE4u Daily Practice: Midwifery English",
-  "objective": "Review three core terms and practise one knowledge check in Midwifery English.",
+  "date": "2026-12-24",
+  "channel_id": "social-work",
+  "discipline": "Healthcare Social Work",
+  "topic": "Công tác xã hội · Healthcare Social Work",
+  "title": "GE4u Daily Practice: Healthcare Social Work",
+  "objective": "Review three core terms and practise one knowledge check in Healthcare Social Work.",
   "vocabulary": [
     {
-      "term": "newborn",
-      "ipa": "/ˈnjuːbɔːn/",
-      "meaning": "trẻ sơ sinh",
-      "definition": "A recently born infant.",
-      "example": "The midwife assessed the newborn."
+      "term": "informed choice",
+      "ipa": "/ɪnˌfɔːmd tʃɔɪs/",
+      "meaning": "lựa chọn có đầy đủ thông tin",
+      "definition": "A choice made after understandable relevant information.",
+      "example": "The worker supported informed choice."
     },
     {
-      "term": "antenatal care",
-      "ipa": "/ˌæntiˈneɪtəl keə/",
-      "meaning": "chăm sóc trước sinh",
-      "definition": "Healthcare provided during pregnancy.",
-      "example": "Antenatal care supports maternal health."
+      "term": "case management",
+      "ipa": "/ˈkeɪs ˌmænɪdʒmənt/",
+      "meaning": "quản lý ca",
+      "definition": "Coordination of services around a person's needs.",
+      "example": "Case management coordinated support."
     },
     {
-      "term": "labour",
-      "ipa": "/ˈleɪbə/",
-      "meaning": "chuyển dạ",
-      "definition": "The process leading to childbirth.",
-      "example": "The midwife assessed labour."
+      "term": "needs assessment",
+      "ipa": "/niːdz əˈsesmənt/",
+      "meaning": "đánh giá nhu cầu",
+      "definition": "A process to identify needs and resources.",
+      "example": "The social worker completed a needs assessment."
     }
   ],
   "quiz": {
-    "question": "Which term is defined as: A recently born infant.",
+    "question": "Which term is defined as: A choice made after understandable relevant information.",
     "options": [
-      "antenatal care",
-      "labour",
-      "newborn"
+      "case management",
+      "needs assessment",
+      "informed choice"
     ],
-    "answer": "newborn",
-    "explanation": "newborn means A recently born infant."
+    "answer": "informed choice",
+    "explanation": "informed choice means A choice made after understandable relevant information."
   },
   "source_mode": "curated-channel-data"
 }
