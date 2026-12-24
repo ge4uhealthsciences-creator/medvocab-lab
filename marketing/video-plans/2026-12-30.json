@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-30",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "phase": "quality: 12 videos, half clinical cases",
+  "rotation_day": 57,
+  "items": [
+    {
+      "discipline": "medical",
+      "discipline_vi": "Y khoa",
+      "discipline_en": "Medical English",
+      "platform": "instagram",
+      "format": "case",
+      "hook_variant": "case",
+      "hook": "Mr. Quang, 68 · Hô hấp",
+      "slot": 0,
+      "time": "12:30",
+      "voice": 3,
+      "terms": [],
+      "case": {
+        "id": 19,
+        "dept": "resp",
+        "er": false,
+        "cc": "Sốt, ho khạc đờm gỉ sắt, đau ngực phải khi hít sâu",
+        "who": "Mr. Quang, 68",
+        "vit": {
+          "hr": 104,
+          "bp": "118/70",
+          "sp": 91,
+          "t": 38.9
+        },
+        "says": "I've had a fever and a bad cough for three days. It hurts on the right when I breathe in.",
+        "options": [
+          {
+            "en": "You have pneumonia, an infection in the lower part of your right lung.",
+            "ok": true,
+            "vi": "Viêm phổi cộng đồng thùy dưới phải (CURB-65 = 2)",
+            "why": ""
+          },
+          {
+            "en": "It's just a common cold.",
+            "ok": false,
+            "vi": "Cảm lạnh thông thường",
+            "why": "Sốt cao, ran nổ khu trú, X-quang đông đặc → viêm phổi."
+          },
+          {
+            "en": "You have a blood clot in your lung.",
+            "ok": false,
+            "vi": "Thuyên tắc phổi",
+            "why": "Đờm gỉ sắt, sốt, bạch cầu và CRP tăng, X-quang đông đặc phù hợp viêm phổi hơn."
+          }
+        ],
+        "src": [
+          "https://gpnotebook.com/en-IE/pages/respiratory-and-chest-medicine/curb65-score-for-mortality-risk-assessment-of-community-acquired-pneumonia-cap-when-assessed-in-hospital-setting"
+        ],
+        "answer": "A",
+        "dept_vi": "Hô hấp"
+      },
+      "title": "Sốt, ho khạc đờm gỉ sắt, đau ngực phải khi hít sâu: bạn chẩn đoán gì? (Medical English)",
+      "cta": true,
+      "primary_metric": "average watch time, comments with A/B/C, game trial starts",
+      "caption": "🚑 Mr. Quang, 68 vào khoa Hô hấp: \"I've had a fever and a bad cough for three days. It hurts on the right when I breathe in.\"\n(Sốt, ho khạc đờm gỉ sắt, đau ngực phải khi hít sâu)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Viêm phổi cộng đồng thùy dưới phải (CURB-65 = 2)\nB) Cảm lạnh thông thường\nC) Thuyên tắc phổi\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#MedicalEnglish #TiengAnhYKhoa #hoctienganh #sinhvien #Reels #GE4u",
+      "id": "2026-12-30-instagram-00-medical",
+      "date": "2026-12-30",
+      "series_n": 57,
+      "series": "CA TRỰC #57",
+      "next": {
+        "time": "09:30",
+        "topic": "Thử thách #58 · Dược học"
+      },
+      "file": "2026-12-30-instagram-00-medical.mp4",
+      "duration_s": 25.5
+    },
+    {
+      "discipline": "social-work",
+      "discipline_vi": "Công tác xã hội",
+      "discipline_en": "Social Work English",
+      "platform": "youtube",
+      "format": "three_terms",
+      "hook_variant": "speed",
+      "hook": "3 từ Social Work English trong 30 giây",
+      "slot": 0,
+      "time": "16:50",
+      "voice": 6,
+      "terms": [
+        {
+          "term": "home visit",
+          "ipa": "/ˌhəʊm ˈvɪzɪt/",
+          "meaning": "thăm hộ gia đình",
+          "definition": "A meeting with a client at their home.",
+          "example": "The home visit is on Friday."
+        },
+        {
+          "term": "support network",
+          "ipa": "/səˈpɔːt ˌnetwɜːk/",
+          "meaning": "mạng lưới hỗ trợ",
+          "definition": "People and services that help someone.",
+          "example": "We mapped her support network."
+        },
+        {
+          "term": "intervention",
+          "ipa": "/ˌɪntəˈvenʃən/",
+          "meaning": "can thiệp",
+          "definition": "Action taken to improve a situation.",
+          "example": "Early intervention reduces risk."
+        }
+      ],
+      "title": "3 Social Work English words in 30 seconds: home visit, support network, intervention #Shorts",
+      "caption": "• home visit /ˌhəʊm ˈvɪzɪt/ = thăm hộ gia đình\n• support network /səˈpɔːt ˌnetwɜːk/ = mạng lưới hỗ trợ\n• intervention /ˌɪntəˈvenʃən/ = can thiệp\n\nBạn đã biết mấy từ? Comment số 0–3 👇 Subscribe GE4u để học Social Work English miễn phí mỗi ngày.\n\n#SocialWorkEnglish #hoctienganh #Shorts #GE4u",
+      "primary_metric": "views, average view duration",
+      "id": "2026-12-30-youtube-00-social-work",
+      "date": "2026-12-30",
+      "series_n": 57,
+      "series": "3 TỪ/NGÀY #57",
+      "next": {
+        "time": "17:50",
+        "topic": "Thử thách #58 · Hóa dược"
+      },
+      "file": "2026-12-30-youtube-00-social-work.mp4",
+      "duration_s": 20.4
+    },
+    {
+      "discipline": "public-health",
+      "discipline_vi": "Y tế công cộng",
+      "discipline_en": "Public Health English",
+      "platform": "tiktok",
+      "format": "quiz",
+      "hook_variant": "question",
+      "hook": "Chỉ 1 đáp án đúng. Bạn chọn gì?",
+      "slot": 0,
+      "time": "20:40",
+      "voice": 1,
+      "terms": [
+        {
+          "term": "herd immunity",
+          "ipa": "/ˌhɜːd ɪˈmjuːnəti/",
+          "meaning": "miễn dịch cộng đồng",
+          "definition": "Protection when enough people are immune.",
+          "example": "Herd immunity protects vulnerable people."
+        }
+      ],
+      "quiz": {
+        "question": "Protection when enough people are immune.",
+        "options": [
+          "herd immunity",
+          "morbidity",
+          "screening"
+        ],
+        "answer": "A"
+      },
+      "caption": "🌍 Public Health English quiz: \"Protection when enough people are immune.\"\nA) herd immunity  B) morbidity  C) screening\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#PublicHealthEnglish #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
+      "title": "Public Health English quiz: H…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-30-tiktok-00-public-health",
+      "date": "2026-12-30",
+      "series_n": 57,
+      "series": "THỬ THÁCH #57",
+      "next": {
+        "time": "19:10",
+        "topic": "Thử thách #58 · Tâm lý học"
+      },
+      "file": "2026-12-30-tiktok-00-public-health.mp4",
+      "duration_s": 19.1
+    }
+  ],
+  "threads": [
+    {
+      "id": "2026-12-30-threads-00-medical",
+      "time": "09:15",
+      "discipline": "medical",
+      "format": "case",
+      "topic": "medstudent",
+      "text": "Ca trực hôm nay 🚑 Mr. Quang, 68 vào khoa Hô hấp:\n\"I've had a fever and a bad cough for three days. It hurts on the right when I breathe in.\"\n(Sốt, ho khạc đờm gỉ sắt, đau ngực phải khi hít sâu)\n\nNếu bạn là bác sĩ trực, bạn nghĩ đến gì đầu tiên?\nA) Viêm phổi cộng đồng thùy dưới phải (CURB-65 = 2)\nB) Cảm lạnh thông thường\nC) Thuyên tắc phổi\n\nTrả lời A, B hay C ở dưới nhé. 3 tiếng nữa mình đăng đáp án + giải thích trong reply ⏳\n\n#medstudent",
+      "file": "2026-12-30-instagram-00-medical.mp4",
+      "reply": "✅ Đáp án: A) Viêm phổi cộng đồng thùy dưới phải (CURB-65 = 2)\nBác sĩ nói với bệnh nhân: \"You have pneumonia, an infection in the lower part of your right lung.\"\n• Không phải Cảm lạnh thông thường: Sốt cao, ran nổ khu trú, X-quang đông đặc → viêm phổi.\n• Không phải Thuyên tắc phổi: Đờm gỉ sắt, sốt, bạch cầu và CRP tăng, X-quang đông đặc phù hợp viêm phổi hơn.\n\n🎮 Tự hỏi bệnh, khám và chẩn đoán ca này bằng tiếng Anh (miễn phí, không cần tài khoản): https://ge4u.trungminhle.com/g",
+      "reply_after_min": 180
+    }
+  ]
+}
