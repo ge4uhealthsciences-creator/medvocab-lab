@@ -1,0 +1,155 @@
+{
+  "date": "2027-01-01",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "phase": "quality: 12 videos, half clinical cases",
+  "rotation_day": 59,
+  "items": [
+    {
+      "discipline": "pharmaceutical-technology",
+      "discipline_vi": "Bào chế",
+      "discipline_en": "Pharma Technology English",
+      "platform": "youtube",
+      "format": "three_terms",
+      "hook_variant": "test",
+      "hook": "Bạn biết mấy từ trong 3 từ này?",
+      "slot": 0,
+      "time": "16:00",
+      "voice": 6,
+      "terms": [
+        {
+          "term": "batch",
+          "ipa": "/bætʃ/",
+          "meaning": "lô sản xuất",
+          "definition": "A defined quantity made in one manufacturing cycle.",
+          "example": "Each batch was documented."
+        },
+        {
+          "term": "quality control",
+          "ipa": "/ˈkwɒləti kənˈtrəʊl/",
+          "meaning": "kiểm soát chất lượng",
+          "definition": "Activities that verify product quality.",
+          "example": "Quality control results were reviewed."
+        },
+        {
+          "term": "granulation",
+          "ipa": "/ˌɡrænjəˈleɪʃən/",
+          "meaning": "tạo hạt",
+          "definition": "Forming particles into larger granules.",
+          "example": "Wet granulation improves flow."
+        }
+      ],
+      "title": "3 Pharma Technology English words in 30 seconds: batch, quality control, granulation #Shorts",
+      "caption": "• batch /bætʃ/ = lô sản xuất\n• quality control /ˈkwɒləti kənˈtrəʊl/ = kiểm soát chất lượng\n• granulation /ˌɡrænjəˈleɪʃən/ = tạo hạt\n\nBạn đã biết mấy từ? Comment số 0–3 👇 Subscribe GE4u để học Pharma Technology English miễn phí mỗi ngày.\n\n#PharmaTech #hoctienganh #Shorts #GE4u",
+      "primary_metric": "views, average view duration",
+      "id": "2027-01-01-youtube-00-pharmaceutical-technology",
+      "date": "2027-01-01",
+      "series_n": 59,
+      "series": "3 TỪ/NGÀY #59",
+      "next": {
+        "time": "10:50",
+        "topic": "Thử thách #60 · Y học cổ truyền"
+      },
+      "file": "2027-01-01-youtube-00-pharmaceutical-technology.mp4",
+      "duration_s": 23.1
+    },
+    {
+      "discipline": "nursing",
+      "discipline_vi": "Điều dưỡng",
+      "discipline_en": "Nursing English",
+      "platform": "instagram",
+      "format": "quiz",
+      "hook_variant": "dare",
+      "hook": "Sinh viên Điều dưỡng có trả lời được không?",
+      "slot": 0,
+      "time": "18:00",
+      "voice": 3,
+      "terms": [
+        {
+          "term": "pressure ulcer",
+          "ipa": "/ˈpreʃə ˌʌlsə/",
+          "meaning": "loét tì đè",
+          "definition": "Skin damage caused by prolonged pressure.",
+          "example": "Turn the patient regularly to prevent pressure ulcers."
+        }
+      ],
+      "quiz": {
+        "question": "Skin damage caused by prolonged pressure.",
+        "options": [
+          "fluid balance",
+          "pressure ulcer",
+          "dressing"
+        ],
+        "answer": "B"
+      },
+      "caption": "🩹 Nursing English quiz: \"Skin damage caused by prolonged pressure.\"\nA) fluid balance  B) pressure ulcer  C) dressing\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#NursingEnglish #hoctienganh #sinhvien #Reels #GE4u",
+      "title": "Nursing English quiz: P…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2027-01-01-instagram-00-nursing",
+      "date": "2027-01-01",
+      "series_n": 59,
+      "series": "THỬ THÁCH #59",
+      "next": {
+        "time": "19:30",
+        "topic": "Ca trực #60 · khoa Sản"
+      },
+      "file": "2027-01-01-instagram-00-nursing.mp4",
+      "duration_s": 19.43
+    },
+    {
+      "discipline": "nutrition",
+      "discipline_vi": "Dinh dưỡng",
+      "discipline_en": "Nutrition English",
+      "platform": "tiktok",
+      "format": "quiz",
+      "hook_variant": "dare",
+      "hook": "Sinh viên Dinh dưỡng có trả lời được không?",
+      "slot": 0,
+      "time": "20:10",
+      "voice": 1,
+      "terms": [
+        {
+          "term": "probiotic",
+          "ipa": "/ˌprəʊbaɪˈɒtɪk/",
+          "meaning": "lợi khuẩn",
+          "definition": "Live microorganisms that may benefit health.",
+          "example": "Yoghurt contains probiotics."
+        }
+      ],
+      "quiz": {
+        "question": "Live microorganisms that may benefit health.",
+        "options": [
+          "portion size",
+          "probiotic",
+          "mineral"
+        ],
+        "answer": "B"
+      },
+      "caption": "🥗 Nutrition English quiz: \"Live microorganisms that may benefit health.\"\nA) portion size  B) probiotic  C) mineral\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#NutritionEnglish #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
+      "title": "Nutrition English quiz: P…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2027-01-01-tiktok-00-nutrition",
+      "date": "2027-01-01",
+      "series_n": 59,
+      "series": "THỬ THÁCH #59",
+      "next": {
+        "time": "20:10",
+        "topic": "Ca trực #60 · khoa Răng Hàm Mặt"
+      },
+      "file": "2027-01-01-tiktok-00-nutrition.mp4",
+      "duration_s": 17.93
+    }
+  ],
+  "threads": [
+    {
+      "id": "2027-01-01-threads-00-nutrition",
+      "time": "10:45",
+      "discipline": "nutrition",
+      "format": "quiz",
+      "topic": "nutrition",
+      "text": "Thử nhanh cho dân Dinh dưỡng 👀\n\"Live microorganisms that may benefit health.\" là từ nào?\nA) portion size\nB) probiotic\nC) mineral\n\nComment đáp án trước khi xem reply nhé. Đáp án + cách đọc mình để ở reply sau 3 tiếng ⏳\n\n#nutrition",
+      "file": "2027-01-01-tiktok-00-nutrition.mp4",
+      "reply": "✅ Đáp án: B) probiotic /ˌprəʊbaɪˈɒtɪk/ = lợi khuẩn\nVí dụ: Yoghurt contains probiotics.\n\nBạn đúng không? Follow GE4u để mỗi ngày có 1 câu Nutrition English như này.",
+      "reply_after_min": 180
+    }
+  ]
+}
