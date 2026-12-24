@@ -21,17 +21,17 @@ header{background:linear-gradient(135deg,#15334b,#087e83);color:white;padding:40
 <body>
 <header><div class="wrap"><div>GE4u · English for Health Sciences</div><h1>Learn by discipline.<br>Practise interactively.</h1><p>Chọn ngành để xem mẫu học thử, luyện bài tập tương tác và gửi yêu cầu mua bộ học liệu phù hợp.</p><div class="actions"><a class="btn primary" href="ge4u-health-sciences.html">Khám phá tất cả kênh</a><a class="btn" href="./">MedVocab Lab</a></div></div></header>
 <main>
-<section class="notice"><strong>Mỗi bộ học liệu được tổ chức theo ngành.</strong><p class="muted">Trang mẫu hiện có từ vựng, IPA, nghĩa tiếng Việt, ví dụ và bài kiểm tra nhanh. Bài luyện tình huống và tài liệu có thể in được cung cấp tùy theo từng kênh. Giá hiển thị là mức thử nghiệm; việc gửi yêu cầu chưa xác nhận thanh toán hoặc giao tài liệu tự động.</p></section>
+<section class="notice"><strong>Mỗi bộ học liệu được tổ chức theo ngành.</strong><p class="muted">Trang mẫu hiện có từ vựng, IPA, nghĩa tiếng Việt, ví dụ và bài kiểm tra nhanh. Bài luyện tình huống và tài liệu có thể in được cung cấp tùy theo từng kênh. Mỗi bộ học liệu 99.000đ. Sau khi gửi yêu cầu, bạn nhận ngay mã QR chuyển khoản đúng số tiền; GE4u gửi tài liệu sau khi kiểm tra đã nhận tiền.</p></section>
 <section id="products" class="grid"><p>Đang tải danh mục…</p></section>
 <section class="notice" id="order">
-<h2>Gửi yêu cầu mua học liệu</h2><p class="muted">Chọn bộ học liệu. Người bán sẽ nhận yêu cầu qua email và liên hệ để xác nhận giá, phương thức thanh toán và cách nhận tài liệu.</p>
+<h2>Gửi yêu cầu mua học liệu</h2><p class="muted">Chọn bộ học liệu. Gửi yêu cầu, rồi quét mã QR ở trang hiện ra để thanh toán 99.000đ. Tài liệu được gửi qua email hoặc số điện thoại bạn nhập sau khi GE4u kiểm tra đã nhận tiền.</p>
 <form id="orderForm" action="https://script.google.com/macros/s/AKfycbwUfx0ac8xLA-C0B8OyTanGwNlM3Cp_LCr4Trsj-QmSBkK93Nh72Qeb98J3s2IH7OB0sQ/exec" method="POST" target="_blank">
 <label for="product">Bộ học liệu</label><select id="product" name="product" required></select>
 <label for="name">Tên của bạn</label><input id="name" name="name" required maxlength="100" autocomplete="name">
 <label for="contact">Email hoặc số điện thoại</label><input id="contact" name="contact" required maxlength="200" autocomplete="email">
 <div style="position:absolute;left:-10000px" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
 <label style="display:flex;gap:8px;align-items:flex-start;font-weight:400"><input type="checkbox" name="consent" value="yes" required style="width:auto;margin-top:6px"><span>Tôi đồng ý cung cấp thông tin trên để GE4u xử lý yêu cầu mua và liên hệ về đơn hàng.</span></label>
-<p><button class="primary" type="submit">Gửi yêu cầu mua</button></p>
+<p><button class="primary" type="submit">Gửi yêu cầu và nhận mã QR</button></p>
 <p class="muted" id="orderStatus" aria-live="polite">Không gửi mật khẩu, mã OTP hoặc thông tin đăng nhập ngân hàng.</p>
 </form>
 </section>
@@ -49,7 +49,7 @@ function chooseProduct(id,card){
   document.querySelectorAll('.product-card').forEach(el=>el.classList.remove('selected-product'));
   if(card)card.classList.add('selected-product');
   const product=window.ge4uProducts?.find(p=>p.id===id);
-  status.textContent=product?'Đã chọn: '+product.vi+' — '+product.name+'. Điền thông tin bên dưới để gửi yêu cầu; chưa cần thanh toán.':'Đã chọn bộ học liệu. Điền thông tin bên dưới để gửi yêu cầu.';
+  status.textContent=product?'Đã chọn: '+product.vi+' — '+product.name+'. Điền thông tin bên dưới, rồi thanh toán bằng mã QR ở trang hiện ra.':'Đã chọn bộ học liệu. Điền thông tin bên dưới để gửi yêu cầu.';
   history.replaceState(null,'','#order?product='+encodeURIComponent(id));
   document.getElementById('order').scrollIntoView({behavior:'smooth',block:'start'});
   document.getElementById('name').focus({preventScroll:true});
@@ -63,7 +63,7 @@ fetch(catalogueUrl).then(r=>{if(!r.ok)throw Error('catalogue');return r.json()})
     const h=document.createElement('h2');h.textContent=p.name;article.append(h);
     const desc=document.createElement('p');desc.className='muted';desc.textContent=p.subtitle;article.append(desc);
     const price=document.createElement('p');price.className='price';price.textContent=Number(data.pilot_price).toLocaleString('vi-VN')+'đ';article.append(price);
-    const priceNote=document.createElement('p');priceNote.className='price-note';priceNote.textContent='Giá thử nghiệm, chưa phải giá bán được xác nhận';article.append(priceNote);
+    const priceNote=document.createElement('p');priceNote.className='price-note';priceNote.textContent='Thanh toán bằng mã QR ngân hàng';article.append(priceNote);
     const ul=document.createElement('ul');p.formats.forEach(f=>{const li=document.createElement('li');li.textContent=f;ul.append(li)});article.append(ul);
     const actions=document.createElement('div');actions.className='actions';
     actions.append(link(p.sample_url,'Học thử',true),link(p.practice_url,'Luyện tập',false));
@@ -73,9 +73,9 @@ fetch(catalogueUrl).then(r=>{if(!r.ok)throw Error('catalogue');return r.json()})
   });
   const params=new URLSearchParams(location.search);
   const requested=params.get('product')||new URLSearchParams(location.hash.split('?')[1]||'').get('product');
-  if(requested&&data.products.some(p=>p.id===requested)){select.value=requested;const card=document.querySelector('[data-product="'+CSS.escape(requested)+'"]');if(card)card.classList.add('selected-product');const selected=data.products.find(p=>p.id===requested);status.textContent='Bạn đang đặt mua: '+selected.vi+' — '+selected.name+'. Điền thông tin bên dưới để gửi yêu cầu; chưa cần thanh toán.';document.getElementById('order').scrollIntoView({behavior:'auto',block:'start'})}
+  if(requested&&data.products.some(p=>p.id===requested)){select.value=requested;const card=document.querySelector('[data-product="'+CSS.escape(requested)+'"]');if(card)card.classList.add('selected-product');const selected=data.products.find(p=>p.id===requested);status.textContent='Bạn đang đặt mua: '+selected.vi+' — '+selected.name+'. Điền thông tin bên dưới, rồi thanh toán bằng mã QR ở trang hiện ra.';document.getElementById('order').scrollIntoView({behavior:'auto',block:'start'})}
 }).catch(()=>{cards.textContent='Danh mục hiện không tải được. Vui lòng tải lại trang.'});
-select.addEventListener('change',()=>{document.querySelectorAll('.product-card').forEach(el=>el.classList.toggle('selected-product',el.dataset.product===select.value));const p=window.ge4uProducts?.find(item=>item.id===select.value);if(p)status.textContent='Đã chọn: '+p.vi+' — '+p.name+'. Điền thông tin để gửi yêu cầu; chưa cần thanh toán.'});
-form.addEventListener('submit',()=>{status.textContent='Đang mở trang xử lý yêu cầu trong tab mới. Chỉ coi là đã gửi khi trang đó hiển thị mã yêu cầu; nếu có lỗi, vui lòng chưa thanh toán.'});
+select.addEventListener('change',()=>{document.querySelectorAll('.product-card').forEach(el=>el.classList.toggle('selected-product',el.dataset.product===select.value));const p=window.ge4uProducts?.find(item=>item.id===select.value);if(p)status.textContent='Đã chọn: '+p.vi+' — '+p.name+'. Điền thông tin, rồi thanh toán bằng mã QR ở trang hiện ra.'});
+form.addEventListener('submit',()=>{status.textContent='Đang mở trang xử lý yêu cầu trong tab mới. Chỉ chuyển khoản khi trang đó hiện mã yêu cầu và mã QR; nếu có lỗi, vui lòng chưa thanh toán.'});
 </script>
 </body></html>

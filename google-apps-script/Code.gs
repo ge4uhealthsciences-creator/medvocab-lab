@@ -128,9 +128,35 @@ function doPost(e) {
     '<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
     '<body style="font:16px/1.6 system-ui,sans-serif;max-width:650px;margin:48px auto;padding:20px;color:#173047">' +
     '<h1>Đã ghi nhận yêu cầu đặt mua</h1><p>Mã yêu cầu: <strong>' + escapeHtml_(orderId) + '</strong></p>' +
-    '<p>Yêu cầu đã được lưu vào hệ thống. Đây chưa phải xác nhận thanh toán.</p>' +
+    paymentBlock_(orderId) +
     '<p>Vui lòng lưu mã yêu cầu để đối chiếu khi liên hệ.</p></body></html>'
   ).setXFrameOptionsMode(HtmlService.XFrameOptionsMode.ALLOWALL);
+}
+
+// Payee details are the same public document the game shop reads (Firestore config/payment).
+const PAYMENT_CONFIG_URL = "https://firestore.googleapis.com/v1/projects/medical-english-b8ff5/databases/(default)/documents/config/payment";
+function paymentConfig_() {
+  try {
+    const r = UrlFetchApp.fetch(PAYMENT_CONFIG_URL, {muteHttpExceptions: true});
+    if (r.getResponseCode() !== 200) return null;
+    const f = JSON.parse(r.getContentText()).fields || {};
+    const v = (k) => (f[k] && (f[k].stringValue || f[k].integerValue)) || "";
+    const pay = {bankBin: v("bankBin"), accountNo: v("accountNo"), accountName: v("accountName"), bankName: v("bankName")};
+    return pay.bankBin && pay.accountNo ? pay : null;
+  } catch (err) { return null; }
+}
+function paymentBlock_(orderId) {
+  const pay = paymentConfig_();
+  const priceText = PRODUCT_PRICE_VND.toLocaleString("vi-VN") + "đ";
+  if (!pay) return '<p>Yêu cầu đã được lưu. GE4u sẽ liên hệ để gửi thông tin thanh toán. Vui lòng chưa chuyển khoản khi chưa có mã QR.</p>';
+  const qr = "https://img.vietqr.io/image/" + encodeURIComponent(pay.bankBin) + "-" + encodeURIComponent(pay.accountNo) +
+    "-compact2.png?amount=" + PRODUCT_PRICE_VND + "&addInfo=" + encodeURIComponent(orderId) + "&accountName=" + encodeURIComponent(pay.accountName);
+  return '<h2 style="font-size:1.15rem;margin-top:24px">Thanh toán ' + priceText + ' bằng mã QR</h2>' +
+    '<p>Mở app ngân hàng, quét mã dưới đây. Số tiền và nội dung chuyển khoản đã điền sẵn.</p>' +
+    '<p><img alt="Mã VietQR" src="' + escapeHtml_(qr) + '" style="width:260px;max-width:100%;border:1px solid #dce6ec;border-radius:12px"></p>' +
+    '<p>Ngân hàng: ' + escapeHtml_(pay.bankName) + '<br>Số tài khoản: ' + escapeHtml_(pay.accountNo) + '<br>Chủ tài khoản: ' + escapeHtml_(pay.accountName) +
+    '<br>Số tiền: ' + priceText + '<br>Nội dung chuyển khoản: <strong>' + escapeHtml_(orderId) + '</strong></p>' +
+    '<p>GE4u gửi bộ học liệu qua email hoặc số điện thoại bạn đã nhập sau khi kiểm tra đã nhận tiền, thường trong ngày.</p>';
 }
 
 function doGet() {
