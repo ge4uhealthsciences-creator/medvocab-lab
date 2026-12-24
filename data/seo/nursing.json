@@ -1,0 +1,194 @@
+{
+ "slug": "tieng-anh-dieu-duong",
+ "vi": "Điều dưỡng",
+ "en": "Nursing English",
+ "keyword": "tiếng Anh điều dưỡng",
+ "title": "Tiếng Anh điều dưỡng: từ vựng, mẫu câu bàn giao và bài luyện",
+ "meta": "Học tiếng Anh điều dưỡng miễn phí: từ vựng có IPA và nghĩa tiếng Việt, học liệu chuyên sâu về bàn giao ca theo SBAR, tình huống và trắc nghiệm.",
+ "intro": [
+  "Tiếng Anh điều dưỡng giúp người điều dưỡng ghi chép, bàn giao và giải thích chăm sóc cho người bệnh bằng câu ngắn, rõ và an toàn. Các thuật ngữ dưới đây là nhóm từ dùng nhiều nhất trong ca trực, mỗi từ có phiên âm, nghĩa tiếng Việt và ví dụ.",
+  "Học liệu chuyên sâu tập trung vào bàn giao ca theo khung SBAR, vì bàn giao thiếu thông tin là một nguyên nhân thường gặp của sự cố an toàn người bệnh. Bạn có thể luyện ngay với tình huống mẫu và bài trắc nghiệm cuối trang."
+ ],
+ "deep": {
+  "title": "Bàn giao ca bằng tiếng Anh theo SBAR",
+  "outcomes": [
+   "Trình bày bàn giao theo 4 phần Situation, Background, Assessment, Recommendation.",
+   "Báo cáo dấu hiệu sinh tồn bằng câu đúng đơn vị và đúng thì.",
+   "Đề xuất hành động rõ ràng khi cần bác sĩ đánh giá."
+  ],
+  "terms": [
+   {
+    "term": "handover",
+    "ipa": "/ˈhændəʊvə/",
+    "vi": "bàn giao (ca)",
+    "word_parts": "hand + over",
+    "definition": "The transfer of information and responsibility for a patient between staff.",
+    "collocations": [
+     "give a handover",
+     "bedside handover"
+    ],
+    "example": "The night nurse gave a bedside handover at 7 a.m.",
+    "confusion": "Handover là danh từ; động từ là hand over."
+   },
+   {
+    "term": "SBAR",
+    "ipa": "/ˈesbɑː/",
+    "vi": "khung SBAR (Tình huống – Bối cảnh – Đánh giá – Đề xuất)",
+    "word_parts": "Situation, Background, Assessment, Recommendation",
+    "definition": "A structured format for communicating important patient information.",
+    "collocations": [
+     "use SBAR",
+     "SBAR handover"
+    ],
+    "example": "She used SBAR to call the doctor about the patient's low blood pressure.",
+    "confusion": "Không bỏ phần Recommendation: người nhận cần biết bạn đề nghị gì."
+   },
+   {
+    "term": "vital signs",
+    "ipa": "/ˈvaɪtəl saɪnz/",
+    "vi": "dấu hiệu sinh tồn",
+    "word_parts": "vital (of life) + signs",
+    "definition": "Basic measurements such as temperature, pulse, respiratory rate, blood pressure and oxygen saturation.",
+    "collocations": [
+     "check vital signs",
+     "record vital signs"
+    ],
+    "example": "Vital signs are recorded every four hours.",
+    "confusion": "Thường dùng số nhiều: vital signs."
+   },
+   {
+    "term": "oxygen saturation",
+    "ipa": "/ˈɒksɪdʒən ˌsætʃəˈreɪʃən/",
+    "vi": "độ bão hòa oxy (SpO2)",
+    "word_parts": "oxygen + saturate + -ion",
+    "definition": "The percentage of haemoglobin carrying oxygen, usually measured with a pulse oximeter.",
+    "collocations": [
+     "oxygen saturation of 92 per cent",
+     "sats dropping"
+    ],
+    "example": "Her oxygen saturation is 91 per cent on room air.",
+    "confusion": "Nói “on room air” hay “on 2 litres of oxygen” để người nghe hiểu bối cảnh."
+   },
+   {
+    "term": "deteriorate",
+    "ipa": "/dɪˈtɪəriəreɪt/",
+    "vi": "diễn tiến xấu đi",
+    "word_parts": "deterior- (worse) + -ate",
+    "definition": "To become worse in condition.",
+    "collocations": [
+     "the patient is deteriorating",
+     "rapid deterioration"
+    ],
+    "example": "I am concerned that the patient is deteriorating.",
+    "confusion": "Danh từ: deterioration."
+   },
+   {
+    "term": "fluid balance",
+    "ipa": "/ˈfluːɪd ˈbæləns/",
+    "vi": "bilan dịch (cân bằng dịch vào – ra)",
+    "word_parts": "fluid + balance",
+    "definition": "A record comparing fluid intake with fluid output.",
+    "collocations": [
+     "monitor fluid balance",
+     "positive fluid balance"
+    ],
+    "example": "His fluid balance is positive by 1.5 litres.",
+    "confusion": "Intake là dịch vào, output là dịch ra."
+   },
+   {
+    "term": "pressure ulcer",
+    "ipa": "/ˈpreʃə ˈʌlsə/",
+    "vi": "loét do tì đè",
+    "word_parts": "pressure + ulcer",
+    "definition": "Damage to the skin and underlying tissue caused by prolonged pressure.",
+    "collocations": [
+     "prevent pressure ulcers",
+     "reposition the patient"
+    ],
+    "example": "We reposition him every two hours to prevent pressure ulcers.",
+    "confusion": "Còn gọi pressure injury hoặc bedsore (thông dụng)."
+   },
+   {
+    "term": "escalate",
+    "ipa": "/ˈeskəleɪt/",
+    "vi": "báo cáo lên tuyến trên",
+    "word_parts": "escalat- + -e",
+    "definition": "To report a concern to a more senior colleague or team for review.",
+    "collocations": [
+     "escalate a concern",
+     "escalate to the medical team"
+    ],
+    "example": "If the score rises, escalate to the doctor on call.",
+    "confusion": "Trong bệnh viện, escalate là báo cáo xin hỗ trợ, không phải “leo thang”."
+   }
+  ],
+  "case": {
+   "title": "Gọi bác sĩ khi người bệnh tụt huyết áp",
+   "scenario": "A post-operative patient's blood pressure has dropped and their heart rate has risen. You call the doctor on duty using SBAR. This scenario is for language practice only.",
+   "model_response": "Situation: I am calling about Mr Nam in bed 12; his blood pressure has dropped to 90/55 and his heart rate is 118. Background: he had abdominal surgery yesterday. Assessment: I am concerned he may be deteriorating. Recommendation: could you please review him within the next 15 minutes?",
+   "target_collocations": [
+    "I am calling about",
+    "his blood pressure has dropped to",
+    "I am concerned",
+    "could you please review him"
+   ]
+  },
+  "quiz": [
+   {
+    "q": "In SBAR, the “R” stands for…",
+    "options": [
+     "Result",
+     "Recommendation",
+     "Record"
+    ],
+    "answer": "Recommendation",
+    "explanation": "R is what you are asking the receiver to do."
+   },
+   {
+    "q": "“She is 91 per cent on room air” reports…",
+    "options": [
+     "fluid balance",
+     "oxygen saturation",
+     "pulse"
+    ],
+    "answer": "oxygen saturation",
+    "explanation": "Oxygen saturation is given as a percentage."
+   },
+   {
+    "q": "To report a concern to the medical team is to…",
+    "options": [
+     "escalate",
+     "deteriorate",
+     "reposition"
+    ],
+    "answer": "escalate",
+    "explanation": "Escalate means to report upwards for review."
+   },
+   {
+    "q": "Which sentence belongs in “Background”?",
+    "options": [
+     "He had abdominal surgery yesterday.",
+     "Please review him now.",
+     "His BP is 90/55."
+    ],
+    "answer": "He had abdominal surgery yesterday.",
+    "explanation": "Background gives the relevant history."
+   }
+  ]
+ },
+ "faq": [
+  [
+   "Tiếng Anh điều dưỡng khác tiếng Anh y khoa thế nào?",
+   "Tiếng Anh điều dưỡng nghiêng về chăm sóc, theo dõi và bàn giao, nên câu ngắn và nhiều mẫu câu giao tiếp với người bệnh hơn."
+  ],
+  [
+   "SBAR có dùng ở Việt Nam không?",
+   "Nhiều bệnh viện đã đưa SBAR vào quy trình bàn giao và báo cáo, nên học SBAR bằng tiếng Anh giúp bạn dùng được cả trong môi trường quốc tế."
+  ],
+  [
+   "Bộ học liệu Điều dưỡng gồm những gì?",
+   "Bộ khởi động 24 thuật ngữ cốt lõi có IPA, nghĩa tiếng Việt, định nghĩa và ví dụ. Người mua được nhận miễn phí bản chuyên đề ~100 từ khi ra mắt. Gồm: file học tương tác mở trên điện thoại, học offline; flashcard có nút nghe phát âm, kéo-thả nối nghĩa, trắc nghiệm, điền từ; phần từ nguyên: 60 tiền tố – gốc từ – hậu tố; bản PDF in được kèm đáp án và lộ trình ôn 7 ngày."
+  ]
+ ],
+ "id": "nursing"
+}

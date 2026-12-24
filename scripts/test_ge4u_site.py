@@ -230,3 +230,32 @@ if "function chooseProduct" not in products_ui or "select.value=id" not in produ
 if products_ui.count("p.products") > 0:
     raise SystemExit("FAIL: purchase UI contains an unexpected products variable")
 print("PASS: all-discipline purchase CTA, product preselection, consent/honeypot and pilot-price disclaimer")
+
+
+# Discipline SEO pages: 12 static pages built from data/seo/*.json.
+seo_ids = expected
+sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
+hub_now = (ROOT / "ge4u-health-sciences.html").read_text(encoding="utf-8")
+seen_slugs = set()
+for sid in seo_ids:
+    seo = json.loads((ROOT / "data" / "seo" / f"{sid}.json").read_text(encoding="utf-8"))
+    slug = seo["slug"]
+    if seo["id"] != sid or not slug.startswith("tieng-anh-") or slug in seen_slugs:
+        raise SystemExit(f"FAIL: bad SEO id/slug for {sid}")
+    seen_slugs.add(slug)
+    page_path = ROOT / f"{slug}.html"
+    if not page_path.is_file():
+        raise SystemExit(f"FAIL: missing built page {slug}.html (run scripts/build_seo_pages.py)")
+    seo_page = page_path.read_text(encoding="utf-8")
+    for marker in (f'rel="canonical" href="https://ge4u.trungminhle.com/{slug}.html"',
+                   f"ge4u-hospital-3d.html?src=seo-{sid}", f"ge4u-products.html?product={sid}#order",
+                   'id="chuyen-sau"', '"@type": "FAQPage"', "không thay thế tư vấn chuyên môn"):
+        if marker not in seo_page:
+            raise SystemExit(f"FAIL: {slug}.html missing {marker}")
+    for ld in re.findall(r'<script type="application/ld\+json">(.*?)</script>', seo_page, re.S):
+        json.loads(ld)
+    if f"/{slug}.html" not in sitemap or f'href="{slug}.html"' not in hub_now:
+        raise SystemExit(f"FAIL: {slug}.html not in sitemap or hub")
+if len(seen_slugs) != 12:
+    raise SystemExit("FAIL: expected 12 discipline pages")
+print("PASS: 12 discipline pages with canonical, game/product CTAs, deep module, FAQ schema, sitemap and hub links")

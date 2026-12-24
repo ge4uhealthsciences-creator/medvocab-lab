@@ -1,0 +1,194 @@
+{
+ "slug": "tieng-anh-hoa-duoc",
+ "vi": "Hóa dược",
+ "en": "Pharmaceutical Chemistry English",
+ "keyword": "tiếng Anh hóa dược",
+ "title": "Tiếng Anh hóa dược: từ vựng, mô tả thí nghiệm và bài luyện",
+ "meta": "Học tiếng Anh hóa dược miễn phí: từ vựng có IPA và nghĩa tiếng Việt, học liệu chuyên sâu về mô tả tổng hợp và phân tích hợp chất, trắc nghiệm có giải thích.",
+ "intro": [
+  "Tiếng Anh hóa dược giúp sinh viên đọc bài báo, viết phần phương pháp và trình bày kết quả tổng hợp, phân tích thuốc. Các thuật ngữ dưới đây có phiên âm, nghĩa tiếng Việt và ví dụ dùng trong phòng thí nghiệm.",
+  "Học liệu chuyên sâu tập trung vào cách viết và nói về một quy trình tổng hợp – tinh chế – kiểm nghiệm, vì đây là phần sinh viên phải viết nhiều nhất trong báo cáo và khóa luận."
+ ],
+ "deep": {
+  "title": "Mô tả quy trình tổng hợp và kiểm nghiệm",
+  "outcomes": [
+   "Dùng đúng thuật ngữ tổng hợp, tinh chế và phân tích.",
+   "Viết câu phương pháp ở thể bị động, thì quá khứ.",
+   "Trình bày hiệu suất và độ tinh khiết với số liệu."
+  ],
+  "terms": [
+   {
+    "term": "synthesis",
+    "ipa": "/ˈsɪnθəsɪs/",
+    "vi": "tổng hợp",
+    "word_parts": "syn- (together) + thesis (placing)",
+    "definition": "The production of a compound by chemical reactions.",
+    "collocations": [
+     "multi-step synthesis",
+     "synthesis of the intermediate"
+    ],
+    "example": "The synthesis was completed in three steps.",
+    "confusion": "Số nhiều: syntheses; động từ: synthesise."
+   },
+   {
+    "term": "yield",
+    "ipa": "/jiːld/",
+    "vi": "hiệu suất",
+    "word_parts": "yield",
+    "definition": "The amount of product obtained, often as a percentage of the theoretical amount.",
+    "collocations": [
+     "in 78% yield",
+     "improve the yield"
+    ],
+    "example": "The product was obtained in 78% yield.",
+    "confusion": "Nói “in 78% yield”, không nói “with yield 78%”."
+   },
+   {
+    "term": "recrystallisation",
+    "ipa": "/riːˌkrɪstəlaɪˈzeɪʃən/",
+    "vi": "kết tinh lại",
+    "word_parts": "re- (again) + crystal + -isation",
+    "definition": "Purification of a solid by dissolving it and allowing crystals to form again.",
+    "collocations": [
+     "purified by recrystallisation",
+     "recrystallisation from ethanol"
+    ],
+    "example": "The crude product was purified by recrystallisation from ethanol.",
+    "confusion": "Anh Mỹ viết recrystallization."
+   },
+   {
+    "term": "melting point",
+    "ipa": "/ˈmeltɪŋ pɔɪnt/",
+    "vi": "nhiệt độ nóng chảy",
+    "word_parts": "melt + -ing + point",
+    "definition": "The temperature at which a solid becomes liquid; used to check identity and purity.",
+    "collocations": [
+     "determine the melting point",
+     "sharp melting point"
+    ],
+    "example": "The melting point was 135–136 °C.",
+    "confusion": "Khoảng nóng chảy hẹp gợi ý độ tinh khiết cao."
+   },
+   {
+    "term": "purity",
+    "ipa": "/ˈpjʊərəti/",
+    "vi": "độ tinh khiết",
+    "word_parts": "pure + -ity",
+    "definition": "The proportion of the desired compound in a sample.",
+    "collocations": [
+     "purity of 99.2%",
+     "purity by HPLC"
+    ],
+    "example": "HPLC showed a purity of 99.2%.",
+    "confusion": "Nêu luôn phương pháp đo: by HPLC."
+   },
+   {
+    "term": "HPLC",
+    "ipa": "/ˌeɪtʃ piː el ˈsiː/",
+    "vi": "sắc ký lỏng hiệu năng cao",
+    "word_parts": "high-performance liquid chromatography",
+    "definition": "A technique that separates and measures components of a mixture.",
+    "collocations": [
+     "analysed by HPLC",
+     "HPLC chromatogram"
+    ],
+    "example": "Samples were analysed by HPLC.",
+    "confusion": "Đọc từng chữ cái: H-P-L-C."
+   },
+   {
+    "term": "structure–activity relationship",
+    "ipa": "/ˈstrʌktʃər ækˈtɪvəti rɪˈleɪʃənʃɪp/",
+    "vi": "liên quan cấu trúc – tác dụng",
+    "word_parts": "structure + activity + relationship",
+    "definition": "The link between a molecule's chemical structure and its biological effect.",
+    "collocations": [
+     "SAR study",
+     "establish structure–activity relationships"
+    ],
+    "example": "The SAR study showed that the methyl group increased activity.",
+    "confusion": "Viết tắt SAR."
+   },
+   {
+    "term": "impurity",
+    "ipa": "/ɪmˈpjʊərəti/",
+    "vi": "tạp chất",
+    "word_parts": "im- (not) + pure + -ity",
+    "definition": "An unwanted substance present in a sample.",
+    "collocations": [
+     "related impurities",
+     "impurity profile"
+    ],
+    "example": "No single impurity exceeded 0.1%.",
+    "confusion": "Đối lập với purity."
+   }
+  ],
+  "case": {
+   "title": "Trình bày kết quả tổng hợp",
+   "scenario": "You present your synthesis results at a lab meeting. Describe the method, yield and purity in English. This scenario is for language practice only.",
+   "model_response": "The compound was synthesised in two steps from the starting material. The crude product was purified by recrystallisation from ethanol and obtained in 78% yield. The melting point was 135 to 136 degrees Celsius, and HPLC showed a purity of 99.2%.",
+   "target_collocations": [
+    "was synthesised in two steps",
+    "purified by recrystallisation",
+    "obtained in 78% yield",
+    "HPLC showed a purity of"
+   ]
+  },
+  "quiz": [
+   {
+    "q": "Which phrase reports yield correctly?",
+    "options": [
+     "obtained in 78% yield",
+     "obtained with 78% of yield",
+     "yield is 78 percents"
+    ],
+    "answer": "obtained in 78% yield",
+    "explanation": "The standard pattern is “in X% yield”."
+   },
+   {
+    "q": "Purifying a solid by dissolving and re-forming crystals is…",
+    "options": [
+     "recrystallisation",
+     "synthesis",
+     "chromatography"
+    ],
+    "answer": "recrystallisation",
+    "explanation": "re- means again."
+   },
+   {
+    "q": "SAR stands for…",
+    "options": [
+     "structure–activity relationship",
+     "synthesis and reaction",
+     "solubility and absorption rate"
+    ],
+    "answer": "structure–activity relationship",
+    "explanation": "SAR links structure with biological activity."
+   },
+   {
+    "q": "Method sections usually use…",
+    "options": [
+     "the past passive",
+     "the future simple",
+     "the imperative"
+    ],
+    "answer": "the past passive",
+    "explanation": "For example: “The mixture was stirred for 2 hours.”"
+   }
+  ]
+ },
+ "faq": [
+  [
+   "Viết phần phương pháp hóa dược bằng tiếng Anh thế nào?",
+   "Dùng thể bị động, thì quá khứ và câu ngắn: The mixture was stirred at room temperature for 2 hours."
+  ],
+  [
+   "Nên viết theo Anh Anh hay Anh Mỹ?",
+   "Theo yêu cầu của tạp chí. Điều quan trọng là thống nhất: synthesise/synthesize, crystallisation/crystallization."
+  ],
+  [
+   "Bộ học liệu Hóa dược gồm những gì?",
+   "Bộ khởi động 22 thuật ngữ cốt lõi có IPA, nghĩa tiếng Việt, định nghĩa và ví dụ. Người mua được nhận miễn phí bản chuyên đề ~100 từ khi ra mắt. Gồm: file học tương tác mở trên điện thoại, học offline; flashcard có nút nghe phát âm, kéo-thả nối nghĩa, trắc nghiệm, điền từ; phần từ nguyên: 60 tiền tố – gốc từ – hậu tố; bản PDF in được kèm đáp án và lộ trình ôn 7 ngày."
+  ]
+ ],
+ "id": "pharmaceutical-chemistry"
+}
