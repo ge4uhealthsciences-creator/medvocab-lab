@@ -1,0 +1,179 @@
+{
+  "date": "2027-01-03",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "phase": "quality: 12 videos, half clinical cases",
+  "rotation_day": 61,
+  "items": [
+    {
+      "discipline": "medical",
+      "discipline_vi": "Y khoa",
+      "discipline_en": "Medical English",
+      "platform": "tiktok",
+      "format": "case",
+      "hook_variant": "case",
+      "hook": "Mẹ bé An (Ms. Thao) · Nhi",
+      "slot": 0,
+      "time": "09:10",
+      "voice": 1,
+      "terms": [],
+      "case": {
+        "id": 20,
+        "dept": "ped",
+        "er": false,
+        "cc": "Bé 2 tuổi tiêu chảy 8 lần/ngày, nôn, quấy khóc",
+        "who": "Mẹ bé An (Ms. Thao)",
+        "vit": {
+          "hr": 130,
+          "bp": "95/60",
+          "sp": 99,
+          "t": 37.8
+        },
+        "says": "My son has had watery diarrhoea eight times today, and he's been sick twice.",
+        "options": [
+          {
+            "en": "He has severe dehydration and needs a drip straight away.",
+            "ok": false,
+            "vi": "Mất nước nặng",
+            "why": "Bé tỉnh, kích thích, uống háo hức → mất nước (chưa nặng); mất nước nặng khi li bì, không uống được, véo da mất rất chậm."
+          },
+          {
+            "en": "There's no dehydration. You can go home.",
+            "ok": false,
+            "vi": "Không mất nước",
+            "why": "Có ≥ 2 dấu hiệu: kích thích, mắt trũng, uống háo hức, véo da mất chậm → có mất nước."
+          },
+          {
+            "en": "He has diarrhoea with some dehydration. We can treat it with oral rehydration solution here.",
+            "ok": true,
+            "vi": "Tiêu chảy cấp có mất nước (phác đồ B của WHO)",
+            "why": ""
+          }
+        ],
+        "src": [
+          "https://medicalguidelines.msf.org/en/node/663",
+          "https://rehydrate.org/zinc/index.html"
+        ],
+        "answer": "C",
+        "dept_vi": "Nhi"
+      },
+      "title": "Bé 2 tuổi tiêu chảy 8 lần/ngày, nôn, quấy khóc: bạn chẩn đoán gì? (Medical English)",
+      "cta": true,
+      "primary_metric": "average watch time, comments with A/B/C, game trial starts",
+      "caption": "🚑 Mẹ bé An (Ms. Thao) vào khoa Nhi: \"My son has had watery diarrhoea eight times today, and he's been sick twice.\"\n(Bé 2 tuổi tiêu chảy 8 lần/ngày, nôn, quấy khóc)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Mất nước nặng\nB) Không mất nước\nC) Tiêu chảy cấp có mất nước (phác đồ B của WHO)\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#MedicalEnglish #TiengAnhYKhoa #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
+      "id": "2027-01-03-tiktok-00-medical",
+      "date": "2027-01-03",
+      "series_n": 61,
+      "series": "CA TRỰC #61",
+      "next": {
+        "time": "20:10",
+        "topic": "Thử thách #62 · Dược học"
+      },
+      "file": "2027-01-03-tiktok-00-medical.mp4",
+      "duration_s": 26.83
+    },
+    {
+      "discipline": "public-health",
+      "discipline_vi": "Y tế công cộng",
+      "discipline_en": "Public Health English",
+      "platform": "youtube",
+      "format": "three_terms",
+      "hook_variant": "list",
+      "hook": "3 từ bạn sẽ gặp khi học Y tế công cộng",
+      "slot": 0,
+      "time": "16:50",
+      "voice": 6,
+      "terms": [
+        {
+          "term": "outbreak",
+          "ipa": "/ˈaʊtbreɪk/",
+          "meaning": "ổ dịch / bùng phát",
+          "definition": "A sudden rise in cases in a limited area.",
+          "example": "An outbreak was reported at the school."
+        },
+        {
+          "term": "vaccination",
+          "ipa": "/ˌvæksɪˈneɪʃən/",
+          "meaning": "tiêm chủng",
+          "definition": "Giving a vaccine to produce immunity.",
+          "example": "Vaccination rates have increased."
+        },
+        {
+          "term": "herd immunity",
+          "ipa": "/ˌhɜːd ɪˈmjuːnəti/",
+          "meaning": "miễn dịch cộng đồng",
+          "definition": "Protection when enough people are immune.",
+          "example": "Herd immunity protects vulnerable people."
+        }
+      ],
+      "title": "3 Public Health English words in 30 seconds: outbreak, vaccination, herd immunity #Shorts",
+      "caption": "• outbreak /ˈaʊtbreɪk/ = ổ dịch / bùng phát\n• vaccination /ˌvæksɪˈneɪʃən/ = tiêm chủng\n• herd immunity /ˌhɜːd ɪˈmjuːnəti/ = miễn dịch cộng đồng\n\nBạn đã biết mấy từ? Comment số 0–3 👇 Subscribe GE4u để học Public Health English miễn phí mỗi ngày.\n\n#PublicHealthEnglish #hoctienganh #Shorts #GE4u",
+      "primary_metric": "views, average view duration",
+      "id": "2027-01-03-youtube-00-public-health",
+      "date": "2027-01-03",
+      "series_n": 61,
+      "series": "3 TỪ/NGÀY #61",
+      "next": {
+        "time": "12:50",
+        "topic": "Thử thách #62 · Tâm lý học"
+      },
+      "file": "2027-01-03-youtube-00-public-health.mp4",
+      "duration_s": 20.23
+    },
+    {
+      "discipline": "social-work",
+      "discipline_vi": "Công tác xã hội",
+      "discipline_en": "Social Work English",
+      "platform": "instagram",
+      "format": "quiz",
+      "hook_variant": "timer",
+      "hook": "3 giây. Chọn nhanh!",
+      "slot": 0,
+      "time": "19:30",
+      "voice": 3,
+      "terms": [
+        {
+          "term": "empowerment",
+          "ipa": "/ɪmˈpaʊəmənt/",
+          "meaning": "trao quyền",
+          "definition": "Helping people gain control over their lives.",
+          "example": "The programme focuses on empowerment."
+        }
+      ],
+      "quiz": {
+        "question": "Helping people gain control over their lives.",
+        "options": [
+          "rapport",
+          "social inclusion",
+          "empowerment"
+        ],
+        "answer": "C"
+      },
+      "caption": "🤝 Social Work English quiz: \"Helping people gain control over their lives.\"\nA) rapport  B) social inclusion  C) empowerment\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#SocialWorkEnglish #hoctienganh #sinhvien #Reels #GE4u",
+      "title": "Social Work English quiz: E…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2027-01-03-instagram-00-social-work",
+      "date": "2027-01-03",
+      "series_n": 61,
+      "series": "THỬ THÁCH #61",
+      "next": {
+        "time": "18:30",
+        "topic": "Thử thách #62 · Hóa dược"
+      },
+      "file": "2027-01-03-instagram-00-social-work.mp4",
+      "duration_s": 19.97
+    }
+  ],
+  "threads": [
+    {
+      "id": "2027-01-03-threads-00-medical",
+      "time": "10:15",
+      "discipline": "medical",
+      "format": "case",
+      "topic": "medstudent",
+      "text": "Ca trực hôm nay 🚑 Mẹ bé An (Ms. Thao) vào khoa Nhi:\n\"My son has had watery diarrhoea eight times today, and he's been sick twice.\"\n(Bé 2 tuổi tiêu chảy 8 lần/ngày, nôn, quấy khóc)\n\nNếu bạn là bác sĩ trực, bạn nghĩ đến gì đầu tiên?\nA) Mất nước nặng\nB) Không mất nước\nC) Tiêu chảy cấp có mất nước (phác đồ B của WHO)\n\nTrả lời A, B hay C ở dưới nhé. 3 tiếng nữa mình đăng đáp án + giải thích trong reply ⏳\n\n#medstudent",
+      "file": "2027-01-03-tiktok-00-medical.mp4",
+      "reply": "✅ Đáp án: C) Tiêu chảy cấp có mất nước (phác đồ B của WHO)\nBác sĩ nói với bệnh nhân: \"He has diarrhoea with some dehydration. We can treat it with oral rehydration solution here.\"\n• Không phải Mất nước nặng: Bé tỉnh, kích thích, uống háo hức → mất nước (chưa nặng); mất nước nặng khi li bì, không uống được, véo da mất rất chậm.\n• Không phải Không mất nước: Có ≥ 2 dấu hiệu: kích thích, mắt trũng, uống háo hức, véo da mất chậm → có mất nước.\n\n🎮 Tự hỏi bệnh, khám và chẩn đoán ca ",
+      "reply_after_min": 180
+    }
+  ]
+}
