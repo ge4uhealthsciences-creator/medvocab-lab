@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-29",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "phase": "quality: 12 videos, half clinical cases",
+  "rotation_day": 56,
+  "items": [
+    {
+      "discipline": "midwifery",
+      "discipline_vi": "Hộ sinh",
+      "discipline_en": "Midwifery English",
+      "platform": "youtube",
+      "format": "case",
+      "hook_variant": "case",
+      "hook": "Ms. Yen, 29 · Sản",
+      "slot": 0,
+      "time": "14:50",
+      "voice": 6,
+      "terms": [],
+      "case": {
+        "id": 37,
+        "dept": "ob",
+        "er": false,
+        "cc": "Khí hư loãng màu xám, mùi tanh, nặng hơn sau quan hệ",
+        "who": "Ms. Yen, 29",
+        "vit": {
+          "hr": 74,
+          "bp": "110/70",
+          "sp": 99,
+          "t": 36.7
+        },
+        "says": "I've had a watery discharge for about a week. It smells fishy, especially after sex, and I'm embarrassed.",
+        "options": [
+          {
+            "en": "You have bacterial vaginosis. The normal balance of bacteria in the vagina has changed.",
+            "ok": true,
+            "vi": "Viêm âm đạo do vi khuẩn (đủ 3/4 tiêu chuẩn Amsel)",
+            "why": ""
+          },
+          {
+            "en": "It's thrush, a yeast infection.",
+            "ok": false,
+            "vi": "Nấm Candida âm đạo",
+            "why": "Đủ tiêu chuẩn Amsel: khí hư xám loãng, pH > 4,5, test mùi dương tính, có tế bào đầu mối."
+          },
+          {
+            "en": "It's a sexually transmitted infection, so your husband must be treated too.",
+            "ok": false,
+            "vi": "Bệnh lây truyền qua đường tình dục",
+            "why": "MSD Manual: viêm âm đạo do vi khuẩn không cần điều trị bạn tình thường quy."
+          }
+        ],
+        "src": [
+          "https://www.msdmanuals.com/vi/professional/phụ-khoa-và-sản-khoa/viêm-âm-đạo-viêm-cổ-tử-cung-và-bệnh-viêm-vùng-chậu/viêm-âm-đạo-do-vi-khuẩn-bv",
+          "https://www.ncbi.nlm.nih.gov/books/NBK459216/"
+        ],
+        "answer": "A",
+        "dept_vi": "Sản"
+      },
+      "title": "Khí hư loãng màu xám, mùi tanh, nặng hơn sau quan hệ: bạn chẩn đoán gì? (Midwifery English) #Shorts",
+      "cta": true,
+      "primary_metric": "average watch time, comments with A/B/C, game trial starts",
+      "caption": "🚑 Ms. Yen, 29 vào khoa Sản: \"I've had a watery discharge for about a week. It smells fishy, especially after sex, and I'm embarrassed.\"\n(Khí hư loãng màu xám, mùi tanh, nặng hơn sau quan hệ)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Viêm âm đạo do vi khuẩn (đủ 3/4 tiêu chuẩn Amsel)\nB) Nấm Candida âm đạo\nC) Bệnh lây truyền qua đường tình dục\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#MidwiferyEnglish #TiengAnhYKhoa #hoctienganh #Shorts #GE4u",
+      "id": "2026-12-29-youtube-00-midwifery",
+      "date": "2026-12-29",
+      "series_n": 56,
+      "series": "CA TRỰC #56",
+      "next": {
+        "time": "16:50",
+        "topic": "Thử thách #57 · Công tác xã hội"
+      },
+      "file": "2026-12-29-youtube-00-midwifery.mp4",
+      "duration_s": 29.2
+    },
+    {
+      "discipline": "dentistry",
+      "discipline_vi": "Răng Hàm Mặt",
+      "discipline_en": "Dental English",
+      "platform": "instagram",
+      "format": "case",
+      "hook_variant": "case",
+      "hook": "Mr. Thinh, 47 · Răng Hàm Mặt",
+      "slot": 0,
+      "time": "17:30",
+      "voice": 3,
+      "terms": [],
+      "case": {
+        "id": 70,
+        "dept": "dent",
+        "er": false,
+        "cc": "Chảy máu chân răng khi đánh răng, hôi miệng, răng hơi lung lay",
+        "who": "Mr. Thinh, 47",
+        "vit": {
+          "hr": 80,
+          "bp": "130/82",
+          "sp": 98,
+          "t": 36.7
+        },
+        "says": "My gums bleed every time I brush, and my wife says I have bad breath. Some of my bottom teeth feel a bit loose.",
+        "options": [
+          {
+            "en": "You have a dental abscess.",
+            "ok": false,
+            "vi": "Áp xe răng",
+            "why": "Không sưng, không đau, không có ổ mủ khu trú."
+          },
+          {
+            "en": "You have gum disease that has damaged the bone around your teeth. This is called periodontitis.",
+            "ok": true,
+            "vi": "Viêm nha chu",
+            "why": ""
+          },
+          {
+            "en": "It's only mild gum inflammation.",
+            "ok": false,
+            "vi": "Viêm lợi đơn thuần",
+            "why": "Có túi lợi sâu, tiêu xương, răng lung lay → đã là viêm nha chu."
+          }
+        ],
+        "src": null,
+        "answer": "B",
+        "dept_vi": "Răng Hàm Mặt"
+      },
+      "title": "Chảy máu chân răng khi đánh răng, hôi miệng, răng hơi lung lay: bạn chẩn đoán gì? (Dental English)",
+      "cta": true,
+      "primary_metric": "average watch time, comments with A/B/C, game trial starts",
+      "caption": "🚑 Mr. Thinh, 47 vào khoa Răng Hàm Mặt: \"My gums bleed every time I brush, and my wife says I have bad breath. Some of my bottom teeth feel a bit loose.\"\n(Chảy máu chân răng khi đánh răng, hôi miệng, răng hơi lung lay)\n\nHỏi bệnh, khám và xét nghiệm xong, chẩn đoán đúng là gì?\nA) Áp xe răng\nB) Viêm nha chu\nC) Viêm lợi đơn thuần\n\nComment A, B hoặc C 👇 Đáp án ở cuối video.\n🎮 Chơi trọn ca này trong game GE4u English Ward (chơi thử miễn phí, không cần tài khoản): link ở bio GE4u.\n\n#DentalEnglish #TiengAnhYKhoa #hoctienganh #sinhvien #Reels #GE4u",
+      "id": "2026-12-29-instagram-00-dentistry",
+      "date": "2026-12-29",
+      "series_n": 56,
+      "series": "CA TRỰC #56",
+      "next": {
+        "time": "12:30",
+        "topic": "Ca trực #57 · khoa Hô hấp"
+      },
+      "file": "2026-12-29-instagram-00-dentistry.mp4",
+      "duration_s": 29.67
+    },
+    {
+      "discipline": "traditional-medicine",
+      "discipline_vi": "Y học cổ truyền",
+      "discipline_en": "Traditional Medicine English",
+      "platform": "tiktok",
+      "format": "quiz",
+      "hook_variant": "dare",
+      "hook": "Sinh viên Y học cổ truyền có trả lời được không?",
+      "slot": 0,
+      "time": "18:10",
+      "voice": 1,
+      "terms": [
+        {
+          "term": "acupuncture",
+          "ipa": "/ˈækjuˌpʌŋktʃə/",
+          "meaning": "châm cứu",
+          "definition": "Inserting fine needles at specific points on the body.",
+          "example": "She tried acupuncture for back pain."
+        }
+      ],
+      "quiz": {
+        "question": "Inserting fine needles at specific points on the body.",
+        "options": [
+          "medicinal herb",
+          "acupuncture",
+          "pharmacognosy"
+        ],
+        "answer": "B"
+      },
+      "caption": "🌿 Traditional Medicine English quiz: \"Inserting fine needles at specific points on the body.\"\nA) medicinal herb  B) acupuncture  C) pharmacognosy\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#TraditionalMedicine #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
+      "title": "Traditional Medicine English quiz: A…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-29-tiktok-00-traditional-medicine",
+      "date": "2026-12-29",
+      "series_n": 56,
+      "series": "THỬ THÁCH #56",
+      "next": {
+        "time": "20:40",
+        "topic": "Thử thách #57 · Y tế công cộng"
+      },
+      "file": "2026-12-29-tiktok-00-traditional-medicine.mp4",
+      "duration_s": 20.43
+    }
+  ],
+  "threads": [
+    {
+      "id": "2026-12-29-threads-00-midwifery",
+      "time": "09:45",
+      "discipline": "midwifery",
+      "format": "case",
+      "topic": "midwifery",
+      "text": "Ca trực hôm nay 🚑 Ms. Yen, 29 vào khoa Sản:\n\"I've had a watery discharge for about a week. It smells fishy, especially after sex, and I'm embarrassed.\"\n(Khí hư loãng màu xám, mùi tanh, nặng hơn sau quan hệ)\n\nNếu bạn là bác sĩ trực, bạn nghĩ đến gì đầu tiên?\nA) Viêm âm đạo do vi khuẩn (đủ 3/4 tiêu chuẩn Amsel)\nB) Nấm Candida âm đạo\nC) Bệnh lây truyền qua đường tình dục\n\nTrả lời A, B hay C ở dưới nhé. 3 tiếng nữa mình đăng đáp án + giải thích trong reply ⏳\n\n#midwifery",
+      "file": "2026-12-29-youtube-00-midwifery.mp4",
+      "reply": "✅ Đáp án: A) Viêm âm đạo do vi khuẩn (đủ 3/4 tiêu chuẩn Amsel)\nBác sĩ nói với bệnh nhân: \"You have bacterial vaginosis. The normal balance of bacteria in the vagina has changed.\"\n• Không phải Nấm Candida âm đạo: Đủ tiêu chuẩn Amsel: khí hư xám loãng, pH > 4,5, test mùi dương tính, có tế bào đầu mối.\n• Không phải Bệnh lây truyền qua đường tình dục: MSD Manual: viêm âm đạo do vi khuẩn không cần điều trị bạn tình thường quy.\n\n🎮 Tự hỏi bệnh, khám và chẩn đoán ca này bằng tiếng An",
+      "reply_after_min": 180
+    }
+  ]
+}
