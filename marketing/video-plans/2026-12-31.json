@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-31",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "phase": "quality: 12 videos, half clinical cases",
+  "rotation_day": 58,
+  "items": [
+    {
+      "discipline": "pharmacy",
+      "discipline_vi": "Dược học",
+      "discipline_en": "Pharmacy English",
+      "platform": "instagram",
+      "format": "quiz",
+      "hook_variant": "timer",
+      "hook": "3 giây. Chọn nhanh!",
+      "slot": 0,
+      "time": "09:30",
+      "voice": 3,
+      "terms": [
+        {
+          "term": "adherence",
+          "ipa": "/ədˈhɪərəns/",
+          "meaning": "tuân thủ điều trị",
+          "definition": "How well a patient takes medicine as agreed.",
+          "example": "Good adherence improves outcomes."
+        }
+      ],
+      "quiz": {
+        "question": "How well a patient takes medicine as agreed.",
+        "options": [
+          "expiry date",
+          "antibiotic",
+          "adherence"
+        ],
+        "answer": "C"
+      },
+      "caption": "💊 Pharmacy English quiz: \"How well a patient takes medicine as agreed.\"\nA) expiry date  B) antibiotic  C) adherence\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#PharmacyEnglish #hoctienganh #sinhvien #Reels #GE4u",
+      "title": "Pharmacy English quiz: A…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-31-instagram-00-pharmacy",
+      "date": "2026-12-31",
+      "series_n": 58,
+      "series": "THỬ THÁCH #58",
+      "next": {
+        "time": "18:00",
+        "topic": "Thử thách #59 · Điều dưỡng"
+      },
+      "file": "2026-12-31-instagram-00-pharmacy.mp4",
+      "duration_s": 18.8
+    },
+    {
+      "discipline": "pharmaceutical-chemistry",
+      "discipline_vi": "Hóa dược",
+      "discipline_en": "Pharma Chemistry English",
+      "platform": "youtube",
+      "format": "three_terms",
+      "hook_variant": "list",
+      "hook": "3 từ bạn sẽ gặp khi học Hóa dược",
+      "slot": 0,
+      "time": "17:50",
+      "voice": 6,
+      "terms": [
+        {
+          "term": "chirality",
+          "ipa": "/kaɪˈræləti/",
+          "meaning": "tính bất đối",
+          "definition": "A property of molecules that are non-superimposable mirror images.",
+          "example": "Chirality can change drug activity."
+        },
+        {
+          "term": "functional group",
+          "ipa": "/ˈfʌŋkʃənəl ɡruːp/",
+          "meaning": "nhóm chức",
+          "definition": "A group of atoms that gives a molecule its reactions.",
+          "example": "The hydroxyl is a functional group."
+        },
+        {
+          "term": "purity",
+          "ipa": "/ˈpjʊərəti/",
+          "meaning": "độ tinh khiết",
+          "definition": "The degree to which a substance is free from impurities.",
+          "example": "Purity was confirmed by HPLC."
+        }
+      ],
+      "title": "3 Pharma Chemistry English words in 30 seconds: chirality, functional group, purity #Shorts",
+      "caption": "• chirality /kaɪˈræləti/ = tính bất đối\n• functional group /ˈfʌŋkʃənəl ɡruːp/ = nhóm chức\n• purity /ˈpjʊərəti/ = độ tinh khiết\n\nBạn đã biết mấy từ? Comment số 0–3 👇 Subscribe GE4u để học Pharma Chemistry English miễn phí mỗi ngày.\n\n#PharmaChemistry #hoctienganh #Shorts #GE4u",
+      "primary_metric": "views, average view duration",
+      "id": "2026-12-31-youtube-00-pharmaceutical-chemistry",
+      "date": "2026-12-31",
+      "series_n": 58,
+      "series": "3 TỪ/NGÀY #58",
+      "next": {
+        "time": "16:00",
+        "topic": "Thử thách #59 · Bào chế"
+      },
+      "file": "2026-12-31-youtube-00-pharmaceutical-chemistry.mp4",
+      "duration_s": 23.8
+    },
+    {
+      "discipline": "psychology",
+      "discipline_vi": "Tâm lý học",
+      "discipline_en": "Psychology English",
+      "platform": "tiktok",
+      "format": "quiz",
+      "hook_variant": "timer",
+      "hook": "3 giây. Chọn nhanh!",
+      "slot": 0,
+      "time": "19:10",
+      "voice": 1,
+      "terms": [
+        {
+          "term": "intrinsic motivation",
+          "ipa": "/ɪnˌtrɪnsɪk ˌməʊtɪˈveɪʃən/",
+          "meaning": "động lực nội tại",
+          "definition": "Doing something because it is rewarding in itself.",
+          "example": "Curiosity drives intrinsic motivation."
+        }
+      ],
+      "quiz": {
+        "question": "Doing something because it is rewarding in itself.",
+        "options": [
+          "well-being",
+          "anxiety",
+          "intrinsic motivation"
+        ],
+        "answer": "C"
+      },
+      "caption": "🧠 Psychology English quiz: \"Doing something because it is rewarding in itself.\"\nA) well-being  B) anxiety  C) intrinsic motivation\n\nComment A, B hoặc C trước khi xem đáp án 👇 Gửi cho bạn học cùng ngành để thử thách!\n\n#PsychologyEnglish #hoctienganh #sinhvien #LearnOnTikTok #xuhuong #GE4u",
+      "title": "Psychology English quiz: I…?",
+      "primary_metric": "non-follower reach, shares",
+      "id": "2026-12-31-tiktok-00-psychology",
+      "date": "2026-12-31",
+      "series_n": 58,
+      "series": "THỬ THÁCH #58",
+      "next": {
+        "time": "20:10",
+        "topic": "Thử thách #59 · Dinh dưỡng"
+      },
+      "file": "2026-12-31-tiktok-00-psychology.mp4",
+      "duration_s": 19.07
+    }
+  ],
+  "threads": [
+    {
+      "id": "2026-12-31-threads-00-pharmacy",
+      "time": "08:45",
+      "discipline": "pharmacy",
+      "format": "quiz",
+      "topic": "pharmacy",
+      "text": "Thử nhanh cho dân Dược học 👀\n\"How well a patient takes medicine as agreed.\" là từ nào?\nA) expiry date\nB) antibiotic\nC) adherence\n\nComment đáp án trước khi xem reply nhé. Đáp án + cách đọc mình để ở reply sau 3 tiếng ⏳\n\n#pharmacy",
+      "file": "2026-12-31-instagram-00-pharmacy.mp4",
+      "reply": "✅ Đáp án: C) adherence /ədˈhɪərəns/ = tuân thủ điều trị\nVí dụ: Good adherence improves outcomes.\n\nBạn đúng không? Follow GE4u để mỗi ngày có 1 câu Pharmacy English như này.",
+      "reply_after_min": 180
+    }
+  ]
+}
