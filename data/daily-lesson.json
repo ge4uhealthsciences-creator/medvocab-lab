@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-24",
-  "channel_id": "social-work",
-  "discipline": "Healthcare Social Work",
-  "topic": "Công tác xã hội · Healthcare Social Work",
-  "title": "GE4u Daily Practice: Healthcare Social Work",
-  "objective": "Review three core terms and practise one knowledge check in Healthcare Social Work.",
+  "date": "2026-12-25",
+  "channel_id": "pharmaceutical-chemistry",
+  "discipline": "Pharmaceutical Chemistry",
+  "topic": "Hóa dược · Pharmaceutical Chemistry",
+  "title": "GE4u Daily Practice: Pharmaceutical Chemistry",
+  "objective": "Review three core terms and practise one knowledge check in Pharmaceutical Chemistry.",
   "vocabulary": [
     {
-      "term": "informed choice",
-      "ipa": "/ɪnˌfɔːmd tʃɔɪs/",
-      "meaning": "lựa chọn có đầy đủ thông tin",
-      "definition": "A choice made after understandable relevant information.",
-      "example": "The worker supported informed choice."
+      "term": "structure–activity relationship",
+      "ipa": "/ˈstrʌktʃə ækˈtɪvəti rɪˌleɪʃənʃɪp/",
+      "meaning": "mối liên hệ cấu trúc–tác dụng",
+      "definition": "Relationship between molecular structure and biological activity.",
+      "example": "The team discussed the structure–activity relationship."
     },
     {
-      "term": "case management",
-      "ipa": "/ˈkeɪs ˌmænɪdʒmənt/",
-      "meaning": "quản lý ca",
-      "definition": "Coordination of services around a person's needs.",
-      "example": "Case management coordinated support."
+      "term": "molecular structure",
+      "ipa": "/məˈlekjələ ˈstrʌktʃə/",
+      "meaning": "cấu trúc phân tử",
+      "definition": "Arrangement of atoms in a molecule.",
+      "example": "The molecular structure was examined."
     },
     {
-      "term": "needs assessment",
-      "ipa": "/niːdz əˈsesmənt/",
-      "meaning": "đánh giá nhu cầu",
-      "definition": "A process to identify needs and resources.",
-      "example": "The social worker completed a needs assessment."
+      "term": "active pharmaceutical ingredient",
+      "ipa": "/ˈæktɪv ˌfɑːməˈsuːtɪkəl ɪnˈɡriːdiənt/",
+      "meaning": "dược chất",
+      "definition": "Substance responsible for intended pharmacological activity.",
+      "example": "The active pharmaceutical ingredient was identified."
     }
   ],
   "quiz": {
-    "question": "Which term is defined as: A choice made after understandable relevant information.",
+    "question": "Which term is defined as: Relationship between molecular structure and biological activity.",
     "options": [
-      "case management",
-      "needs assessment",
-      "informed choice"
+      "molecular structure",
+      "active pharmaceutical ingredient",
+      "structure–activity relationship"
     ],
-    "answer": "informed choice",
-    "explanation": "informed choice means A choice made after understandable relevant information."
+    "answer": "structure–activity relationship",
+    "explanation": "structure–activity relationship means Relationship between molecular structure and biological activity."
   },
   "source_mode": "curated-channel-data"
 }
