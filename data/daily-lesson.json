@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-27",
-  "channel_id": "traditional-medicine",
-  "discipline": "Traditional Medicine English",
-  "topic": "Y học cổ truyền · Traditional Medicine English",
-  "title": "GE4u Daily Practice: Traditional Medicine English",
-  "objective": "Review three core terms and practise one knowledge check in Traditional Medicine English.",
+  "date": "2026-12-28",
+  "channel_id": "public-health",
+  "discipline": "Public Health English",
+  "topic": "Y tế công cộng · Public Health English",
+  "title": "GE4u Daily Practice: Public Health English",
+  "objective": "Review three core terms and practise one knowledge check in Public Health English.",
   "vocabulary": [
     {
-      "term": "evidence base",
-      "ipa": "/ˈevɪdəns beɪs/",
-      "meaning": "cơ sở bằng chứng",
-      "definition": "Evidence supporting a claim or practice.",
-      "example": "The review discussed the evidence base."
+      "term": "surveillance",
+      "ipa": "/sɜːˈveɪləns/",
+      "meaning": "giám sát dịch tễ",
+      "definition": "Ongoing collection and interpretation of health data.",
+      "example": "Surveillance can identify trends."
     },
     {
-      "term": "medicinal herb",
-      "ipa": "/məˈdɪsɪnəl hɜːb/",
-      "meaning": "dược liệu / thảo dược",
-      "definition": "A plant used in a medicinal context.",
-      "example": "The medicinal herb was identified."
+      "term": "incidence",
+      "ipa": "/ˈɪnsɪdəns/",
+      "meaning": "tỷ lệ mới mắc",
+      "definition": "Occurrence of new cases in a population over time.",
+      "example": "The study measured incidence."
     },
     {
-      "term": "herbal preparation",
-      "ipa": "/ˈhɜːbəl ˌprepəˈreɪʃən/",
-      "meaning": "chế phẩm thảo dược",
-      "definition": "A product prepared from herbal materials.",
-      "example": "The herbal preparation was described."
+      "term": "prevalence",
+      "ipa": "/ˈprevələns/",
+      "meaning": "tỷ lệ hiện mắc",
+      "definition": "Proportion of a population with a condition at a given time.",
+      "example": "Prevalence was estimated from survey data."
     }
   ],
   "quiz": {
-    "question": "Which term is defined as: Evidence supporting a claim or practice.",
+    "question": "Which term is defined as: Ongoing collection and interpretation of health data.",
     "options": [
-      "medicinal herb",
-      "herbal preparation",
-      "evidence base"
+      "incidence",
+      "prevalence",
+      "surveillance"
     ],
-    "answer": "evidence base",
-    "explanation": "evidence base means Evidence supporting a claim or practice."
+    "answer": "surveillance",
+    "explanation": "surveillance means Ongoing collection and interpretation of health data."
   },
   "source_mode": "curated-channel-data"
 }
