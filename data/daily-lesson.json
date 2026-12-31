@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-30",
-  "channel_id": "nutrition",
-  "discipline": "Nutrition English",
-  "topic": "Dinh dưỡng · Nutrition English",
-  "title": "GE4u Daily Practice: Nutrition English",
-  "objective": "Review three core terms and practise one knowledge check in Nutrition English.",
+  "date": "2026-12-31",
+  "channel_id": "dentistry",
+  "discipline": "Dental English",
+  "topic": "Răng Hàm Mặt · Dental English",
+  "title": "GE4u Daily Practice: Dental English",
+  "objective": "Review three core terms and practise one knowledge check in Dental English.",
   "vocabulary": [
     {
-      "term": "diet therapy",
-      "ipa": "/ˈdaɪət ˌθerəpi/",
-      "meaning": "liệu pháp dinh dưỡng",
-      "definition": "Dietary changes used to help manage a condition.",
-      "example": "Diet therapy was tailored to the patient."
+      "term": "extraction",
+      "ipa": "/ɪkˈstrækʃən/",
+      "meaning": "nhổ răng",
+      "definition": "The removal of a tooth from its socket.",
+      "example": "The dentist explained the extraction procedure."
     },
     {
-      "term": "macronutrient",
-      "ipa": "/ˌmækrəʊˈnjuːtriənt/",
-      "meaning": "chất dinh dưỡng đa lượng",
-      "definition": "A nutrient needed in relatively large amounts.",
-      "example": "Protein is a macronutrient."
+      "term": "impression",
+      "ipa": "/ɪmˈpreʃən/",
+      "meaning": "dấu răng",
+      "definition": "A negative reproduction of oral structures used to make a model or appliance.",
+      "example": "The clinician took an impression of the upper arch."
     },
     {
-      "term": "micronutrient",
-      "ipa": "/ˌmaɪkrəʊˈnjuːtriənt/",
-      "meaning": "vi chất dinh dưỡng",
-      "definition": "A nutrient needed in small amounts.",
-      "example": "Iron is an essential micronutrient."
+      "term": "local anaesthetic",
+      "ipa": "/ˈləʊkəl ˌænəsˈθetɪk/",
+      "meaning": "thuốc gây tê tại chỗ",
+      "definition": "A medicine that temporarily blocks sensation in a limited area.",
+      "example": "The dentist discussed the use of a local anaesthetic."
     }
   ],
   "quiz": {
-    "question": "Which term is defined as: Dietary changes used to help manage a condition.",
+    "question": "What does 'dental caries' mean in Vietnamese?",
     "options": [
-      "macronutrient",
-      "micronutrient",
-      "diet therapy"
+      "Sâu răng",
+      "Viêm nha chu",
+      "Hôi miệng"
     ],
-    "answer": "diet therapy",
-    "explanation": "diet therapy means Dietary changes used to help manage a condition."
+    "answer": "Sâu răng",
+    "explanation": "Dental caries is commonly translated as sâu răng."
   },
   "source_mode": "curated-channel-data"
 }
