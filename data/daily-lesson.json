@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-31",
-  "channel_id": "dentistry",
-  "discipline": "Dental English",
-  "topic": "Răng Hàm Mặt · Dental English",
-  "title": "GE4u Daily Practice: Dental English",
-  "objective": "Review three core terms and practise one knowledge check in Dental English.",
+  "date": "2027-01-01",
+  "channel_id": "medical",
+  "discipline": "Medical English",
+  "topic": "Y khoa · Medical English",
+  "title": "GE4u Daily Practice: Medical English",
+  "objective": "Review three core terms and practise one knowledge check in Medical English.",
   "vocabulary": [
     {
-      "term": "extraction",
-      "ipa": "/ɪkˈstrækʃən/",
-      "meaning": "nhổ răng",
-      "definition": "The removal of a tooth from its socket.",
-      "example": "The dentist explained the extraction procedure."
+      "term": "symptom",
+      "ipa": "/ˈsɪmptəm/",
+      "meaning": "triệu chứng",
+      "definition": "A change in health noticed by a patient.",
+      "example": "The patient described each symptom."
     },
     {
-      "term": "impression",
-      "ipa": "/ɪmˈpreʃən/",
-      "meaning": "dấu răng",
-      "definition": "A negative reproduction of oral structures used to make a model or appliance.",
-      "example": "The clinician took an impression of the upper arch."
+      "term": "diagnosis",
+      "ipa": "/ˌdaɪəɡˈnəʊsɪs/",
+      "meaning": "chẩn đoán",
+      "definition": "Identification of a disease or condition.",
+      "example": "The diagnosis followed the examination."
     },
     {
-      "term": "local anaesthetic",
-      "ipa": "/ˈləʊkəl ˌænəsˈθetɪk/",
-      "meaning": "thuốc gây tê tại chỗ",
-      "definition": "A medicine that temporarily blocks sensation in a limited area.",
-      "example": "The dentist discussed the use of a local anaesthetic."
+      "term": "medical history",
+      "ipa": "/ˈmedɪkəl ˈhɪstəri/",
+      "meaning": "tiền sử bệnh",
+      "definition": "Information about past and current health.",
+      "example": "The clinician reviewed the medical history."
     }
   ],
   "quiz": {
-    "question": "What does 'dental caries' mean in Vietnamese?",
+    "question": "Which term is defined as: A change in health noticed by a patient.",
     "options": [
-      "Sâu răng",
-      "Viêm nha chu",
-      "Hôi miệng"
+      "symptom",
+      "diagnosis",
+      "medical history"
     ],
-    "answer": "Sâu răng",
-    "explanation": "Dental caries is commonly translated as sâu răng."
+    "answer": "symptom",
+    "explanation": "symptom means A change in health noticed by a patient."
   },
   "source_mode": "curated-channel-data"
 }
