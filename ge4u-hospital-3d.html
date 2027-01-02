@@ -96,6 +96,7 @@ body.nogl{background:linear-gradient(180deg,#d6eef7,#bfe0f0)}body.nogl #joy{disp
   <button class="big" id="mP">🛵 Visit as a patient<small>Park → reception → consultation → tests and scans → cashier → pharmacy or admission</small></button>
   <button class="big" id="mE">🚑 Emergency patient<small>Arrive by ambulance and go straight to the Emergency Department</small></button>
     <button class="big" id="mR">🎭 Play a health professional<small>Doctor in 15 specialties · Nurse · Midwife · Pharmacist · Dietitian · Epidemiologist · Social worker</small></button>
+  <div id="caseNo" style="display:flex;gap:8px;width:min(380px,92vw)"><input id="caseIn" type="number" inputmode="numeric" min="0" placeholder="🔢 Case number from a GE4u video" aria-label="Case number from a GE4u video" style="flex:1;min-width:0;border:1px solid rgba(255,255,255,.6);border-radius:14px;padding:12px 14px;font:inherit;font-size:15px"><button class="big" id="caseGo" style="width:auto;text-align:center">▶ Play</button></div>
   <button class="big" id="mQ">🧠 Review &amp; quiz<small>Ôn từ vựng, câu giao tiếp, chẩn đoán, xử trí và cận lâm sàng từ tất cả các ca · lặp lại ngắt quãng</small></button>
   <div class="grid" id="qGrid" style="display:none"><button data-q="mix">🔀 Mixed (10)</button><button data-q="lang">🗣️ Language</button><button data-q="clin">🩺 Clinical &amp; tests</button><button data-q="mine">📒 My saved items</button></div>
   <button class="big" id="mV" style="text-align:center"></button>
@@ -2576,7 +2577,7 @@ function startDoctor(id){mode='D';spD=R[id];score=0;done=0;DQ=casesFor(id);setFl
 function newPatient(){const q=DQ[done%DQ.length],qs=sexIc(q.c.pic),NM=['Mr. Lee, 58','Ms. Hoa, 34','Mr. Nam, 45','Ms. Linh, 27','Mr. Tuan, 63','Ms. Mai, 41'];
   cur=Object.assign({who:q.c.who||rnd(NM.filter(n=>!qs||sexWho(n)==qs))},q.c);cur._k=q.k;cur._src=q.c;
   if(pat&&pat.parent)pat.parent.remove(pat);GRP=FL[spD.f];pat=person('pat',rnd([0x7fb8e6,0xe8b4c8,0x9ccc65,0xffcc80]),sexOf(cur),oldOf(cur));GRP=null;pat.position.set(spD.cx-1.2,0,spD.s*6.6);pat.rotation.y=face(-spD.s);hud()}
-function runDoctorCase(){finish.cs=cur;const fin=r=>{score+=Math.round(r*100);done++;save('3d:D:'+spD.id,Math.round(r*3));later(newPatient,200)};
+function runDoctorCase(){finish.cs=cur;const fin=r=>{score+=Math.round(r*100);done++;save('3d:D:'+spD.id,Math.round(r*3));if(QC){QC=false;$('menuBtn').click();toast('🎉 You finished your first case! Now try a full patient visit, another specialty or another role.');return}later(newPatient,200)};
   if(cur._k=='c')clinicDoc(cur,fin);else if(cur._k=='r')roleplay(cur,fin);else dialog(cur,'D',fin)}
 
 // ===================== ENGINE 4: ĐÓNG VAI NGHỀ Y KHÁC =====================
@@ -2853,7 +2854,21 @@ function talk(){if(!near||busy)return;
   TALK_SEX=near.g&&near.g.sex||null;TALK_OLD=!!(near.g&&near.g.old);if(mode!='P'&&near.g===pat&&cur){TALK_SEX=sexOf(cur)||TALK_SEX;TALK_OLD=oldOf(cur)}
   if(mode=='P'){const s=J[ji];if(!s||NP[s.to]!==near)return;busy=true;s.go(stepDone)}
   else if((mode=='D'||mode=='R')&&near.g===pat){busy=true;runDoctorCase()}}
-$('talk').onclick=talk;$('hud').addEventListener('click',e=>{if(e.target.id=='goNext')goNext()});
+$('talk').onclick=talk;
+// Open one doctor consultation straight away. New players get an easy starter case, so the 3-minute trial ends
+// with a finished case; ?case=N opens case N (its place in CASES = its id in data/game/cases.json and the videos).
+const FIRST_CASE=6;let QC=false;
+function caseFromUrl(){const m=/[?&]case=(\d+)/.exec(location.search);const n=m?+m[1]:-1;return CASES[n]?n:-1}
+function playCase(n,first){const c=CASES[n];if(!c||!R[c.dept]||!R[c.dept].d)return false;
+  clearTimeout(voteTimer);$('dlg').style.display='none';$('lift').style.display='none';
+  mode='D';begin();spD=null;startDoctor(c.dept);  // through the account / free-play gate
+  if(mode!='D'||!spD||spD.id!=c.dept)return false;
+  DQ=[{k:'c',c}].concat(DQ.filter(q=>q.c!==c));done=0;newPatient();QC=!!first;busy=false;near={g:pat,f:spD.f};talk();return true}
+window.GE4U_START=()=>{const n=caseFromUrl();if(n>=0)return playCase(n,false);
+  let seen=null;try{seen=localStorage.getItem('ge4u-h3d-first')}catch(e){}if(seen)return false;
+  try{localStorage.setItem('ge4u-h3d-first','1')}catch(e){}return playCase(FIRST_CASE,true)};
+$('caseGo').onclick=()=>{const n=parseInt($('caseIn').value,10);if(!(n>=0&&CASES[n]))return toast('No case with that number. Case numbers go from 0 to '+(CASES.length-1)+'.');playCase(n,false)};
+$('caseIn').onkeydown=e=>{if(e.key=='Enter')$('caseGo').click()};$('hud').addEventListener('click',e=>{if(e.target.id=='goNext')goNext()});
 if(NOGL){document.body.classList.add('nogl');const n=document.createElement('p');n.id='noGL';n.style.cssText='background:#fff4dc;color:#10283a;border-radius:12px;padding:8px 12px;max-width:440px;font-size:13.5px';
   n.innerHTML='ℹ️ This browser has 3D graphics switched off, so the hospital is shown without pictures. All conversations still work: tap <b>⏩ Start this conversation</b> at each step.<br><small>Trình duyệt này đang tắt đồ hoạ 3D. Bạn vẫn chơi được toàn bộ hội thoại. Muốn xem bệnh viện 3D, hãy mở bằng Chrome và bật “Dùng tăng tốc phần cứng”.</small>';
   $('menu').insertBefore(n,$('mP'));$('mT').style.display='none'}

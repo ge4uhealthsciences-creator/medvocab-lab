@@ -130,7 +130,7 @@ if (!firebaseReady) {
   ["g4google", "g4in", "g4up"].forEach((id) => { $(id).disabled = true; $(id).style.opacity = .5; });
   $("g4guest").hidden = false;
 }
-$("g4guest").onclick = () => { guest = true; gate.style.display = "none"; showBar(); loadVocab(); };
+$("g4guest").onclick = () => { guest = true; gate.style.display = "none"; showBar(); loadVocab(); startFirst(); };
 $("g4google").onclick = async () => { try { await signInWithPopup(auth, new GoogleAuthProvider()); } catch (e) { msg(vi(e)); } };
 $("g4in").onclick = async () => { try { await signInWithEmailAndPassword(auth, $("g4email").value.trim(), $("g4pass").value); } catch (e) { msg(vi(e)); } };
 $("g4up").onclick = async () => { try { await createUserWithEmailAndPassword(auth, $("g4email").value.trim(), $("g4pass").value); } catch (e) { msg(vi(e)); } };
@@ -241,7 +241,10 @@ $("g4trial").onclick = async () => {
   if (!tAnyLeft()) { msg("Bạn đã dùng hết thời gian chơi thử trên máy này. Tạo tài khoản miễn phí để chơi tiếp."); return; }
   trial = true; msg(""); gate.style.display = "none"; showBar(); loadVocab();
   try { document.getElementById("menu").style.display = "flex"; } catch (e) {}
+  startFirst();
 };
+// New players (and ?case=N links) go straight into a case instead of the long menu; the game decides which.
+function startFirst() { try { if (window.GE4U_START) window.GE4U_START(); } catch (e) {} }
 setInterval(() => {
   if (!trial || user || !tCur || gate.style.display === "flex" || document.visibilityState !== "visible") return;
   const menu = document.getElementById("menu");
@@ -273,6 +276,7 @@ if (auth) onAuthStateChanged(auth, async (u) => {
   await loadEnt();
   showBar();
   loadVocab();
+  startFirst();
 });
 
 async function loadEnt() {
